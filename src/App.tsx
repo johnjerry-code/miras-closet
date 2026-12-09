@@ -18,8 +18,7 @@ function App() {
         </GridItem>
         <GridItem
           area="aside"
-          bg="brand.burgundy"
-          color="brand.blush"
+
           display={{ base: 'none', lg: 'block' }}
         >
           Aside

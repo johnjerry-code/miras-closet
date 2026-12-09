@@ -11,7 +11,7 @@ const NavBar = () => {
       justify="space-between"
       px={6}
       py={3}
-      bg="brand.burgundy"
+      bg="dark"
       borderBottomWidth="1px"
       borderColor="brand.gold"
     >
