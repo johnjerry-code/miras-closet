@@ -1,15 +1,20 @@
-import { Box, Heading, Text, VStack } from '@chakra-ui/react'
+import { Grid, GridItem } from '@chakra-ui/react'
 
 function App() {
   return (
-    <Box minH="100vh" display="flex" alignItems="center" justifyContent="center" px={6}>
-      <VStack spacing={4} textAlign="center">
-        <Heading as="h1" size="2xl">
-          Mira's Closet
-        </Heading>
-        <Text color="gray.500">Elegant fashion, delivered via WhatsApp.</Text>
-      </VStack>
-    </Box>
+    <Grid
+      templateAreas={{
+        base: `'nav' 'main'`,
+        lg: `'nav nav' 'aside main'`,
+      }}
+    >
+      <GridItem area="aside" bg="blue" hideBelow="lg">
+        Aside
+      </GridItem>
+      <GridItem area="main" bg="red">
+        Main
+      </GridItem>
+    </Grid>
   )
 }
 
