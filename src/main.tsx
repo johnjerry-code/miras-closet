@@ -7,8 +7,8 @@ import './index.css'
 
 createRoot(document.getElementById('root') as HTMLElement).render(
   <StrictMode>
+    <ColorModeScript initialColorMode={config.initialColorMode} />
     <ChakraProvider theme={theme}>
-      <ColorModeScript initialColorMode={config.initialColorMode} />
       <App />
     </ChakraProvider>
   </StrictMode>,

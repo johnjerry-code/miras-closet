@@ -127,6 +127,14 @@ Because there is no backend or admin panel, adding, editing or removing products
 ### K. Brand Identity
 - Create a full brand identity in an elegant/luxury direction: logo, colour palette and typography, consistent across light and dark modes.
 
+## Brand Colour Palette
+
+The brand uses a 60/30/10 colour distribution, applied consistently across light and dark modes:
+
+- **60% — Soft Blush Pink (`#FCE9EC`)** — Main background colour.
+- **30% — Deep Burgundy (`#8F1745`)** — Navigation, headings, buttons and important sections.
+- **10% — Luxury Gold (`#C6922E`)** — Icons, borders, highlights and decorative details.
+
 ## Out of Scope
 
 The following are explicitly excluded from this version:
@@ -153,5 +161,5 @@ The following are explicitly excluded from this version:
 - Vendor WhatsApp number: placeholder in a single configuration file until provided.
 - Social media links: placeholders in the footer until provided.
 - Hosting provider and custom domain: to be decided.
-- Brand assets (logo, palette, fonts): to be produced during the project.
+- Brand assets: colour palette defined (see Brand Colour Palette); logo and fonts to be produced during the project.
 - Product photography and final product data: to be supplied by the vendor.
