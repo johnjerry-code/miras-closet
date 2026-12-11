@@ -1,29 +1,20 @@
-import { HStack, IconButton, Image, useColorMode } from '@chakra-ui/react'
-import { FiMoon, FiSun } from 'react-icons/fi'
+import { HStack, Image } from '@chakra-ui/react'
 import logo from '../assets/logo.webp'
+import ThemeToggle from './ThemeToggle'
 
 const NavBar = () => {
-  const { colorMode, toggleColorMode } = useColorMode()
-
   return (
     <HStack
       as="header"
       justify="space-between"
-      px={6}
+      px="gutter"
       py={3}
-      bg="dark"
+      bg="navBg"
       borderBottomWidth="1px"
-      borderColor="brand.gold"
+      borderColor="divider"
     >
-      <Image src={logo} alt="Mira's Closet" boxSize="60px" />
-      <IconButton
-        aria-label={colorMode === 'light' ? 'Switch to dark mode' : 'Switch to light mode'}
-        icon={colorMode === 'light' ? <FiMoon /> : <FiSun />}
-        onClick={toggleColorMode}
-        variant="ghost"
-        color="brand.gold"
-        _hover={{ bg: 'whiteAlpha.300' }}
-      />
+      <Image src={logo} alt="Mira's Closet" boxSize="80px" />
+      <ThemeToggle />
     </HStack>
   )
 }

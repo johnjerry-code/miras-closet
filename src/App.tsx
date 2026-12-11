@@ -1,12 +1,9 @@
-import { Box, Grid, GridItem, useColorModeValue } from '@chakra-ui/react'
+import { Box, Grid, GridItem } from '@chakra-ui/react'
 import NavBar from './components/NavBar'
 
 function App() {
-  const bg = useColorModeValue('brand.blush', 'gray.900')
-  const color = useColorModeValue('brand.burgundy', 'brand.blush')
-
   return (
-    <Box minH="100vh" bg={bg} color={color}>
+    <Box minH="100vh" bg="appBg" color="appText">
       <Grid
         templateAreas={{
           base: `'nav' 'main'`,
@@ -16,11 +13,7 @@ function App() {
         <GridItem area="nav">
           <NavBar />
         </GridItem>
-        <GridItem
-          area="aside"
-
-          display={{ base: 'none', lg: 'block' }}
-        >
+        <GridItem area="aside" display={{ base: 'none', lg: 'block' }}>
           Aside
         </GridItem>
         <GridItem area="main">Main</GridItem>
