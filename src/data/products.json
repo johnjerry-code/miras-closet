@@ -1,0 +1,168 @@
+[
+  {
+    "id": "champagne-silk-slip-dress",
+    "name": "Champagne Silk Slip Dress",
+    "category": "dresses",
+    "description": "A fluid silk slip dress with a soft champagne sheen, cut on the bias for a graceful drape. Perfect for evening events or elevated daywear.",
+    "price": 480,
+    "salePrice": 399,
+    "images": [
+      "/images/products/dresses/champagne-silk-slip-1.jpg",
+      "/images/products/dresses/champagne-silk-slip-2.jpg",
+      "/images/products/dresses/champagne-silk-slip-3.jpg"
+    ],
+    "sizes": ["XS", "S", "M", "L"],
+    "colors": ["Champagne", "Ivory"],
+    "featured": true,
+    "dateAdded": "2026-11-02"
+  },
+  {
+    "id": "ivory-embellished-gown",
+    "name": "Ivory Embellished Gown",
+    "category": "dresses",
+    "description": "An ivory statement gown with intricate hand-set embellishments and a sculpted silhouette. Made for weddings and grand occasions.",
+    "price": 950,
+    "salePrice": 799,
+    "images": [
+      "/images/products/dresses/ivory-embellished-gown-1.jpg",
+      "/images/products/dresses/ivory-embellished-gown-2.jpg",
+      "/images/products/dresses/ivory-embellished-gown-3.jpg"
+    ],
+    "sizes": ["S", "M", "L"],
+    "colors": ["Ivory", "Pearl"],
+    "featured": true,
+    "dateAdded": "2026-11-18"
+  },
+  {
+    "id": "midnight-evening-dress",
+    "name": "Midnight Evening Dress",
+    "category": "dresses",
+    "description": "A sleek evening dress in deep charcoal with a flattering studio-ready finish. Understated glamour that moves with you.",
+    "price": 620,
+    "images": [
+      "/images/products/dresses/midnight-evening-dress-1.jpg",
+      "/images/products/dresses/midnight-evening-dress-2.jpg",
+      "/images/products/dresses/midnight-evening-dress-3.jpg"
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "colors": ["Charcoal", "Black"],
+    "featured": false,
+    "dateAdded": "2026-10-21"
+  },
+  {
+    "id": "emerald-leather-handbag",
+    "name": "Emerald Leather Handbag",
+    "category": "bags",
+    "description": "A structured emerald leather handbag with a pastel-finish sheen and roomy interior. A confident pop of colour for everyday styling.",
+    "price": 540,
+    "salePrice": 459,
+    "images": [
+      "/images/products/bags/emerald-leather-handbag-1.jpg",
+      "/images/products/bags/emerald-leather-handbag-2.jpg",
+      "/images/products/bags/emerald-leather-handbag-3.jpg"
+    ],
+    "sizes": ["One Size"],
+    "colors": ["Emerald"],
+    "featured": true,
+    "dateAdded": "2026-11-09"
+  },
+  {
+    "id": "cognac-leather-tote",
+    "name": "Cognac Leather Tote",
+    "category": "bags",
+    "description": "A timeless cognac leather tote with supple grain and a detachable strap. Designed to carry essentials from desk to dinner.",
+    "price": 610,
+    "images": [
+      "/images/products/bags/cognac-leather-tote-1.jpg",
+      "/images/products/bags/cognac-leather-tote-2.jpg",
+      "/images/products/bags/cognac-leather-tote-3.jpg"
+    ],
+    "sizes": ["One Size"],
+    "colors": ["Cognac", "Chocolate"],
+    "featured": false,
+    "dateAdded": "2026-09-27"
+  },
+  {
+    "id": "two-tone-leather-handbag",
+    "name": "Two-Tone Leather Handbag",
+    "category": "bags",
+    "description": "A compact two-tone handbag pairing black and rich red leather. Polished hardware and a convertible strap make it endlessly versatile.",
+    "price": 430,
+    "salePrice": 365,
+    "images": [
+      "/images/products/bags/two-tone-leather-handbag-1.jpg",
+      "/images/products/bags/two-tone-leather-handbag-2.jpg",
+      "/images/products/bags/two-tone-leather-handbag-3.jpg"
+    ],
+    "sizes": ["One Size"],
+    "colors": ["Black/Red"],
+    "featured": false,
+    "dateAdded": "2026-10-05"
+  },
+  {
+    "id": "nude-leather-stilettos",
+    "name": "Nude Leather Stilettos",
+    "category": "heels",
+    "description": "Classic nude stilettos in soft textured leather with a slender heel. A wardrobe staple that lengthens and complements every look.",
+    "price": 390,
+    "images": [
+      "/images/products/heels/nude-leather-stilettos-1.jpg",
+      "/images/products/heels/nude-leather-stilettos-2.jpg",
+      "/images/products/heels/nude-leather-stilettos-3.jpg"
+    ],
+    "sizes": ["36", "37", "38", "39", "40", "41"],
+    "colors": ["Nude", "Beige"],
+    "featured": true,
+    "dateAdded": "2026-11-25"
+  },
+  {
+    "id": "noir-ankle-strap-heels",
+    "name": "Noir Ankle-Strap Heels",
+    "category": "heels",
+    "description": "Elegant black heels with delicate ankle straps and a sculpted heel. The go-to pair for evenings that call for effortless polish.",
+    "price": 420,
+    "salePrice": 349,
+    "images": [
+      "/images/products/heels/noir-ankle-strap-heels-1.jpg",
+      "/images/products/heels/noir-ankle-strap-heels-2.jpg",
+      "/images/products/heels/noir-ankle-strap-heels-3.jpg"
+    ],
+    "sizes": ["36", "37", "38", "39", "40"],
+    "colors": ["Black"],
+    "featured": false,
+    "dateAdded": "2026-10-30"
+  },
+  {
+    "id": "gold-heritage-set",
+    "name": "Gold Heritage Set",
+    "category": "jewelry",
+    "description": "A radiant gold-toned jewellery set featuring a necklace, earrings and ring. Heritage-inspired detailing for celebrations and keepsakes.",
+    "price": 780,
+    "images": [
+      "/images/products/jewelry/gold-heritage-set-1.jpg",
+      "/images/products/jewelry/gold-heritage-set-2.jpg",
+      "/images/products/jewelry/gold-heritage-set-3.jpg"
+    ],
+    "sizes": ["One Size"],
+    "colors": ["Gold"],
+    "featured": true,
+    "dateAdded": "2026-12-01"
+  },
+  {
+    "id": "pearl-evening-set",
+    "name": "Pearl Evening Set",
+    "category": "jewelry",
+    "description": "A luminous pearl and silver-tone set with elegant clasps. Timeless pieces that bring a refined finish to any outfit.",
+    "price": 460,
+    "salePrice": 399,
+    "images": [
+      "/images/products/jewelry/pearl-evening-set-1.jpg",
+      "/images/products/jewelry/pearl-evening-set-2.jpg",
+      "/images/products/jewelry/pearl-evening-set-3.jpg"
+    ],
+    "sizes": ["One Size"],
+    "colors": ["Pearl", "Silver"],
+    "featured": false,
+    "dateAdded": "2026-11-14"
+  }
+]
