@@ -1,15 +1,4 @@
-import type { Category } from './categories'
+import type { z } from 'zod'
+import type { productSchema } from './schema'
 
-export type Product = {
-  id: string
-  name: string
-  category: Category
-  description: string
-  price: number
-  salePrice?: number
-  images: string[]
-  sizes: string[]
-  colors: string[]
-  featured: boolean
-  dateAdded: string
-}
+export type Product = z.infer<typeof productSchema>
