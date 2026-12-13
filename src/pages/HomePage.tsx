@@ -1,8 +1,5 @@
-import PagePlaceholder from '../components/PagePlaceholder'
-import { config } from '../config/config'
+import HomeCarousel from '../components/HomeCarousel'
 
-const HomePage = () => (
-  <PagePlaceholder title={config.site.name} description={config.site.tagline} />
-)
+const HomePage = () => <HomeCarousel />
 
 export default HomePage
