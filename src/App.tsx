@@ -1,5 +1,6 @@
 import { Box, Grid, GridItem } from '@chakra-ui/react'
 import { Outlet } from 'react-router-dom'
+import CategoryNav from './components/CategoryNav'
 import Footer from './components/Footer'
 import NavBar from './components/NavBar'
 
@@ -19,7 +20,7 @@ function App() {
           <NavBar />
         </GridItem>
         <GridItem area="aside" as="aside" display={{ base: 'none', lg: 'block' }}>
-          Aside
+          <CategoryNav />
         </GridItem>
         <GridItem area="main" as="main">
           <Outlet />
