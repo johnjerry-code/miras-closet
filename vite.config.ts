@@ -30,4 +30,7 @@ function validateProducts(): Plugin {
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [react(), validateProducts()],
+  ssgOptions: {
+    entry: 'src/main.tsx',
+  },
 })
