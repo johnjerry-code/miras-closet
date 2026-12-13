@@ -12,6 +12,7 @@ function App() {
           lg: `'nav nav' 'aside main'`,
         }}
         templateColumns={{ base: '1fr', lg: '220px minmax(0, 1fr)' }}
+        templateRows="auto 1fr"
         flex="1"
       >
         <GridItem area="nav">
