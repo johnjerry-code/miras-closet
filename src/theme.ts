@@ -33,6 +33,7 @@ export const theme = extendTheme({
     colors: {
       appBg: { default: 'brand.blush', _dark: 'brand.ink' },
       appText: { default: 'brand.burgundy', _dark: 'brand.blush' },
+      asideBg: { default: 'brand.blush', _dark: 'brand.ink' },
       navBg: { default: 'brand.burgundy', _dark: 'brand.burgundyDark' },
       navText: { default: 'brand.blush', _dark: 'brand.blush' },
       accent: { default: 'brand.gold', _dark: 'brand.goldSoft' },

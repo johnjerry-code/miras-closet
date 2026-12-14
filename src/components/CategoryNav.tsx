@@ -1,13 +1,6 @@
 import { Box, Heading, Link, Stack } from '@chakra-ui/react'
 import { Link as RouterLink, useLocation, useSearchParams } from 'react-router-dom'
-import { categories, type Category } from '../data/categories'
-
-const categoryLabels: Record<Category, string> = {
-  dresses: 'Dresses',
-  bags: 'Bags',
-  heels: 'Heels',
-  jewelry: 'Jewelry',
-}
+import { categories, categoryLabels, type Category } from '../data/categories'
 
 type CategoryLinkProps = {
   to: string
@@ -27,10 +20,12 @@ const CategoryLink = ({ to, label, active, onNavigate }: CategoryLinkProps) => (
     py={2}
     borderRadius="md"
     fontWeight={active ? 'semibold' : 'medium'}
-    bg={active ? 'appBg' : 'transparent'}
+    bg={active ? 'navBg' : 'transparent'}
+    color={active ? 'navText' : 'appText'}
     borderLeftWidth="3px"
     borderColor={active ? 'accent' : 'transparent'}
-    _hover={{ bg: 'appBg', textDecoration: 'none' }}
+    _hover={{ bg: active ? 'navBg' : 'blackAlpha.100', textDecoration: 'none' }}
+    _focusVisible={{ outline: '2px solid', outlineColor: 'accent', outlineOffset: '2px' }}
   >
     {label}
   </Link>
@@ -74,7 +69,7 @@ const CategoryNav = () => {
       aria-labelledby="categories-heading"
       h="100%"
       overflowY="auto"
-      bg="surface"
+      bg="asideBg"
       borderRightWidth="1px"
       borderColor="divider"
       px="gutter"

@@ -14,10 +14,8 @@ import {
 import { FiArrowRight, FiChevronLeft, FiChevronRight } from 'react-icons/fi'
 import { Link as RouterLink } from 'react-router-dom'
 import { config } from '../config/config'
-import { categories, type Category } from '../data/categories'
+import { categories, categoryLabels, type Category } from '../data/categories'
 import { getByCategory } from '../data/products'
-
-const categoryLabel = (category: Category) => category.charAt(0).toUpperCase() + category.slice(1)
 
 const slideCopy: Record<Category, { title: string; description: string }> = {
   dresses: {
@@ -97,7 +95,7 @@ const HomeCarousel = () => {
 
   if (!slide) return null
 
-  const label = categoryLabel(slide.category)
+  const label = categoryLabels[slide.category]
 
   return (
     <Box
@@ -267,7 +265,7 @@ const HomeCarousel = () => {
         {slides.map((item, index) => (
           <Button
             key={item.category}
-            aria-label={`Go to ${categoryLabel(item.category)} slide`}
+            aria-label={`Go to ${categoryLabels[item.category]} slide`}
             aria-current={index === current ? 'true' : undefined}
             onClick={() => setCurrent(index)}
             variant="unstyled"
