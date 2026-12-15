@@ -1,3 +1,5 @@
+import type { Product } from '../../data/product'
+
 export interface CartItem {
   key: string
   productId: string
@@ -24,6 +26,50 @@ export const cartItemKey = (productId: string, size: string, color: string) =>
   `${productId}__${size}__${color}`
 
 export const initialCartState: CartState = { items: [] }
+
+const isCartItem = (value: unknown): value is CartItem => {
+  if (!value || typeof value !== 'object') return false
+  const item = value as Record<string, unknown>
+  return (
+    typeof item.key === 'string' &&
+    typeof item.productId === 'string' &&
+    typeof item.name === 'string' &&
+    typeof item.price === 'number' &&
+    typeof item.image === 'string' &&
+    typeof item.size === 'string' &&
+    typeof item.color === 'string' &&
+    typeof item.quantity === 'number'
+  )
+}
+
+export const reconcileCartState = (state: unknown, products: Product[]): CartState => {
+  if (!state || typeof state !== 'object') return initialCartState
+  const items = (state as { items?: unknown }).items
+  if (!Array.isArray(items)) return initialCartState
+
+  const reconciled: CartItem[] = []
+
+  for (const raw of items) {
+    if (!isCartItem(raw)) continue
+    const product = products.find((candidate) => candidate.id === raw.productId)
+    if (!product) continue
+    if (!product.sizes.includes(raw.size) || !product.colors.includes(raw.color)) continue
+
+    const quantity = Math.max(1, Math.min(99, Math.floor(raw.quantity)))
+    reconciled.push({
+      key: cartItemKey(product.id, raw.size, raw.color),
+      productId: product.id,
+      name: product.name,
+      price: product.salePrice ?? product.price,
+      image: product.images[0] ?? raw.image,
+      size: raw.size,
+      color: raw.color,
+      quantity,
+    })
+  }
+
+  return { items: reconciled }
+}
 
 export const cartReducer = (state: CartState, action: CartAction): CartState => {
   switch (action.type) {

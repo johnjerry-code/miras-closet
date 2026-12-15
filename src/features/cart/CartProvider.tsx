@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useReducer, type ReactNode } from 'react'
-import { cartReducer, initialCartState, type CartState } from './cart'
+import { getAllProducts } from '../../data/products'
+import { cartReducer, initialCartState, reconcileCartState, type CartState } from './cart'
 import { CartContext } from './cartContext'
 
 const STORAGE_KEY = 'miras-closet-cart'
@@ -9,9 +10,7 @@ const loadState = (): CartState => {
   try {
     const raw = window.localStorage.getItem(STORAGE_KEY)
     if (!raw) return initialCartState
-    const parsed = JSON.parse(raw) as CartState
-    if (!parsed || !Array.isArray(parsed.items)) return initialCartState
-    return parsed
+    return reconcileCartState(JSON.parse(raw), getAllProducts())
   } catch {
     return initialCartState
   }
