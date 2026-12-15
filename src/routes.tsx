@@ -9,6 +9,7 @@ import PrivacyPage from './pages/PrivacyPage'
 import ProductPage from './pages/ProductPage'
 import ShippingReturnsPage from './pages/ShippingReturnsPage'
 import TermsPage from './pages/TermsPage'
+import products from './data/products.json'
 
 export const routes: RouteRecord[] = [
   {
@@ -17,7 +18,11 @@ export const routes: RouteRecord[] = [
     children: [
       { index: true, element: <HomePage /> },
       { path: 'catalogue', element: <CataloguePage /> },
-      { path: 'product/:id', element: <ProductPage /> },
+      {
+        path: 'product/:id',
+        element: <ProductPage />,
+        getStaticPaths: () => products.map((product) => `product/${product.id}`),
+      },
       { path: 'about', element: <AboutPage /> },
       { path: 'contact', element: <ContactPage /> },
       { path: 'shipping-returns', element: <ShippingReturnsPage /> },
