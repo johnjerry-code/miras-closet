@@ -48,12 +48,12 @@ const NavItem = ({ label, to }: NavItemProps) => {
       to={to}
       aria-current={isActive ? 'page' : undefined}
       fontWeight={isActive ? 'semibold' : 'medium'}
-      color={isActive ? 'accent' : 'navText'}
+      color={isActive ? 'navAccent' : 'navText'}
       borderBottomWidth="2px"
-      borderColor={isActive ? 'accent' : 'transparent'}
+      borderColor={isActive ? 'navAccent' : 'transparent'}
       py={2}
-      _hover={{ color: 'accent', textDecoration: 'none' }}
-      _focusVisible={{ outline: '2px solid', outlineColor: 'accent', outlineOffset: '2px' }}
+      _hover={{ color: 'navAccent', textDecoration: 'none' }}
+      _focusVisible={{ outline: '2px solid', outlineColor: 'navAccent', outlineOffset: '2px' }}
     >
       {label}
     </Link>
@@ -77,7 +77,9 @@ const DrawerNavItem = ({ label, to, onNavigate }: NavItemProps & { onNavigate: (
       bg={isActive ? 'appBg' : 'transparent'}
       borderLeftWidth="3px"
       borderColor={isActive ? 'accent' : 'transparent'}
+      color="appText"
       _hover={{ bg: 'appBg', textDecoration: 'none' }}
+      _focusVisible={{ outline: '2px solid', outlineColor: 'accent', outlineOffset: '2px' }}
     >
       {label}
     </Link>
@@ -132,22 +134,22 @@ const NavBar = () => {
           mx={{ base: 2, lg: 0 }}
         >
           <InputGroup size="sm" w="full">
-            <InputLeftElement pointerEvents="none" color="accent">
-              <FiSearch aria-hidden />
+            <InputLeftElement pointerEvents="none" color="navAccent">
+              <FiSearch />
             </InputLeftElement>
             <Input
               value={search}
               onChange={(event) => setSearch(event.target.value)}
+              placeholder="Search products..."
               aria-label="Search products"
-              placeholder="Search products"
               bg="whiteAlpha.200"
-              borderColor="whiteAlpha.300"
+              borderColor="whiteAlpha.400"
               color="navText"
-              _placeholder={{ color: 'whiteAlpha.700' }}
-              _hover={{ borderColor: 'accent' }}
+              _placeholder={{ color: 'whiteAlpha.800' }}
+              _hover={{ borderColor: 'navAccent' }}
               _focusVisible={{
-                borderColor: 'accent',
-                boxShadow: '0 0 0 1px var(--chakra-colors-accent)',
+                borderColor: 'navAccent',
+                boxShadow: '0 0 0 1px var(--chakra-colors-navAccent)',
               }}
             />
           </InputGroup>
@@ -160,7 +162,7 @@ const NavBar = () => {
               aria-label="Open cart"
               icon={<FiShoppingBag />}
               variant="ghost"
-              color="accent"
+              color="navAccent"
               _hover={{ bg: 'whiteAlpha.300' }}
               onClick={cart.onOpen}
               aria-haspopup="dialog"
@@ -192,7 +194,7 @@ const NavBar = () => {
             aria-label="Open navigation menu"
             icon={<FiMenu />}
             variant="ghost"
-            color="accent"
+            color="navAccent"
             _hover={{ bg: 'whiteAlpha.300' }}
             display={{ base: 'inline-flex', lg: 'none' }}
             onClick={onOpen}

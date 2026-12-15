@@ -10,7 +10,7 @@ const ThemeToggle = () => {
       icon={colorMode === 'light' ? <FiMoon /> : <FiSun />}
       onClick={toggleColorMode}
       variant="ghost"
-      color="accent"
+      color="navAccent"
       _hover={{ bg: 'whiteAlpha.300' }}
     />
   )

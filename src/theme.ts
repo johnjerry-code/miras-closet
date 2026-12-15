@@ -1,7 +1,7 @@
 import { extendTheme, type ThemeConfig } from '@chakra-ui/react'
 
 export const config: ThemeConfig = {
-  initialColorMode: 'light',
+  initialColorMode: 'system',
   useSystemColorMode: false,
 }
 
@@ -31,14 +31,17 @@ export const theme = extendTheme({
   },
   semanticTokens: {
     colors: {
-      appBg: { default: 'brand.blush', _dark: 'brand.ink' },
-      appText: { default: 'brand.burgundy', _dark: 'brand.blush' },
-      asideBg: { default: 'brand.blush', _dark: 'brand.ink' },
-      navBg: { default: 'brand.burgundy', _dark: 'brand.burgundyDark' },
-      navText: { default: 'brand.blush', _dark: 'brand.blush' },
-      accent: { default: 'brand.gold', _dark: 'brand.goldSoft' },
-      divider: { default: 'brand.gold', _dark: 'brand.goldSoft' },
-      surface: { default: 'white', _dark: 'brand.burgundyDark' },
+      appBg: { default: '#FFF8F9', _dark: 'brand.ink' },
+      appText: { default: '#6D1035', _dark: '#FCE9EC' },
+      mutedText: { default: '#5A3042', _dark: '#E8D3C8' },
+      asideBg: { default: '#FFFFFF', _dark: 'brand.ink' },
+      navBg: { default: '#7A123B', _dark: 'brand.burgundyDark' },
+      navText: { default: '#FFFFFF', _dark: '#FCE9EC' },
+      navAccent: { default: '#F0D78A', _dark: '#F0D78A' },
+      accent: { default: '#8A5A00', _dark: '#F0D78A' },
+      accentText: { default: '#5C3B00', _dark: '#F0D78A' },
+      divider: { default: '#C9A6B3', _dark: '#7A4A5E' },
+      surface: { default: '#FFFFFF', _dark: 'brand.burgundyDark' },
     },
   },
   styles: {
