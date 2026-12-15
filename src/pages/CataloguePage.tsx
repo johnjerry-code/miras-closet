@@ -26,8 +26,10 @@ import { FiChevronDown, FiSearch, FiSliders } from 'react-icons/fi'
 import { useSearchParams } from 'react-router-dom'
 import { CategoryLinks } from '../components/CategoryNav'
 import ProductCard from '../components/ProductCard'
+import ProductQuickViewModal from '../components/ProductQuickViewModal'
 import { categories, categoryLabels, type Category } from '../data/categories'
 import { getAllProducts, getByCategory, sortProducts, type SortOption } from '../data/products'
+import type { Product } from '../data/product'
 
 const sortOptions: { value: SortOption; label: string }[] = [
   { value: 'newest', label: 'Newest' },
@@ -37,6 +39,8 @@ const sortOptions: { value: SortOption; label: string }[] = [
 
 const CataloguePage = () => {
   const { isOpen, onOpen, onClose } = useDisclosure()
+  const quickView = useDisclosure()
+  const [quickViewProduct, setQuickViewProduct] = useState<Product | null>(null)
   const filterButtonRef = useRef<HTMLButtonElement>(null)
   const [searchParams, setSearchParams] = useSearchParams()
   const selected = searchParams.get('category')
@@ -80,6 +84,15 @@ const CataloguePage = () => {
       next.set('sort', value)
     }
     setSearchParams(next, { replace: true })
+  }
+
+  const openQuickView = (product: Product) => {
+    setQuickViewProduct(product)
+    quickView.onOpen()
+  }
+
+  const closeQuickView = () => {
+    quickView.onClose()
   }
 
   const term = query.trim().toLowerCase()
@@ -213,7 +226,7 @@ const CataloguePage = () => {
       {products.length > 0 ? (
         <SimpleGrid columns={{ base: 2, md: 3 }} spacing={{ base: 3, md: 5 }}>
           {products.map((product) => (
-            <ProductCard key={product.id} product={product} />
+            <ProductCard key={product.id} product={product} onQuickView={openQuickView} />
           ))}
         </SimpleGrid>
       ) : (
@@ -236,6 +249,12 @@ const CataloguePage = () => {
           </Text>
         </Box>
       )}
+
+      <ProductQuickViewModal
+        product={quickViewProduct}
+        isOpen={quickView.isOpen}
+        onClose={closeQuickView}
+      />
 
       <Drawer isOpen={isOpen} placement="left" onClose={onClose} finalFocusRef={filterButtonRef}>
         <DrawerOverlay />
