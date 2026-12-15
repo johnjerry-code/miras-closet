@@ -15,11 +15,13 @@ import {
   Wrap,
   WrapItem,
 } from '@chakra-ui/react'
-import { FiMinus, FiPlus } from 'react-icons/fi'
+import { FiMinus, FiPlus, FiShare2 } from 'react-icons/fi'
 import { useParams } from 'react-router-dom'
+import { Head } from 'vite-react-ssg'
 import { categoryLabels } from '../data/categories'
 import { getById } from '../data/products'
 import { useCart } from '../features/cart/useCart'
+import { config } from '../config/config'
 
 const formatPrice = (price: number) => `GH\u20B5 ${price.toLocaleString()}`
 
@@ -252,6 +254,10 @@ const ProductPage = () => {
   if (!product) {
     return (
       <Box maxW="6xl" mx="auto" px="gutter" py={{ base: 10, md: 16 }}>
+        <Head>
+          <title>{`Product not found | ${config.site.name}`}</title>
+          <meta name="robots" content="noindex" />
+        </Head>
         <Heading as="h1" fontFamily="heading" fontSize={{ base: '3xl', md: '4xl' }} mb={3}>
           Product not found
         </Heading>
@@ -261,6 +267,9 @@ const ProductPage = () => {
   }
 
   const price = product.salePrice ?? product.price
+  const pageTitle = `${product.name} | ${config.site.name}`
+  const productUrl = config.site.url ? `${config.site.url}/product/${product.id}` : undefined
+  const imageUrl = config.site.url ? `${config.site.url}${product.images[0]}` : product.images[0]
 
   const handleAddToCart = (selection: { size: string; color: string; quantity: number }) => {
     dispatch({
@@ -285,8 +294,53 @@ const ProductPage = () => {
     })
   }
 
+  const handleShare = async () => {
+    const url = typeof window !== 'undefined' ? window.location.href : (productUrl ?? '')
+
+    try {
+      if (typeof navigator !== 'undefined' && navigator.share) {
+        await navigator.share({ title: product.name, text: product.description, url })
+        return
+      }
+      if (typeof navigator !== 'undefined' && navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(url)
+        toast({
+          title: 'Link copied',
+          status: 'success',
+          duration: 2000,
+          isClosable: true,
+          position: 'bottom-right',
+        })
+        return
+      }
+      window.prompt('Copy this link:', url)
+    } catch (error) {
+      if (error instanceof DOMException && error.name === 'AbortError') return
+      toast({
+        title: 'Could not share link',
+        status: 'error',
+        duration: 2500,
+        isClosable: true,
+        position: 'bottom-right',
+      })
+    }
+  }
+
   return (
     <Box as="section" maxW="6xl" mx="auto" px="gutter" py={{ base: 8, md: 12 }}>
+      <Head>
+        <title>{pageTitle}</title>
+        <meta name="description" content={product.description} />
+        <meta property="og:title" content={pageTitle} />
+        <meta property="og:description" content={product.description} />
+        <meta property="og:image" content={imageUrl} />
+        <meta property="og:type" content="product" />
+        {productUrl ? <meta property="og:url" content={productUrl} /> : null}
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={pageTitle} />
+        <meta name="twitter:description" content={product.description} />
+        <meta name="twitter:image" content={imageUrl} />
+      </Head>
       <Grid templateColumns={{ base: '1fr', lg: '1.1fr 0.9fr' }} gap={{ base: 8, lg: 12 }}>
         <ProductGallery key={product.id} images={product.images} name={product.name} />
 
@@ -331,6 +385,17 @@ const ProductPage = () => {
           <Text fontSize={{ base: 'md', md: 'lg' }} lineHeight="tall" maxW="60ch">
             {product.description}
           </Text>
+          <HStack spacing={3} pt={1}>
+            <Button
+              variant="outline"
+              borderColor="divider"
+              leftIcon={<FiShare2 aria-hidden />}
+              onClick={handleShare}
+              _hover={{ borderColor: 'accent', color: 'accent' }}
+            >
+              Share
+            </Button>
+          </HStack>
           <PurchaseOptions
             key={product.id}
             sizes={product.sizes}
