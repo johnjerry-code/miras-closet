@@ -15,14 +15,19 @@ import {
   useDisclosure,
 } from '@chakra-ui/react'
 import { FiSliders } from 'react-icons/fi'
+import { useSearchParams } from 'react-router-dom'
 import { CategoryLinks } from '../components/CategoryNav'
 import ProductCard from '../components/ProductCard'
-import { getAllProducts } from '../data/products'
+import { categories, categoryLabels, type Category } from '../data/categories'
+import { getAllProducts, getByCategory } from '../data/products'
 
 const CataloguePage = () => {
   const { isOpen, onOpen, onClose } = useDisclosure()
   const filterButtonRef = useRef<HTMLButtonElement>(null)
-  const products = getAllProducts()
+  const [searchParams] = useSearchParams()
+  const selected = searchParams.get('category')
+  const category = categories.includes(selected as Category) ? (selected as Category) : null
+  const products = category ? getByCategory(category) : getAllProducts()
 
   return (
     <Box
@@ -48,7 +53,7 @@ const CataloguePage = () => {
             textTransform="uppercase"
             color="accent"
           >
-            The collection
+            {category ? categoryLabels[category] : 'The collection'}
           </Text>
           <Heading
             id="catalogue-heading"
