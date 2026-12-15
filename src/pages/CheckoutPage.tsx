@@ -7,6 +7,7 @@ import {
   FormLabel,
   Heading,
   Input,
+  Link,
   Stack,
   Text,
   VStack,
@@ -32,6 +33,7 @@ type CheckoutFormValues = z.infer<typeof checkoutSchema>
 const CheckoutPage = () => {
   const { state, dispatch } = useCart()
   const [clearTimer, setClearTimer] = useState<number | null>(null)
+  const [whatsAppUrl, setWhatsAppUrl] = useState<string | null>(null)
   const {
     register,
     handleSubmit,
@@ -50,7 +52,9 @@ const CheckoutPage = () => {
   const onSubmit = (values: CheckoutFormValues) => {
     if (state.items.length === 0) return
     const url = buildWhatsAppUrl(values, state.items)
-    window.open(url, '_blank', 'noopener,noreferrer')
+    setWhatsAppUrl(url)
+    const popup = window.open(url, '_blank', 'noopener,noreferrer')
+    if (!popup) window.location.assign(url)
     if (clearTimer !== null) window.clearTimeout(clearTimer)
     const timerId = window.setTimeout(() => {
       dispatch({ type: 'clear' })
@@ -123,6 +127,15 @@ const CheckoutPage = () => {
           >
             Place order on WhatsApp
           </Button>
+          {whatsAppUrl ? (
+            <Text fontSize="sm" opacity={0.85}>
+              If WhatsApp didn&apos;t open,{' '}
+              <Link href={whatsAppUrl} color="accent" isExternal fontWeight="semibold">
+                open it here
+              </Link>
+              .
+            </Text>
+          ) : null}
         </Stack>
       </Box>
     </Box>
