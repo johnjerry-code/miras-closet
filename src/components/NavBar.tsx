@@ -23,6 +23,7 @@ import { FiMenu, FiSearch, FiShoppingBag } from 'react-icons/fi'
 import { Link as RouterLink, useMatch, useNavigate } from 'react-router-dom'
 import logo from '../assets/logo.webp'
 import { useCart } from '../features/cart/useCart'
+import CartDrawer from './CartDrawer'
 import { CategoryLinks } from './CategoryNav'
 import ThemeToggle from './ThemeToggle'
 
@@ -85,7 +86,9 @@ const DrawerNavItem = ({ label, to, onNavigate }: NavItemProps & { onNavigate: (
 
 const NavBar = () => {
   const { isOpen, onOpen, onClose } = useDisclosure()
+  const cart = useDisclosure()
   const menuButtonRef = useRef<HTMLButtonElement>(null)
+  const cartButtonRef = useRef<HTMLButtonElement>(null)
   const { itemCount } = useCart()
   const navigate = useNavigate()
   const [search, setSearch] = useState('')
@@ -153,11 +156,15 @@ const NavBar = () => {
         <HStack spacing={1} flexShrink={0}>
           <Box position="relative">
             <IconButton
+              ref={cartButtonRef}
               aria-label="Open cart"
               icon={<FiShoppingBag />}
               variant="ghost"
               color="accent"
               _hover={{ bg: 'whiteAlpha.300' }}
+              onClick={cart.onOpen}
+              aria-haspopup="dialog"
+              aria-expanded={cart.isOpen}
             />
             {itemCount > 0 ? (
               <Badge
@@ -195,6 +202,8 @@ const NavBar = () => {
           <ThemeToggle />
         </HStack>
       </HStack>
+
+      <CartDrawer isOpen={cart.isOpen} onClose={cart.onClose} finalFocusRef={cartButtonRef} />
 
       <Drawer
         isOpen={isOpen}
