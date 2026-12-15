@@ -96,10 +96,24 @@ const CataloguePage = () => {
   }
 
   const term = query.trim().toLowerCase()
-  const filtered = (category ? getByCategory(category) : getAllProducts()).filter((product) =>
-    term ? product.name.toLowerCase().includes(term) : true,
-  )
-  const products = sortProducts(filtered, sort)
+  const filtered = (category ? getByCategory(category) : getAllProducts()).filter((product) => {
+    if (!term) return true
+    return [product.name, product.description, product.category, ...product.colors]
+      .join(' ')
+      .toLowerCase()
+      .includes(term)
+  })
+  const searched =
+    term && sort === 'newest'
+      ? [...filtered].sort((a, b) => {
+          const aName = a.name.toLowerCase()
+          const bName = b.name.toLowerCase()
+          const aScore = aName.startsWith(term) ? 0 : aName.includes(term) ? 1 : 2
+          const bScore = bName.startsWith(term) ? 0 : bName.includes(term) ? 1 : 2
+          return aScore - bScore || aName.localeCompare(bName)
+        })
+      : filtered
+  const products = sortProducts(searched, sort)
   const currentSortLabel = sortOptions.find((option) => option.value === sort)?.label ?? 'Newest'
   const optionHoverBg = useColorModeValue('blackAlpha.100', 'whiteAlpha.200')
 

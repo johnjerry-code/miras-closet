@@ -1,5 +1,6 @@
-import { useRef } from 'react'
+import { useRef, useState, type FormEvent } from 'react'
 import {
+  Badge,
   Box,
   Drawer,
   DrawerBody,
@@ -11,13 +12,17 @@ import {
   HStack,
   IconButton,
   Image,
+  Input,
+  InputGroup,
+  InputLeftElement,
   Link,
   Stack,
   useDisclosure,
 } from '@chakra-ui/react'
-import { FiMenu } from 'react-icons/fi'
-import { Link as RouterLink, useMatch } from 'react-router-dom'
+import { FiMenu, FiSearch, FiShoppingBag } from 'react-icons/fi'
+import { Link as RouterLink, useMatch, useNavigate } from 'react-router-dom'
 import logo from '../assets/logo.webp'
+import { useCart } from '../features/cart/useCart'
 import { CategoryLinks } from './CategoryNav'
 import ThemeToggle from './ThemeToggle'
 
@@ -81,6 +86,15 @@ const DrawerNavItem = ({ label, to, onNavigate }: NavItemProps & { onNavigate: (
 const NavBar = () => {
   const { isOpen, onOpen, onClose } = useDisclosure()
   const menuButtonRef = useRef<HTMLButtonElement>(null)
+  const { itemCount } = useCart()
+  const navigate = useNavigate()
+  const [search, setSearch] = useState('')
+
+  const handleSearch = (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault()
+    const trimmed = search.trim()
+    navigate(trimmed ? `/catalogue?q=${encodeURIComponent(trimmed)}` : '/catalogue')
+  }
 
   return (
     <>
@@ -107,7 +121,65 @@ const NavBar = () => {
           ))}
         </HStack>
 
-        <HStack spacing={2}>
+        <Box
+          as="form"
+          onSubmit={handleSearch}
+          flex={{ base: 1, lg: '0 0 260px' }}
+          minW={0}
+          mx={{ base: 2, lg: 0 }}
+        >
+          <InputGroup size="sm" w="full">
+            <InputLeftElement pointerEvents="none" color="accent">
+              <FiSearch aria-hidden />
+            </InputLeftElement>
+            <Input
+              value={search}
+              onChange={(event) => setSearch(event.target.value)}
+              aria-label="Search products"
+              placeholder="Search products"
+              bg="whiteAlpha.200"
+              borderColor="whiteAlpha.300"
+              color="navText"
+              _placeholder={{ color: 'whiteAlpha.700' }}
+              _hover={{ borderColor: 'accent' }}
+              _focusVisible={{
+                borderColor: 'accent',
+                boxShadow: '0 0 0 1px var(--chakra-colors-accent)',
+              }}
+            />
+          </InputGroup>
+        </Box>
+
+        <HStack spacing={1} flexShrink={0}>
+          <Box position="relative">
+            <IconButton
+              aria-label="Open cart"
+              icon={<FiShoppingBag />}
+              variant="ghost"
+              color="accent"
+              _hover={{ bg: 'whiteAlpha.300' }}
+            />
+            {itemCount > 0 ? (
+              <Badge
+                position="absolute"
+                top="0"
+                right="0"
+                transform="translate(30%, -20%)"
+                bg="accent"
+                color="ink"
+                borderRadius="full"
+                minW="1.25rem"
+                h="1.25rem"
+                px={1}
+                fontSize="xs"
+                lineHeight="1.25rem"
+                textAlign="center"
+                pointerEvents="none"
+              >
+                {itemCount}
+              </Badge>
+            ) : null}
+          </Box>
           <IconButton
             ref={menuButtonRef}
             aria-label="Open navigation menu"
