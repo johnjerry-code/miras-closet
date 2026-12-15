@@ -6,7 +6,7 @@ import NavBar from './components/NavBar'
 
 function App() {
   return (
-    <Box minH="100vh" bg="appBg" color="appText" display="flex" flexDirection="column">
+    <Box h="100dvh" bg="appBg" color="appText" overflow="hidden">
       <Link
         href="#main-content"
         position="fixed"
@@ -33,13 +33,20 @@ function App() {
           lg: `'nav nav' 'aside main'`,
         }}
         templateColumns={{ base: '1fr', lg: '220px minmax(0, 1fr)' }}
-        templateRows="auto 1fr"
-        flex="1"
+        templateRows="auto minmax(0, 1fr)"
+        h="100%"
+        minH={0}
       >
         <GridItem area="nav">
           <NavBar />
         </GridItem>
-        <GridItem area="aside" as="aside" display={{ base: 'none', lg: 'block' }}>
+        <GridItem
+          area="aside"
+          as="aside"
+          display={{ base: 'none', lg: 'block' }}
+          minH={0}
+          overflowY="auto"
+        >
           <CategoryNav />
         </GridItem>
         <GridItem
@@ -47,12 +54,14 @@ function App() {
           as="main"
           id="main-content"
           tabIndex={-1}
+          minH={0}
+          overflowY="auto"
           _focus={{ outline: 'none' }}
         >
           <Outlet />
+          <Footer />
         </GridItem>
       </Grid>
-      <Footer />
     </Box>
   )
 }

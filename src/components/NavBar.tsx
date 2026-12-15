@@ -93,6 +93,9 @@ const NavBar = () => {
         color="navText"
         borderBottomWidth="1px"
         borderColor="divider"
+        position="sticky"
+        top={0}
+        zIndex="sticky"
       >
         <RouterLink to="/" aria-label="Mira's Closet home">
           <Image src={logo} alt="Mira's Closet" boxSize="80px" />
