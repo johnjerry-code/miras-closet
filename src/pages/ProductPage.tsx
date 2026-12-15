@@ -11,6 +11,7 @@ import {
   Input,
   Stack,
   Text,
+  useToast,
   Wrap,
   WrapItem,
 } from '@chakra-ui/react'
@@ -18,6 +19,7 @@ import { FiMinus, FiPlus } from 'react-icons/fi'
 import { useParams } from 'react-router-dom'
 import { categoryLabels } from '../data/categories'
 import { getById } from '../data/products'
+import { useCart } from '../features/cart/useCart'
 
 const formatPrice = (price: number) => `GH\u20B5 ${price.toLocaleString()}`
 
@@ -99,9 +101,10 @@ const ProductGallery = ({ images, name }: ProductGalleryProps) => {
 interface PurchaseOptionsProps {
   sizes: string[]
   colors: string[]
+  onAddToCart: (selection: { size: string; color: string; quantity: number }) => void
 }
 
-const PurchaseOptions = ({ sizes, colors }: PurchaseOptionsProps) => {
+const PurchaseOptions = ({ sizes, colors, onAddToCart }: PurchaseOptionsProps) => {
   const [selectedSize, setSelectedSize] = useState(sizes[0] ?? '')
   const [selectedColor, setSelectedColor] = useState(colors[0] ?? '')
   const [quantity, setQuantity] = useState(1)
@@ -220,6 +223,22 @@ const PurchaseOptions = ({ sizes, colors }: PurchaseOptionsProps) => {
           />
         </HStack>
       </Box>
+
+      <Button
+        bg="accent"
+        color="ink"
+        borderRadius="pill"
+        size="lg"
+        w={{ base: 'full', sm: 'auto' }}
+        px={10}
+        _hover={{ bg: 'accent', opacity: 0.9 }}
+        _active={{ opacity: 0.85 }}
+        _focusVisible={{ outline: '2px solid', outlineColor: 'accent', outlineOffset: '3px' }}
+        onClick={() => onAddToCart({ size: selectedSize, color: selectedColor, quantity })}
+        isDisabled={!selectedSize || !selectedColor}
+      >
+        Add to cart
+      </Button>
     </Stack>
   )
 }
@@ -227,6 +246,8 @@ const PurchaseOptions = ({ sizes, colors }: PurchaseOptionsProps) => {
 const ProductPage = () => {
   const { id } = useParams()
   const product = id ? getById(id) : undefined
+  const { dispatch } = useCart()
+  const toast = useToast()
 
   if (!product) {
     return (
@@ -240,6 +261,29 @@ const ProductPage = () => {
   }
 
   const price = product.salePrice ?? product.price
+
+  const handleAddToCart = (selection: { size: string; color: string; quantity: number }) => {
+    dispatch({
+      type: 'add',
+      quantity: selection.quantity,
+      item: {
+        productId: product.id,
+        name: product.name,
+        price,
+        image: product.images[0],
+        size: selection.size,
+        color: selection.color,
+      },
+    })
+    toast({
+      title: 'Added to cart',
+      description: `${product.name} (${selection.size}, ${selection.color})`,
+      status: 'success',
+      duration: 2500,
+      isClosable: true,
+      position: 'bottom-right',
+    })
+  }
 
   return (
     <Box as="section" maxW="6xl" mx="auto" px="gutter" py={{ base: 8, md: 12 }}>
@@ -287,7 +331,12 @@ const ProductPage = () => {
           <Text fontSize={{ base: 'md', md: 'lg' }} lineHeight="tall" maxW="60ch">
             {product.description}
           </Text>
-          <PurchaseOptions key={product.id} sizes={product.sizes} colors={product.colors} />
+          <PurchaseOptions
+            key={product.id}
+            sizes={product.sizes}
+            colors={product.colors}
+            onAddToCart={handleAddToCart}
+          />
         </Stack>
       </Grid>
     </Box>
