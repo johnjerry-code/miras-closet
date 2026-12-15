@@ -21,7 +21,8 @@ import {
 import { FiTrash2 } from 'react-icons/fi'
 import { useCart } from '../features/cart/useCart'
 
-const formatPrice = (price: number) => `GH\u20B5 ${price.toLocaleString()}`
+const formatPrice = (price: number) =>
+  `GH\u20B5 ${new Intl.NumberFormat('en-GH', { maximumFractionDigits: 2 }).format(price)}`
 
 interface CartDrawerProps {
   isOpen: boolean
