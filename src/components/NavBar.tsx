@@ -45,8 +45,9 @@ const NavItem = ({ label, to }: NavItemProps) => {
       color={isActive ? 'accent' : 'navText'}
       borderBottomWidth="2px"
       borderColor={isActive ? 'accent' : 'transparent'}
-      pb={1}
+      py={2}
       _hover={{ color: 'accent', textDecoration: 'none' }}
+      _focusVisible={{ outline: '2px solid', outlineColor: 'accent', outlineOffset: '2px' }}
     >
       {label}
     </Link>
