@@ -24,43 +24,6 @@ import ProductCard from '../components/ProductCard'
 import { categories, categoryLabels, type Category } from '../data/categories'
 import { getAllProducts, getByCategory } from '../data/products'
 
-interface SearchInputProps {
-  initialValue: string
-  onDebouncedChange: (value: string) => void
-}
-
-const SearchInput = ({ initialValue, onDebouncedChange }: SearchInputProps) => {
-  const [value, setValue] = useState(initialValue)
-
-  useEffect(() => {
-    const timer = window.setTimeout(() => {
-      onDebouncedChange(value.trim())
-    }, 300)
-
-    return () => window.clearTimeout(timer)
-  }, [value, onDebouncedChange])
-
-  return (
-    <InputGroup w={{ base: 'full', md: '280px' }}>
-      <InputLeftElement pointerEvents="none" color="accent">
-        <FiSearch aria-hidden />
-      </InputLeftElement>
-      <Input
-        value={value}
-        onChange={(event) => setValue(event.target.value)}
-        placeholder="Search by name"
-        aria-label="Search products by name"
-        bg="surface"
-        borderColor="divider"
-        _focusVisible={{
-          borderColor: 'accent',
-          boxShadow: '0 0 0 1px var(--chakra-colors-accent)',
-        }}
-      />
-    </InputGroup>
-  )
-}
-
 const CataloguePage = () => {
   const { isOpen, onOpen, onClose } = useDisclosure()
   const filterButtonRef = useRef<HTMLButtonElement>(null)
@@ -68,19 +31,33 @@ const CataloguePage = () => {
   const selected = searchParams.get('category')
   const category = categories.includes(selected as Category) ? (selected as Category) : null
   const queryParam = searchParams.get('q') ?? ''
+  const [query, setQuery] = useState(queryParam)
+  const lastSyncedRef = useRef(queryParam)
 
-  const handleSearchChange = (trimmed: string) => {
-    if (trimmed === queryParam) return
-    const next = new URLSearchParams(searchParams)
-    if (trimmed) {
-      next.set('q', trimmed)
-    } else {
-      next.delete('q')
-    }
-    setSearchParams(next, { replace: true })
-  }
+  useEffect(() => {
+    if (lastSyncedRef.current === queryParam) return
+    lastSyncedRef.current = queryParam
+    setQuery(queryParam)
+  }, [queryParam])
 
-  const term = queryParam.trim().toLowerCase()
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      const trimmed = query.trim()
+      if (trimmed === queryParam) return
+      lastSyncedRef.current = trimmed
+      const next = new URLSearchParams(searchParams)
+      if (trimmed) {
+        next.set('q', trimmed)
+      } else {
+        next.delete('q')
+      }
+      setSearchParams(next, { replace: true })
+    }, 300)
+
+    return () => window.clearTimeout(timer)
+  }, [query, queryParam, searchParams, setSearchParams])
+
+  const term = query.trim().toLowerCase()
   const products = (category ? getByCategory(category) : getAllProducts()).filter((product) =>
     term ? product.name.toLowerCase().includes(term) : true,
   )
@@ -131,11 +108,23 @@ const CataloguePage = () => {
           align="center"
           direction={{ base: 'column', sm: 'row' }}
         >
-          <SearchInput
-            key={queryParam}
-            initialValue={queryParam}
-            onDebouncedChange={handleSearchChange}
-          />
+          <InputGroup w={{ base: 'full', md: '280px' }}>
+            <InputLeftElement pointerEvents="none" color="accent">
+              <FiSearch aria-hidden />
+            </InputLeftElement>
+            <Input
+              value={query}
+              onChange={(event) => setQuery(event.target.value)}
+              placeholder="Search by name"
+              aria-label="Search products by name"
+              bg="surface"
+              borderColor="divider"
+              _focusVisible={{
+                borderColor: 'accent',
+                boxShadow: '0 0 0 1px var(--chakra-colors-accent)',
+              }}
+            />
+          </InputGroup>
           <Button
             ref={filterButtonRef}
             display={{ base: 'inline-flex', lg: 'none' }}
