@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useRef, useState } from 'react'
 import {
   Box,
   Button,
@@ -10,9 +10,6 @@ import {
   DrawerOverlay,
   Flex,
   Heading,
-  Input,
-  InputGroup,
-  InputLeftElement,
   Menu,
   MenuButton,
   MenuItem,
@@ -22,7 +19,7 @@ import {
   useColorModeValue,
   useDisclosure,
 } from '@chakra-ui/react'
-import { FiChevronDown, FiSearch, FiSliders } from 'react-icons/fi'
+import { FiChevronDown, FiSliders } from 'react-icons/fi'
 import { useSearchParams } from 'react-router-dom'
 import { CategoryLinks } from '../components/CategoryNav'
 import ProductCard from '../components/ProductCard'
@@ -50,31 +47,6 @@ const CataloguePage = () => {
   const sort: SortOption = sortOptions.some((option) => option.value === sortParam)
     ? (sortParam as SortOption)
     : 'newest'
-  const [query, setQuery] = useState(queryParam)
-  const lastSyncedRef = useRef(queryParam)
-
-  useEffect(() => {
-    if (lastSyncedRef.current === queryParam) return
-    lastSyncedRef.current = queryParam
-    setQuery(queryParam)
-  }, [queryParam])
-
-  useEffect(() => {
-    const timer = window.setTimeout(() => {
-      const trimmed = query.trim()
-      if (trimmed === queryParam) return
-      lastSyncedRef.current = trimmed
-      const next = new URLSearchParams(searchParams)
-      if (trimmed) {
-        next.set('q', trimmed)
-      } else {
-        next.delete('q')
-      }
-      setSearchParams(next, { replace: true })
-    }, 300)
-
-    return () => window.clearTimeout(timer)
-  }, [query, queryParam, searchParams, setSearchParams])
 
   const handleSortChange = (value: SortOption) => {
     const next = new URLSearchParams(searchParams)
@@ -95,7 +67,7 @@ const CataloguePage = () => {
     quickView.onClose()
   }
 
-  const term = query.trim().toLowerCase()
+  const term = queryParam.trim().toLowerCase()
   const filtered = (category ? getByCategory(category) : getAllProducts()).filter((product) => {
     if (!term) return true
     return [product.name, product.description, product.category, ...product.colors]
@@ -163,23 +135,6 @@ const CataloguePage = () => {
           align="center"
           direction={{ base: 'column', sm: 'row' }}
         >
-          <InputGroup w={{ base: 'full', md: '260px' }}>
-            <InputLeftElement pointerEvents="none" color="accent">
-              <FiSearch aria-hidden />
-            </InputLeftElement>
-            <Input
-              value={query}
-              onChange={(event) => setQuery(event.target.value)}
-              placeholder="Search by name"
-              aria-label="Search products by name"
-              bg="surface"
-              borderColor="divider"
-              _focusVisible={{
-                borderColor: 'accent',
-                boxShadow: '0 0 0 1px var(--chakra-colors-accent)',
-              }}
-            />
-          </InputGroup>
           <Menu matchWidth>
             <MenuButton
               as={Button}
@@ -257,8 +212,8 @@ const CataloguePage = () => {
             No pieces found
           </Heading>
           <Text opacity={0.8} maxW="md" mx="auto">
-            {query.trim()
-              ? `No results for “${query.trim()}”. Try a different name.`
+            {queryParam.trim()
+              ? `No results for “${queryParam.trim()}”. Try a different name.`
               : 'There are no products in this selection yet. Try another category.'}
           </Text>
         </Box>
