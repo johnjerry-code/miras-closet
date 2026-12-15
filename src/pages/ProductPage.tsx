@@ -1,5 +1,20 @@
 import { useState } from 'react'
-import { Badge, Box, Button, Grid, Heading, HStack, Image, Stack, Text } from '@chakra-ui/react'
+import {
+  Badge,
+  Box,
+  Button,
+  Grid,
+  Heading,
+  HStack,
+  IconButton,
+  Image,
+  Input,
+  Stack,
+  Text,
+  Wrap,
+  WrapItem,
+} from '@chakra-ui/react'
+import { FiMinus, FiPlus } from 'react-icons/fi'
 import { useParams } from 'react-router-dom'
 import { categoryLabels } from '../data/categories'
 import { getById } from '../data/products'
@@ -81,6 +96,134 @@ const ProductGallery = ({ images, name }: ProductGalleryProps) => {
   )
 }
 
+interface PurchaseOptionsProps {
+  sizes: string[]
+  colors: string[]
+}
+
+const PurchaseOptions = ({ sizes, colors }: PurchaseOptionsProps) => {
+  const [selectedSize, setSelectedSize] = useState(sizes[0] ?? '')
+  const [selectedColor, setSelectedColor] = useState(colors[0] ?? '')
+  const [quantity, setQuantity] = useState(1)
+
+  const updateQuantity = (value: number) => {
+    if (Number.isNaN(value)) return
+    setQuantity(Math.max(1, Math.min(99, Math.floor(value))))
+  }
+
+  return (
+    <Stack spacing={5} w="full" pt={2}>
+      <Box>
+        <Text fontSize="sm" fontWeight="semibold" mb={3}>
+          Size
+        </Text>
+        <Wrap spacing={2}>
+          {sizes.map((size) => {
+            const isSelected = size === selectedSize
+            return (
+              <WrapItem key={size}>
+                <Button
+                  size="sm"
+                  variant="outline"
+                  borderRadius="pill"
+                  borderColor={isSelected ? 'accent' : 'divider'}
+                  bg={isSelected ? 'navBg' : 'transparent'}
+                  color={isSelected ? 'navText' : 'appText'}
+                  onClick={() => setSelectedSize(size)}
+                  aria-pressed={isSelected}
+                  _hover={{ borderColor: 'accent' }}
+                  _focusVisible={{
+                    outline: '2px solid',
+                    outlineColor: 'accent',
+                    outlineOffset: '2px',
+                  }}
+                >
+                  {size}
+                </Button>
+              </WrapItem>
+            )
+          })}
+        </Wrap>
+      </Box>
+
+      <Box>
+        <Text fontSize="sm" fontWeight="semibold" mb={3}>
+          Color
+        </Text>
+        <Wrap spacing={2}>
+          {colors.map((color) => {
+            const isSelected = color === selectedColor
+            return (
+              <WrapItem key={color}>
+                <Button
+                  size="sm"
+                  variant="outline"
+                  borderRadius="pill"
+                  borderColor={isSelected ? 'accent' : 'divider'}
+                  bg={isSelected ? 'navBg' : 'transparent'}
+                  color={isSelected ? 'navText' : 'appText'}
+                  onClick={() => setSelectedColor(color)}
+                  aria-pressed={isSelected}
+                  _hover={{ borderColor: 'accent' }}
+                  _focusVisible={{
+                    outline: '2px solid',
+                    outlineColor: 'accent',
+                    outlineOffset: '2px',
+                  }}
+                >
+                  {color}
+                </Button>
+              </WrapItem>
+            )
+          })}
+        </Wrap>
+      </Box>
+
+      <Box>
+        <Text fontSize="sm" fontWeight="semibold" mb={3} id="quantity-label">
+          Quantity
+        </Text>
+        <HStack spacing={3}>
+          <IconButton
+            aria-label="Decrease quantity"
+            icon={<FiMinus />}
+            variant="outline"
+            borderColor="divider"
+            onClick={() => updateQuantity(quantity - 1)}
+            isDisabled={quantity <= 1}
+            _hover={{ borderColor: 'accent' }}
+          />
+          <Input
+            aria-labelledby="quantity-label"
+            type="number"
+            min={1}
+            max={99}
+            value={quantity}
+            onChange={(event) => updateQuantity(Number(event.target.value))}
+            w="72px"
+            textAlign="center"
+            bg="surface"
+            borderColor="divider"
+            _focusVisible={{
+              borderColor: 'accent',
+              boxShadow: '0 0 0 1px var(--chakra-colors-accent)',
+            }}
+          />
+          <IconButton
+            aria-label="Increase quantity"
+            icon={<FiPlus />}
+            variant="outline"
+            borderColor="divider"
+            onClick={() => updateQuantity(quantity + 1)}
+            isDisabled={quantity >= 99}
+            _hover={{ borderColor: 'accent' }}
+          />
+        </HStack>
+      </Box>
+    </Stack>
+  )
+}
+
 const ProductPage = () => {
   const { id } = useParams()
   const product = id ? getById(id) : undefined
@@ -144,6 +287,7 @@ const ProductPage = () => {
           <Text fontSize={{ base: 'md', md: 'lg' }} lineHeight="tall" maxW="60ch">
             {product.description}
           </Text>
+          <PurchaseOptions key={product.id} sizes={product.sizes} colors={product.colors} />
         </Stack>
       </Grid>
     </Box>
