@@ -13,16 +13,27 @@ import {
   Input,
   InputGroup,
   InputLeftElement,
+  Menu,
+  MenuButton,
+  MenuItem,
+  MenuList,
   SimpleGrid,
   Text,
+  useColorModeValue,
   useDisclosure,
 } from '@chakra-ui/react'
-import { FiSearch, FiSliders } from 'react-icons/fi'
+import { FiChevronDown, FiSearch, FiSliders } from 'react-icons/fi'
 import { useSearchParams } from 'react-router-dom'
 import { CategoryLinks } from '../components/CategoryNav'
 import ProductCard from '../components/ProductCard'
 import { categories, categoryLabels, type Category } from '../data/categories'
-import { getAllProducts, getByCategory } from '../data/products'
+import { getAllProducts, getByCategory, sortProducts, type SortOption } from '../data/products'
+
+const sortOptions: { value: SortOption; label: string }[] = [
+  { value: 'newest', label: 'Newest' },
+  { value: 'price-asc', label: 'Price: low to high' },
+  { value: 'price-desc', label: 'Price: high to low' },
+]
 
 const CataloguePage = () => {
   const { isOpen, onOpen, onClose } = useDisclosure()
@@ -31,6 +42,10 @@ const CataloguePage = () => {
   const selected = searchParams.get('category')
   const category = categories.includes(selected as Category) ? (selected as Category) : null
   const queryParam = searchParams.get('q') ?? ''
+  const sortParam = searchParams.get('sort')
+  const sort: SortOption = sortOptions.some((option) => option.value === sortParam)
+    ? (sortParam as SortOption)
+    : 'newest'
   const [query, setQuery] = useState(queryParam)
   const lastSyncedRef = useRef(queryParam)
 
@@ -57,10 +72,23 @@ const CataloguePage = () => {
     return () => window.clearTimeout(timer)
   }, [query, queryParam, searchParams, setSearchParams])
 
+  const handleSortChange = (value: SortOption) => {
+    const next = new URLSearchParams(searchParams)
+    if (value === 'newest') {
+      next.delete('sort')
+    } else {
+      next.set('sort', value)
+    }
+    setSearchParams(next, { replace: true })
+  }
+
   const term = query.trim().toLowerCase()
-  const products = (category ? getByCategory(category) : getAllProducts()).filter((product) =>
+  const filtered = (category ? getByCategory(category) : getAllProducts()).filter((product) =>
     term ? product.name.toLowerCase().includes(term) : true,
   )
+  const products = sortProducts(filtered, sort)
+  const currentSortLabel = sortOptions.find((option) => option.value === sort)?.label ?? 'Newest'
+  const optionHoverBg = useColorModeValue('blackAlpha.100', 'whiteAlpha.200')
 
   return (
     <Box
@@ -108,7 +136,7 @@ const CataloguePage = () => {
           align="center"
           direction={{ base: 'column', sm: 'row' }}
         >
-          <InputGroup w={{ base: 'full', md: '280px' }}>
+          <InputGroup w={{ base: 'full', md: '260px' }}>
             <InputLeftElement pointerEvents="none" color="accent">
               <FiSearch aria-hidden />
             </InputLeftElement>
@@ -125,6 +153,47 @@ const CataloguePage = () => {
               }}
             />
           </InputGroup>
+          <Menu matchWidth>
+            <MenuButton
+              as={Button}
+              rightIcon={<FiChevronDown aria-hidden />}
+              variant="outline"
+              bg="surface"
+              borderColor="divider"
+              w={{ base: 'full', sm: '220px' }}
+              textAlign="left"
+              fontWeight="normal"
+              aria-label={`Sort products: ${currentSortLabel}`}
+              _hover={{ borderColor: 'accent' }}
+              _active={{ bg: 'surface' }}
+              _expanded={{ borderColor: 'accent' }}
+            >
+              {currentSortLabel}
+            </MenuButton>
+            <MenuList bg="surface" borderColor="divider" minW="0">
+              {sortOptions.map((option) => {
+                const isSelected = sort === option.value
+                return (
+                  <MenuItem
+                    key={option.value}
+                    onClick={() => handleSortChange(option.value)}
+                    bg={isSelected ? 'navBg' : 'transparent'}
+                    color={isSelected ? 'navText' : 'appText'}
+                    _hover={{
+                      bg: isSelected ? 'navBg' : optionHoverBg,
+                      color: isSelected ? 'navText' : 'appText',
+                    }}
+                    _focus={{
+                      bg: isSelected ? 'navBg' : optionHoverBg,
+                      color: isSelected ? 'navText' : 'appText',
+                    }}
+                  >
+                    {option.label}
+                  </MenuItem>
+                )
+              })}
+            </MenuList>
+          </Menu>
           <Button
             ref={filterButtonRef}
             display={{ base: 'inline-flex', lg: 'none' }}
