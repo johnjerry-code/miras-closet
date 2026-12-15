@@ -11,6 +11,7 @@ import {
   Stack,
   Text,
   VStack,
+  useToast,
 } from '@chakra-ui/react'
 import { useEffect, useState } from 'react'
 import { useForm } from 'react-hook-form'
@@ -32,6 +33,7 @@ type CheckoutFormValues = z.infer<typeof checkoutSchema>
 
 const CheckoutPage = () => {
   const { state, dispatch } = useCart()
+  const toast = useToast()
   const [clearTimer, setClearTimer] = useState<number | null>(null)
   const [whatsAppUrl, setWhatsAppUrl] = useState<string | null>(null)
   const {
@@ -55,6 +57,14 @@ const CheckoutPage = () => {
     setWhatsAppUrl(url)
     const popup = window.open(url, '_blank', 'noopener,noreferrer')
     if (!popup) window.location.assign(url)
+    toast({
+      title: 'Order details ready',
+      description: 'Complete your order in WhatsApp. Your cart will clear in 3 minutes.',
+      status: 'success',
+      duration: 5000,
+      isClosable: true,
+      position: 'top',
+    })
     if (clearTimer !== null) window.clearTimeout(clearTimer)
     const timerId = window.setTimeout(() => {
       dispatch({ type: 'clear' })
