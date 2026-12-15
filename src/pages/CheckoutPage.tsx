@@ -41,7 +41,7 @@ const CheckoutPage = () => {
   }
 
   return (
-    <Box as="section" maxW="720px">
+    <Box as="section" maxW="720px" mx="auto" w="full">
       <VStack align="flex-start" spacing={2} mb={8}>
         <Heading as="h1" fontFamily="heading" color="appText">
           Checkout
