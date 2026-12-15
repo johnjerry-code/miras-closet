@@ -1,0 +1,102 @@
+import { zodResolver } from '@hookform/resolvers/zod'
+import {
+  Box,
+  Button,
+  FormControl,
+  FormErrorMessage,
+  FormLabel,
+  Heading,
+  Input,
+  Stack,
+  Text,
+  VStack,
+} from '@chakra-ui/react'
+import { useForm } from 'react-hook-form'
+import { z } from 'zod'
+
+const checkoutSchema = z.object({
+  name: z.string().trim().min(2, 'Name must be at least 2 characters'),
+  phone: z
+    .string()
+    .trim()
+    .min(10, 'Enter a valid phone number')
+    .regex(/^[0-9+()\-\s]+$/, 'Enter a valid phone number'),
+  deliveryLocation: z.string().trim().min(5, 'Delivery location must be at least 5 characters'),
+})
+
+type CheckoutFormValues = z.infer<typeof checkoutSchema>
+
+const CheckoutPage = () => {
+  const {
+    register,
+    handleSubmit,
+    formState: { errors, isSubmitting },
+  } = useForm<CheckoutFormValues>({
+    resolver: zodResolver(checkoutSchema),
+    defaultValues: { name: '', phone: '', deliveryLocation: '' },
+  })
+
+  const onSubmit = (values: CheckoutFormValues) => {
+    void values
+  }
+
+  return (
+    <Box as="section" maxW="720px">
+      <VStack align="flex-start" spacing={2} mb={8}>
+        <Heading as="h1" fontFamily="heading" color="appText">
+          Checkout
+        </Heading>
+        <Text opacity={0.85}>Enter your details so we can confirm your order on WhatsApp.</Text>
+      </VStack>
+
+      <Box
+        as="form"
+        onSubmit={handleSubmit(onSubmit)}
+        bg="surface"
+        borderWidth="1px"
+        borderColor="divider"
+        borderRadius="2xl"
+        p={{ base: 5, md: 8 }}
+      >
+        <Stack spacing={5}>
+          <FormControl isInvalid={!!errors.name} isRequired>
+            <FormLabel htmlFor="name">Full name</FormLabel>
+            <Input id="name" autoComplete="name" {...register('name')} />
+            <FormErrorMessage>{errors.name?.message}</FormErrorMessage>
+          </FormControl>
+
+          <FormControl isInvalid={!!errors.phone} isRequired>
+            <FormLabel htmlFor="phone">Phone number</FormLabel>
+            <Input id="phone" type="tel" autoComplete="tel" {...register('phone')} />
+            <FormErrorMessage>{errors.phone?.message}</FormErrorMessage>
+          </FormControl>
+
+          <FormControl isInvalid={!!errors.deliveryLocation} isRequired>
+            <FormLabel htmlFor="deliveryLocation">Delivery location</FormLabel>
+            <Input
+              id="deliveryLocation"
+              autoComplete="street-address"
+              placeholder="Area, city, or landmark"
+              {...register('deliveryLocation')}
+            />
+            <FormErrorMessage>{errors.deliveryLocation?.message}</FormErrorMessage>
+          </FormControl>
+
+          <Button
+            type="submit"
+            bg="accent"
+            color="ink"
+            borderRadius="pill"
+            _hover={{ bg: 'accent', opacity: 0.9 }}
+            isLoading={isSubmitting}
+            alignSelf="flex-start"
+          >
+            Continue
+          </Button>
+        </Stack>
+      </Box>
+    </Box>
+  )
+}
+
+export default CheckoutPage

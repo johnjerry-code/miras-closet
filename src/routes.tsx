@@ -2,6 +2,7 @@ import type { RouteRecord } from 'vite-react-ssg'
 import RootLayout from './layouts/RootLayout'
 import AboutPage from './pages/AboutPage'
 import CataloguePage from './pages/CataloguePage'
+import CheckoutPage from './pages/CheckoutPage'
 import ContactPage from './pages/ContactPage'
 import HomePage from './pages/HomePage'
 import NotFoundPage from './pages/NotFoundPage'
@@ -23,6 +24,7 @@ export const routes: RouteRecord[] = [
         element: <ProductPage />,
         getStaticPaths: () => products.map((product) => `product/${product.id}`),
       },
+      { path: 'checkout', element: <CheckoutPage /> },
       { path: 'about', element: <AboutPage /> },
       { path: 'contact', element: <ContactPage /> },
       { path: 'shipping-returns', element: <ShippingReturnsPage /> },

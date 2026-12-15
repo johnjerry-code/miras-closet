@@ -19,6 +19,7 @@ import {
   VStack,
 } from '@chakra-ui/react'
 import { FiMinus, FiPlus, FiTrash2 } from 'react-icons/fi'
+import { Link as RouterLink } from 'react-router-dom'
 import { useCart } from '../features/cart/useCart'
 
 const formatPrice = (price: number) =>
@@ -135,12 +136,15 @@ const CartDrawer = ({ isOpen, onClose, finalFocusRef }: CartDrawerProps) => {
             </Text>
           </Flex>
           <Button
+            as={RouterLink}
+            to="/checkout"
             w="full"
             bg="accent"
             color="ink"
             borderRadius="pill"
             _hover={{ bg: 'accent', opacity: 0.9 }}
             isDisabled={state.items.length === 0}
+            onClick={onClose}
           >
             Checkout
           </Button>
