@@ -11,8 +11,11 @@ import {
   Text,
   VStack,
 } from '@chakra-ui/react'
+import { useEffect, useState } from 'react'
 import { useForm } from 'react-hook-form'
 import { z } from 'zod'
+import { useCart } from '../features/cart/useCart'
+import { buildWhatsAppUrl } from '../features/cart/whatsapp'
 
 const checkoutSchema = z.object({
   name: z.string().trim().min(2, 'Name must be at least 2 characters'),
@@ -27,6 +30,8 @@ const checkoutSchema = z.object({
 type CheckoutFormValues = z.infer<typeof checkoutSchema>
 
 const CheckoutPage = () => {
+  const { state, dispatch } = useCart()
+  const [clearTimer, setClearTimer] = useState<number | null>(null)
   const {
     register,
     handleSubmit,
@@ -36,8 +41,22 @@ const CheckoutPage = () => {
     defaultValues: { name: '', phone: '', deliveryLocation: '' },
   })
 
+  useEffect(() => {
+    return () => {
+      if (clearTimer !== null) window.clearTimeout(clearTimer)
+    }
+  }, [clearTimer])
+
   const onSubmit = (values: CheckoutFormValues) => {
-    void values
+    if (state.items.length === 0) return
+    const url = buildWhatsAppUrl(values, state.items)
+    window.open(url, '_blank', 'noopener,noreferrer')
+    if (clearTimer !== null) window.clearTimeout(clearTimer)
+    const timerId = window.setTimeout(() => {
+      dispatch({ type: 'clear' })
+      setClearTimer(null)
+    }, 180000)
+    setClearTimer(timerId)
   }
 
   return (
@@ -89,9 +108,10 @@ const CheckoutPage = () => {
             borderRadius="pill"
             _hover={{ bg: 'accent', opacity: 0.9 }}
             isLoading={isSubmitting}
+            isDisabled={state.items.length === 0}
             alignSelf="flex-start"
           >
-            Continue
+            Place order on WhatsApp
           </Button>
         </Stack>
       </Box>
