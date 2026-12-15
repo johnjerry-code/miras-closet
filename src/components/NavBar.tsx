@@ -126,13 +126,7 @@ const NavBar = () => {
           ))}
         </HStack>
 
-        <Box
-          as="form"
-          onSubmit={handleSearch}
-          flex={{ base: 1, lg: '0 0 260px' }}
-          minW={0}
-          mx={{ base: 2, lg: 0 }}
-        >
+        <Box as="form" onSubmit={handleSearch} flex="1" minW={0} mx={{ base: 2, lg: 6 }}>
           <InputGroup size="sm" w="full">
             <InputLeftElement pointerEvents="none" color="navAccent">
               <FiSearch />
