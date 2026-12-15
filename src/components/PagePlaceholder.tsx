@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react'
 import { Box, Heading, Text } from '@chakra-ui/react'
 
-type PagePlaceholderProps = {
+interface PagePlaceholderProps {
   title: string
   description?: string
   children?: ReactNode

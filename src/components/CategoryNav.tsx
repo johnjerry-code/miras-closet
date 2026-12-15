@@ -2,7 +2,7 @@ import { Box, Heading, Link, Stack } from '@chakra-ui/react'
 import { Link as RouterLink, useLocation, useSearchParams } from 'react-router-dom'
 import { categories, categoryLabels, type Category } from '../data/categories'
 
-type CategoryLinkProps = {
+interface CategoryLinkProps {
   to: string
   label: string
   active: boolean
@@ -31,8 +31,9 @@ const CategoryLink = ({ to, label, active, onNavigate }: CategoryLinkProps) => (
   </Link>
 )
 
-type CategoryLinksProps = {
+interface CategoryLinksProps {
   onNavigate?: () => void
+  variant?: 'desktop' | 'mobile'
 }
 
 export const CategoryLinks = ({ onNavigate }: CategoryLinksProps) => {

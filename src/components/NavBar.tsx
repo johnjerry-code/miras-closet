@@ -28,7 +28,7 @@ const links = [
   { label: 'Contact', to: '/contact' },
 ]
 
-type NavItemProps = {
+interface NavItemProps {
   label: string
   to: string
 }
