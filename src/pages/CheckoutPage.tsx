@@ -23,7 +23,7 @@ const checkoutSchema = z.object({
     .string()
     .trim()
     .min(10, 'Enter a valid phone number')
-    .regex(/^[0-9+()\-\s]+$/, 'Enter a valid phone number'),
+    .regex(/^\d+$/, 'Enter numbers only'),
   deliveryLocation: z.string().trim().min(5, 'Delivery location must be at least 5 characters'),
 })
 
@@ -86,7 +86,17 @@ const CheckoutPage = () => {
 
           <FormControl isInvalid={!!errors.phone} isRequired>
             <FormLabel htmlFor="phone">Phone number</FormLabel>
-            <Input id="phone" type="tel" autoComplete="tel" {...register('phone')} />
+            <Input
+              id="phone"
+              type="tel"
+              inputMode="numeric"
+              autoComplete="tel"
+              {...register('phone', {
+                onChange: (event) => {
+                  event.target.value = event.target.value.replace(/\D/g, '')
+                },
+              })}
+            />
             <FormErrorMessage>{errors.phone?.message}</FormErrorMessage>
           </FormControl>
 
