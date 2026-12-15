@@ -33,5 +33,8 @@ export const buildOrderMessage = (details: CheckoutDetails, items: CartItem[]): 
 
 export const buildWhatsAppUrl = (details: CheckoutDetails, items: CartItem[]): string => {
   const message = buildOrderMessage(details, items)
-  return `https://wa.me/${config.whatsappNumber}?text=${encodeURIComponent(message)}`
+  const target = config.whatsappNumber
+  const base = target.startsWith('http') ? target : `https://wa.me/${target}`
+  const separator = base.includes('?') ? '&' : '?'
+  return `${base}${separator}text=${encodeURIComponent(message)}`
 }

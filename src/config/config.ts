@@ -6,7 +6,7 @@ export const config = {
       'Browse dresses, bags, heels and jewelry, build your cart, and order in seconds via WhatsApp.',
     url: '',
   },
-  whatsappNumber: '233XXXXXXXXX',
+  whatsappNumber: 'https://rebrand.ly/placeOder',
   social: {
     instagram: '',
     facebook: '',
