@@ -149,7 +149,7 @@ const NavBar = () => {
           </InputGroup>
         </Box>
 
-        <HStack spacing={1} flexShrink={0}>
+        <HStack spacing={3} flexShrink={0}>
           <Box position="relative">
             <IconButton
               ref={cartButtonRef}
