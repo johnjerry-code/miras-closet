@@ -1,9 +1,85 @@
-import { Badge, Box, Grid, Heading, HStack, Image, Stack, Text } from '@chakra-ui/react'
+import { useState } from 'react'
+import { Badge, Box, Button, Grid, Heading, HStack, Image, Stack, Text } from '@chakra-ui/react'
 import { useParams } from 'react-router-dom'
 import { categoryLabels } from '../data/categories'
 import { getById } from '../data/products'
 
 const formatPrice = (price: number) => `GH\u20B5 ${price.toLocaleString()}`
+
+interface ProductGalleryProps {
+  images: string[]
+  name: string
+}
+
+const ProductGallery = ({ images, name }: ProductGalleryProps) => {
+  const [selectedIndex, setSelectedIndex] = useState(0)
+  const selectedImage = images[selectedIndex] ?? images[0]
+
+  return (
+    <Stack spacing={4}>
+      <Box
+        borderWidth="1px"
+        borderColor="divider"
+        borderRadius="card"
+        overflow="hidden"
+        bg="surface"
+      >
+        <Box aspectRatio="4 / 5" bg="appBg">
+          <Image
+            src={selectedImage}
+            alt={`${name} image ${selectedIndex + 1}`}
+            w="100%"
+            h="100%"
+            objectFit="cover"
+          />
+        </Box>
+      </Box>
+      {images.length > 1 ? (
+        <HStack spacing={3} overflowX="auto" py={1} aria-label="Product images">
+          {images.map((image, index) => {
+            const isSelected = index === selectedIndex
+
+            return (
+              <Button
+                key={image}
+                onClick={() => setSelectedIndex(index)}
+                variant="unstyled"
+                minW="72px"
+                w="72px"
+                h="96px"
+                borderRadius="md"
+                overflow="hidden"
+                borderWidth="2px"
+                borderColor={isSelected ? 'accent' : 'divider'}
+                opacity={isSelected ? 1 : 0.72}
+                flexShrink={0}
+                _hover={{ opacity: 1, borderColor: 'accent' }}
+                _focusVisible={{
+                  outline: '2px solid',
+                  outlineColor: 'accent',
+                  outlineOffset: '2px',
+                }}
+                aria-label={`Show image ${index + 1} of ${images.length}`}
+                aria-pressed={isSelected}
+              >
+                <Image
+                  src={image}
+                  alt=""
+                  aria-hidden="true"
+                  w="100%"
+                  h="100%"
+                  objectFit="cover"
+                  loading="lazy"
+                  draggable={false}
+                />
+              </Button>
+            )
+          })}
+        </HStack>
+      ) : null}
+    </Stack>
+  )
+}
 
 const ProductPage = () => {
   const { id } = useParams()
@@ -25,17 +101,7 @@ const ProductPage = () => {
   return (
     <Box as="section" maxW="6xl" mx="auto" px="gutter" py={{ base: 8, md: 12 }}>
       <Grid templateColumns={{ base: '1fr', lg: '1.1fr 0.9fr' }} gap={{ base: 8, lg: 12 }}>
-        <Box
-          borderWidth="1px"
-          borderColor="divider"
-          borderRadius="card"
-          overflow="hidden"
-          bg="surface"
-        >
-          <Box aspectRatio="4 / 5" bg="appBg">
-            <Image src={product.images[0]} alt={product.name} w="100%" h="100%" objectFit="cover" />
-          </Box>
-        </Box>
+        <ProductGallery key={product.id} images={product.images} name={product.name} />
 
         <Stack spacing={5} align="flex-start" py={{ base: 0, lg: 4 }}>
           <Text
