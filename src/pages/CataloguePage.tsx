@@ -210,11 +210,32 @@ const CataloguePage = () => {
         </Flex>
       </Flex>
 
-      <SimpleGrid columns={{ base: 2, md: 3 }} spacing={{ base: 3, md: 5 }}>
-        {products.map((product) => (
-          <ProductCard key={product.id} product={product} />
-        ))}
-      </SimpleGrid>
+      {products.length > 0 ? (
+        <SimpleGrid columns={{ base: 2, md: 3 }} spacing={{ base: 3, md: 5 }}>
+          {products.map((product) => (
+            <ProductCard key={product.id} product={product} />
+          ))}
+        </SimpleGrid>
+      ) : (
+        <Box
+          borderWidth="1px"
+          borderColor="divider"
+          borderRadius="card"
+          bg="surface"
+          px={{ base: 6, md: 10 }}
+          py={{ base: 10, md: 14 }}
+          textAlign="center"
+        >
+          <Heading as="h2" fontFamily="heading" fontSize={{ base: 'xl', md: '2xl' }} mb={3}>
+            No pieces found
+          </Heading>
+          <Text opacity={0.8} maxW="md" mx="auto">
+            {query.trim()
+              ? `No results for “${query.trim()}”. Try a different name.`
+              : 'There are no products in this selection yet. Try another category.'}
+          </Text>
+        </Box>
+      )}
 
       <Drawer isOpen={isOpen} placement="left" onClose={onClose} finalFocusRef={filterButtonRef}>
         <DrawerOverlay />
