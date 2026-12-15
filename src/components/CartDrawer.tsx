@@ -18,7 +18,7 @@ import {
   Text,
   VStack,
 } from '@chakra-ui/react'
-import { FiTrash2 } from 'react-icons/fi'
+import { FiMinus, FiPlus, FiTrash2 } from 'react-icons/fi'
 import { useCart } from '../features/cart/useCart'
 
 const formatPrice = (price: number) =>
@@ -93,8 +93,29 @@ const CartDrawer = ({ isOpen, onClose, finalFocusRef }: CartDrawerProps) => {
                     <Text fontSize="sm" opacity={0.8}>
                       Color: {item.color}
                     </Text>
-                    <HStack justify="space-between" mt={3} spacing={3}>
-                      <Text fontSize="sm">Qty: {item.quantity}</Text>
+                    <HStack justify="space-between" mt={3} spacing={3} align="center">
+                      <HStack spacing={2}>
+                        <IconButton
+                          aria-label={`Decrease quantity of ${item.name}`}
+                          icon={<FiMinus />}
+                          size="xs"
+                          variant="outline"
+                          borderColor="divider"
+                          onClick={() => dispatch({ type: 'decrement', key: item.key })}
+                          isDisabled={item.quantity <= 1}
+                        />
+                        <Text fontSize="sm" minW="1ch" textAlign="center">
+                          {item.quantity}
+                        </Text>
+                        <IconButton
+                          aria-label={`Increase quantity of ${item.name}`}
+                          icon={<FiPlus />}
+                          size="xs"
+                          variant="outline"
+                          borderColor="divider"
+                          onClick={() => dispatch({ type: 'increment', key: item.key })}
+                        />
+                      </HStack>
                       <Text fontWeight="semibold">{formatPrice(item.price * item.quantity)}</Text>
                     </HStack>
                   </Box>
