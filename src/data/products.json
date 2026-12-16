@@ -11,8 +11,16 @@
       "/images/products/dresses/champagne-silk-slip-2.jpg",
       "/images/products/dresses/champagne-silk-slip-3.jpg"
     ],
-    "sizes": ["XS", "S", "M", "L"],
-    "colors": ["Champagne", "Ivory"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Champagne",
+      "Ivory"
+    ],
     "featured": true,
     "dateAdded": "2026-11-02"
   },
@@ -28,8 +36,15 @@
       "/images/products/dresses/ivory-embellished-gown-2.jpg",
       "/images/products/dresses/ivory-embellished-gown-3.jpg"
     ],
-    "sizes": ["S", "M", "L"],
-    "colors": ["Ivory", "Pearl"],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Ivory",
+      "Pearl"
+    ],
     "featured": true,
     "dateAdded": "2026-11-18"
   },
@@ -44,8 +59,17 @@
       "/images/products/dresses/midnight-evening-dress-2.jpg",
       "/images/products/dresses/midnight-evening-dress-3.jpg"
     ],
-    "sizes": ["XS", "S", "M", "L", "XL"],
-    "colors": ["Charcoal", "Black"],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Charcoal",
+      "Black"
+    ],
     "featured": false,
     "dateAdded": "2026-10-21"
   },
@@ -61,8 +85,12 @@
       "/images/products/bags/emerald-leather-handbag-2.jpg",
       "/images/products/bags/emerald-leather-handbag-3.jpg"
     ],
-    "sizes": ["One Size"],
-    "colors": ["Emerald"],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Emerald"
+    ],
     "featured": true,
     "dateAdded": "2026-11-09"
   },
@@ -77,8 +105,13 @@
       "/images/products/bags/cognac-leather-tote-2.jpg",
       "/images/products/bags/cognac-leather-tote-3.jpg"
     ],
-    "sizes": ["One Size"],
-    "colors": ["Cognac", "Chocolate"],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Cognac",
+      "Chocolate"
+    ],
     "featured": false,
     "dateAdded": "2026-09-27"
   },
@@ -94,8 +127,12 @@
       "/images/products/bags/two-tone-leather-handbag-2.jpg",
       "/images/products/bags/two-tone-leather-handbag-3.jpg"
     ],
-    "sizes": ["One Size"],
-    "colors": ["Black/Red"],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Black/Red"
+    ],
     "featured": false,
     "dateAdded": "2026-10-05"
   },
@@ -110,8 +147,18 @@
       "/images/products/heels/nude-leather-stilettos-2.jpg",
       "/images/products/heels/nude-leather-stilettos-3.jpg"
     ],
-    "sizes": ["36", "37", "38", "39", "40", "41"],
-    "colors": ["Nude", "Beige"],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "colors": [
+      "Nude",
+      "Beige"
+    ],
     "featured": true,
     "dateAdded": "2026-11-25"
   },
@@ -127,8 +174,16 @@
       "/images/products/heels/noir-ankle-strap-heels-2.jpg",
       "/images/products/heels/noir-ankle-strap-heels-3.jpg"
     ],
-    "sizes": ["36", "37", "38", "39", "40"],
-    "colors": ["Black"],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "colors": [
+      "Black"
+    ],
     "featured": false,
     "dateAdded": "2026-10-30"
   },
@@ -143,8 +198,12 @@
       "/images/products/jewelry/gold-heritage-set-2.jpg",
       "/images/products/jewelry/gold-heritage-set-3.jpg"
     ],
-    "sizes": ["One Size"],
-    "colors": ["Gold"],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
     "featured": true,
     "dateAdded": "2026-12-01"
   },
@@ -160,9 +219,1212 @@
       "/images/products/jewelry/pearl-evening-set-2.jpg",
       "/images/products/jewelry/pearl-evening-set-3.jpg"
     ],
-    "sizes": ["One Size"],
-    "colors": ["Pearl", "Silver"],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Pearl",
+      "Silver"
+    ],
     "featured": false,
     "dateAdded": "2026-11-14"
+  },
+  {
+    "id": "purple-structured-handbag",
+    "name": "Purple Structured Handbag",
+    "category": "bags",
+    "description": "A structured purple handbag with a polished silhouette and roomy carry space. A bold accent for day or evening looks.",
+    "price": 380,
+    "images": [
+      "/images/products/bags/purple-handbag-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Purple"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-03"
+  },
+  {
+    "id": "classic-ladies-tote",
+    "name": "Classic Ladies Tote",
+    "category": "bags",
+    "description": "A classic everyday tote with clean lines and comfortable shoulder carry. Easy to style with work or weekend outfits.",
+    "price": 350,
+    "images": [
+      "/images/products/bags/ladies-tote-bag-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Brown"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-05"
+  },
+  {
+    "id": "nikky-collection-handbag",
+    "name": "Nikky Collection Handbag",
+    "category": "bags",
+    "description": "A chic handbag from the Nikky collection with a refined finish and practical interior. Made for effortless everyday elegance.",
+    "price": 420,
+    "images": [
+      "/images/products/bags/nikky-collection-bag-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-06"
+  },
+  {
+    "id": "black-platform-ankle-heels",
+    "name": "Black Platform Ankle Heels",
+    "category": "heels",
+    "description": "Black platform heels with an ankle strap for a secure, confident fit. A sleek choice for parties and nights out.",
+    "price": 450,
+    "salePrice": 399,
+    "images": [
+      "/images/products/heels/black-platform-ankle-heels-1.jpg"
+    ],
+    "sizes": [
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-02"
+  },
+  {
+    "id": "classic-black-court-heels",
+    "name": "Classic Black Court Heels",
+    "category": "heels",
+    "description": "Classic black court heels with a clean pointed profile. A versatile pair that moves from office to occasion.",
+    "price": 360,
+    "images": [
+      "/images/products/heels/classic-black-heels-1.jpg"
+    ],
+    "sizes": [
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-04"
+  },
+  {
+    "id": "bowknot-rhinestone-heels",
+    "name": "Bowknot Rhinestone Heels",
+    "category": "heels",
+    "description": "Pointed heels finished with a bowknot and rhinestone detail. Elegant sparkle for weddings, dates, and special events.",
+    "price": 490,
+    "images": [
+      "/images/products/heels/bowknot-rhinestone-heels-1.jpg"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-07"
+  },
+  {
+    "id": "elegant-black-party-heels",
+    "name": "Elegant Black Party Heels",
+    "category": "heels",
+    "description": "Elegant black high heels with a glossy finish and flattering lift. Designed to complete a polished party look.",
+    "price": 410,
+    "images": [
+      "/images/products/heels/elegant-black-party-heels-1.jpg"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-08"
+  },
+  {
+    "id": "burgundy-peplum-dress",
+    "name": "Burgundy Peplum Dress",
+    "category": "dresses",
+    "description": "A burgundy peplum dress with a flattering waist and feminine shape. Perfect for dinners, events, and polished daytime wear.",
+    "price": 340,
+    "images": [
+      "/images/products/dresses/burgundy-peplum-dress-1.jpg",
+      "/images/products/dresses/burgundy-peplum-dress-2.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Burgundy"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-01"
+  },
+  {
+    "id": "striped-button-dress",
+    "name": "Striped Button Dress",
+    "category": "dresses",
+    "description": "A striped button-front dress with a light, easy fit. A casual-chic piece for warm days and relaxed outings.",
+    "price": 290,
+    "images": [
+      "/images/products/dresses/striped-button-dress-1.jpg",
+      "/images/products/dresses/striped-button-dress-2.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue/White"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-05"
+  },
+  {
+    "id": "blue-bell-sleeve-dress",
+    "name": "Blue Bell-Sleeve Dress",
+    "category": "dresses",
+    "description": "A vibrant blue dress with bell sleeves and a graceful peplum finish. A standout look for celebrations and special moments.",
+    "price": 360,
+    "images": [
+      "/images/products/dresses/blue-bell-sleeve-dress-1.jpg",
+      "/images/products/dresses/blue-bell-sleeve-dress-2.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Peacock Blue"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-09"
+  },
+  {
+    "id": "gold-watch-bracelet-set",
+    "name": "Gold Watch & Bracelet Set",
+    "category": "jewelry",
+    "description": "A coordinated gold watch and bracelet set with a refined, feminine glow. An easy gift-ready finishing touch.",
+    "price": 320,
+    "salePrice": 279,
+    "images": [
+      "/images/products/jewelry/gold-watch-bracelet-set-1.jpg",
+      "/images/products/jewelry/gold-watch-bracelet-set-2.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-02"
+  },
+  {
+    "id": "ruby-gold-jewelry-set",
+    "name": "Ruby Gold Jewelry Set",
+    "category": "jewelry",
+    "description": "A rich gold jewelry set accented with ruby-toned stones. Romantic and eye-catching for occasions that call for glamour.",
+    "price": 450,
+    "images": [
+      "/images/products/jewelry/ruby-gold-jewelry-set-1.jpg",
+      "/images/products/jewelry/ruby-gold-jewelry-set-2.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold",
+      "Ruby Red"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-04"
+  },
+  {
+    "id": "rhinestone-watch-set",
+    "name": "Rhinestone Watch Set",
+    "category": "jewelry",
+    "description": "A sparkling rhinestone watch set with classic detailing. Adds polished shine to everyday and dressy outfits.",
+    "price": 300,
+    "images": [
+      "/images/products/jewelry/rhinestone-watch-set-1.jpg",
+      "/images/products/jewelry/rhinestone-watch-set-2.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Silver",
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-06"
+  },
+  {
+    "id": "black-gold-watch-set",
+    "name": "Black & Gold Watch Set",
+    "category": "jewelry",
+    "description": "A bold black and gold watch set with matching accessories. A luxe statement for modern, confident styling.",
+    "price": 390,
+    "salePrice": 340,
+    "images": [
+      "/images/products/jewelry/black-gold-watch-set-1.jpg",
+      "/images/products/jewelry/black-gold-watch-set-2.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Black",
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-10"
+  },
+  {
+    "id": "casual-chic-dress",
+    "name": "Casual Chic Dress",
+    "category": "dresses",
+    "description": "An easy casual-chic dress with a flattering shape and soft everyday comfort. Simple to style for daytime plans.",
+    "price": 280,
+    "images": [
+      "/images/products/dresses/casual-chic-dress-1.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-11"
+  },
+  {
+    "id": "colorblock-drawstring-dress",
+    "name": "Colorblock Drawstring Dress",
+    "category": "dresses",
+    "description": "A relaxed colorblock dress with a side drawstring detail for adjustable shape. Comfortable, playful, and easy to wear.",
+    "price": 310,
+    "images": [
+      "/images/products/dresses/colorblock-drawstring-dress-1.jpg"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      "Multicolor"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-12"
+  },
+  {
+    "id": "1-7pcs-minimalist-stainless-steel-cross-chain-neck",
+    "name": "1-7pcs Minimalist Stainless Steel Cross Chain Necklaces, Casual",
+    "category": "jewelry",
+    "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
+    "price": 220,
+    "images": [
+      "/images/products/jewelry/1-7pcs-minimalist-stainless-steel-cross-chain-neck-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "1pc-7-mm-mens-luxury-chain-necklace-for",
+    "name": "1pc 7 Mm Men'S Luxury Chain Necklace For",
+    "category": "jewelry",
+    "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
+    "price": 220,
+    "images": [
+      "/images/products/jewelry/1pc-7-mm-mens-luxury-chain-necklace-for-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "1pc-gothic-retro-volcanic-stone-st-benedict-men-39",
+    "name": "1pc Gothic Retro Volcanic Stone St Benedict Men&#39;S",
+    "category": "jewelry",
+    "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
+    "price": 200,
+    "images": [
+      "/images/products/jewelry/1pc-gothic-retro-volcanic-stone-st-benedict-men-39-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "jewelry-piece-233976143137432804",
+    "name": "Jewelry Piece 233976143137432804",
+    "category": "jewelry",
+    "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
+    "price": 200,
+    "images": [
+      "/images/products/jewelry/jewelry-piece-233976143137432804-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "jewelry-piece-266064290483502895",
+    "name": "Jewelry Piece 266064290483502895",
+    "category": "jewelry",
+    "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
+    "price": 200,
+    "images": [
+      "/images/products/jewelry/jewelry-piece-266064290483502895-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "30-gorgeous-accessories-under-25-for-your-wedding",
+    "name": "30 Gorgeous Accessories Under $25 For Your Wedding",
+    "category": "jewelry",
+    "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
+    "price": 200,
+    "images": [
+      "/images/products/jewelry/30-gorgeous-accessories-under-25-for-your-wedding-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "jewelry-piece-892135007464259581",
+    "name": "Jewelry Piece 892135007464259581",
+    "category": "jewelry",
+    "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
+    "price": 200,
+    "images": [
+      "/images/products/jewelry/jewelry-piece-892135007464259581-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "jewelry-piece-921056561261900018",
+    "name": "Jewelry Piece 921056561261900018",
+    "category": "jewelry",
+    "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
+    "price": 200,
+    "images": [
+      "/images/products/jewelry/jewelry-piece-921056561261900018-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "aesthetic-everyday-outfit-jewellery",
+    "name": "Aesthetic Everyday Outfit Jewellery 🧚",
+    "category": "jewelry",
+    "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
+    "price": 200,
+    "images": [
+      "/images/products/jewelry/aesthetic-everyday-outfit-jewellery-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "elegant-gold-floral-necklace",
+    "name": "Elegant Gold Floral Necklace",
+    "category": "jewelry",
+    "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
+    "price": 220,
+    "images": [
+      "/images/products/jewelry/elegant-gold-floral-necklace-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "gold-butterfly-star-charm-necklace",
+    "name": "Gold Butterfly & Star Charm Necklace ✨🦋",
+    "category": "jewelry",
+    "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
+    "price": 220,
+    "images": [
+      "/images/products/jewelry/gold-butterfly-star-charm-necklace-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "howlite-and-hematite-mens-beaded-necklace-24",
+    "name": "Howlite And Hematite Mens Beaded Necklace - 24",
+    "category": "jewelry",
+    "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
+    "price": 220,
+    "images": [
+      "/images/products/jewelry/howlite-and-hematite-mens-beaded-necklace-24-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "luxury-gold-toned-cuban-chain-butterfly-pendant-ma",
+    "name": "Luxury Gold-Toned Cuban Chain Butterfly Pendant & Matching",
+    "category": "jewelry",
+    "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
+    "price": 200,
+    "images": [
+      "/images/products/jewelry/luxury-gold-toned-cuban-chain-butterfly-pendant-ma-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "luxury-silver-pendant-necklace-for-men-modern-mini",
+    "name": "Luxury Silver Pendant Necklace For Men Modern Minimalist",
+    "category": "jewelry",
+    "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
+    "price": 220,
+    "images": [
+      "/images/products/jewelry/luxury-silver-pendant-necklace-for-men-modern-mini-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "modern-jewellery-collection",
+    "name": "Modern Jewellery Collection",
+    "category": "jewelry",
+    "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
+    "price": 200,
+    "images": [
+      "/images/products/jewelry/modern-jewellery-collection-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "persoonlijke-naamketting-voor-heren-kroon-en-sterr",
+    "name": "Persoonlijke Naamketting Voor Heren, Kroon En Sterrenbeeld, Van",
+    "category": "jewelry",
+    "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
+    "price": 200,
+    "images": [
+      "/images/products/jewelry/persoonlijke-naamketting-voor-heren-kroon-en-sterr-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "premium-mens-jewelry-set-modern-elegance",
+    "name": "Premium Men'S Jewelry Set – Modern Elegance",
+    "category": "jewelry",
+    "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
+    "price": 450,
+    "images": [
+      "/images/products/jewelry/premium-mens-jewelry-set-modern-elegance-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "shop-off-daily-luxury-cry-minimalist-wristwatch-wa",
+    "name": "Shop Off Daily Luxury Cry Minimalist Wristwatch Wardrobe",
+    "category": "jewelry",
+    "description": "An elegant watch with a timeless, polished style. A beautiful accessory for everyday wear or special moments.",
+    "price": 320,
+    "images": [
+      "/images/products/jewelry/shop-off-daily-luxury-cry-minimalist-wristwatch-wa-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "this-minimal-gold-jewelry-look-is-pure-luxury",
+    "name": "This Minimal Gold Jewelry Look Is Pure Luxury",
+    "category": "jewelry",
+    "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
+    "price": 200,
+    "images": [
+      "/images/products/jewelry/this-minimal-gold-jewelry-look-is-pure-luxury-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "this-necklace-features-a-charming-design-with",
+    "name": "This Necklace Features A Charming Design With…",
+    "category": "jewelry",
+    "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
+    "price": 220,
+    "images": [
+      "/images/products/jewelry/this-necklace-features-a-charming-design-with-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "vintage-men-fashionable-stainless-steel-necklace-p",
+    "name": "Vintage Men Fashionable Stainless Steel Necklace Personalized Pop",
+    "category": "jewelry",
+    "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
+    "price": 220,
+    "images": [
+      "/images/products/jewelry/vintage-men-fashionable-stainless-steel-necklace-p-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "new-design-for-girls",
+    "name": "New Design For Girls",
+    "category": "jewelry",
+    "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
+    "price": 200,
+    "images": [
+      "/images/products/jewelry/new-design-for-girls-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "men-watch-set-1091067447267468664",
+    "name": "Men Watch Set 1091067447267468664",
+    "category": "jewelry",
+    "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
+    "price": 450,
+    "images": [
+      "/images/products/jewelry/men-watch-set-1091067447267468664-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "men-watch-set-1133640537483248524",
+    "name": "Men Watch Set 1133640537483248524",
+    "category": "jewelry",
+    "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
+    "price": 450,
+    "images": [
+      "/images/products/jewelry/men-watch-set-1133640537483248524-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "men-watch-set-1133640537483248529",
+    "name": "Men Watch Set 1133640537483248529",
+    "category": "jewelry",
+    "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
+    "price": 450,
+    "images": [
+      "/images/products/jewelry/men-watch-set-1133640537483248529-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "3pcs-mens-steel-quartz-watch-set-lion-crown",
+    "name": "3pcs Men’S Steel Quartz Watch Set Lion Crown",
+    "category": "jewelry",
+    "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
+    "price": 450,
+    "images": [
+      "/images/products/jewelry/3pcs-mens-steel-quartz-watch-set-lion-crown-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "3pcs-set-luxury-hiphop-business-mens-roman-numeral",
+    "name": "3pcs Set Luxury Hiphop Business Men'S Roman Numeral",
+    "category": "jewelry",
+    "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
+    "price": 450,
+    "images": [
+      "/images/products/jewelry/3pcs-set-luxury-hiphop-business-mens-roman-numeral-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "4pcs-men-quartz-watch-set-steel-band-round",
+    "name": "4Pcs Men Quartz Watch Set Steel Band Round",
+    "category": "jewelry",
+    "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
+    "price": 450,
+    "images": [
+      "/images/products/jewelry/4pcs-men-quartz-watch-set-steel-band-round-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "6pcs-set-fashion-womens-quartz-watch-stainless-ste",
+    "name": "6PCS Set Fashion Women'S Quartz Watch Stainless Steel",
+    "category": "jewelry",
+    "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
+    "price": 450,
+    "images": [
+      "/images/products/jewelry/6pcs-set-fashion-womens-quartz-watch-stainless-ste-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "deyros-luxury-mens-calendar-quartz-watch-gift-set",
+    "name": "DEYROS Luxury Men'S Calendar Quartz Watch Gift Set",
+    "category": "jewelry",
+    "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
+    "price": 450,
+    "images": [
+      "/images/products/jewelry/deyros-luxury-mens-calendar-quartz-watch-gift-set-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "luxury-4-in-1-mens-black-premium-gift-set",
+    "name": "Luxury 4-In-1 Men'S Black Premium Gift Set -",
+    "category": "jewelry",
+    "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
+    "price": 450,
+    "images": [
+      "/images/products/jewelry/luxury-4-in-1-mens-black-premium-gift-set-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "luxury-mens-quartz-watch-and-jewelry-set-three",
+    "name": "Luxury Men'S Quartz Watch And Jewelry Set Three",
+    "category": "jewelry",
+    "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
+    "price": 450,
+    "images": [
+      "/images/products/jewelry/luxury-mens-quartz-watch-and-jewelry-set-three-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "mens-quartz-watch-jewelry-set-roman-numeral-stainl",
+    "name": "Men'S Quartz Watch Jewelry Set Roman Numeral Stainless",
+    "category": "jewelry",
+    "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
+    "price": 450,
+    "images": [
+      "/images/products/jewelry/mens-quartz-watch-jewelry-set-roman-numeral-stainl-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "mens-watch-and-breslat",
+    "name": "Mens Watch And Breslat",
+    "category": "jewelry",
+    "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
+    "price": 450,
+    "images": [
+      "/images/products/jewelry/mens-watch-and-breslat-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "time-is-a-luxury-wear-it-well-with-our-exquisite",
+    "name": "“TIME IS A LUXURY WEAR IT WELL WITH OUR EXQUISITE…",
+    "category": "jewelry",
+    "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
+    "price": 450,
+    "images": [
+      "/images/products/jewelry/time-is-a-luxury-wear-it-well-with-our-exquisite-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "men-watch-878694577321569279",
+    "name": "Men Watch 878694577321569279",
+    "category": "jewelry",
+    "description": "A sleek men's watch with a refined look. Designed to elevate both casual and dressy outfits.",
+    "price": 320,
+    "images": [
+      "/images/products/jewelry/men-watch-878694577321569279-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "discover-the-mysteries-of-ancient-humans",
+    "name": "Discover The Mysteries Of Ancient Humans",
+    "category": "jewelry",
+    "description": "A sleek men's watch with a refined look. Designed to elevate both casual and dressy outfits.",
+    "price": 200,
+    "images": [
+      "/images/products/jewelry/discover-the-mysteries-of-ancient-humans-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "elegant-rose-gold-rhinestone-watch-with-floral-dia",
+    "name": "Elegant Rose Gold Rhinestone Watch With Floral Dial 🌸⌚",
+    "category": "jewelry",
+    "description": "A sleek men's watch with a refined look. Designed to elevate both casual and dressy outfits.",
+    "price": 320,
+    "images": [
+      "/images/products/jewelry/elegant-rose-gold-rhinestone-watch-with-floral-dia-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "luxury-black-gold-watch-for-men-premium-stylish-wr",
+    "name": "Luxury Black & Gold Watch For Men Premium Stylish Wristwatch",
+    "category": "jewelry",
+    "description": "A sleek men's watch with a refined look. Designed to elevate both casual and dressy outfits.",
+    "price": 320,
+    "images": [
+      "/images/products/jewelry/luxury-black-gold-watch-for-men-premium-stylish-wr-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "magical-mens-watch-style-that-say-it-all",
+    "name": "Magical Mens Watch Style That Say It All",
+    "category": "jewelry",
+    "description": "A sleek men's watch with a refined look. Designed to elevate both casual and dressy outfits.",
+    "price": 320,
+    "images": [
+      "/images/products/jewelry/magical-mens-watch-style-that-say-it-all-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "rolex-black-watch-for-men-all-black",
+    "name": "Rolex Black Watch For Men - All Black",
+    "category": "jewelry",
+    "description": "A sleek men's watch with a refined look. Designed to elevate both casual and dressy outfits.",
+    "price": 320,
+    "images": [
+      "/images/products/jewelry/rolex-black-watch-for-men-all-black-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "luxury-watchaesthetic-chronograph",
+    "name": "Luxury WatchAesthetic Chronograph 👇👇",
+    "category": "jewelry",
+    "description": "An elegant watch with a timeless, polished style. A beautiful accessory for everyday wear or special moments.",
+    "price": 320,
+    "images": [
+      "/images/products/jewelry/luxury-watchaesthetic-chronograph-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "shop-off-daily-green-sophisticated-watchaesthetic-",
+    "name": "Shop Off Daily Green Sophisticated WatchAesthetic Fashio",
+    "category": "jewelry",
+    "description": "An elegant watch with a timeless, polished style. A beautiful accessory for everyday wear or special moments.",
+    "price": 320,
+    "images": [
+      "/images/products/jewelry/shop-off-daily-green-sophisticated-watchaesthetic--1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "classic-ladies-watch-154",
+    "name": "Classic Ladies Watch 154",
+    "category": "jewelry",
+    "description": "An elegant watch with a timeless, polished style. A beautiful accessory for everyday wear or special moments.",
+    "price": 320,
+    "images": [
+      "/images/products/jewelry/classic-ladies-watch-154-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "luxury-jewelry",
+    "name": "Luxury Jewelry",
+    "category": "jewelry",
+    "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
+    "price": 200,
+    "images": [
+      "/images/products/jewelry/luxury-jewelry-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "luxury-womens-diamond-roman-numeral-quartz-watch",
+    "name": "✨ Luxury Women’S Diamond Roman Numeral Quartz Watch",
+    "category": "jewelry",
+    "description": "A sleek men's watch with a refined look. Designed to elevate both casual and dressy outfits.",
+    "price": 320,
+    "images": [
+      "/images/products/jewelry/luxury-womens-diamond-roman-numeral-quartz-watch-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "elegant-gold-necklace-set-with-matching-earrings",
+    "name": "✨ Elegant Gold Necklace Set With Matching Earrings",
+    "category": "jewelry",
+    "description": "A matching necklace and earring set with a delicate shine. An easy way to add elegance to any outfit.",
+    "price": 450,
+    "images": [
+      "/images/products/jewelry/elegant-gold-necklace-set-with-matching-earrings-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
+  },
+  {
+    "id": "jewelry-piece",
+    "name": "ｓｎｏｗ",
+    "category": "jewelry",
+    "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
+    "price": 200,
+    "images": [
+      "/images/products/jewelry/jewelry-piece-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-15"
   }
 ]
