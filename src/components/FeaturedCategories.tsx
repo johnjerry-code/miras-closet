@@ -1,7 +1,7 @@
 import { Box, Flex, Heading, Icon, Link, SimpleGrid, Text, VStack } from '@chakra-ui/react'
 import { FiArrowRight } from 'react-icons/fi'
 import { Link as RouterLink } from 'react-router-dom'
-import { categories, categoryLabels } from '../data/categories'
+import { categories, categoryDescriptions, categoryLabels } from '../data/categories'
 import { getByCategory } from '../data/products'
 import ProductCard from './ProductCard'
 
@@ -57,6 +57,9 @@ const FeaturedCategories = () => {
                   <Heading as="h3" fontFamily="heading" fontSize={{ base: '2xl', md: '3xl' }}>
                     {categoryLabels[category]}
                   </Heading>
+                  <Text mt={1} fontSize="sm" opacity={0.75}>
+                    {categoryDescriptions[category]}
+                  </Text>
                   <Text mt={1} fontSize="sm" opacity={0.75}>
                     {products.length} {products.length === 1 ? 'piece' : 'pieces'} to explore
                   </Text>

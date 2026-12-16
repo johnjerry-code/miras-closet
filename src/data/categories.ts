@@ -8,3 +8,10 @@ export const categoryLabels: Record<Category, string> = {
   heels: 'Heels',
   jewelry: 'Jewelry',
 }
+
+export const categoryDescriptions: Record<Category, string> = {
+  dresses: 'Silhouettes chosen for celebrations, evenings out and everything in between.',
+  bags: 'Polished pieces that carry your essentials and lift every outfit.',
+  heels: 'Statement soles for days that deserve an entrance.',
+  jewelry: 'Finishing touches with a little extra shine.',
+}
