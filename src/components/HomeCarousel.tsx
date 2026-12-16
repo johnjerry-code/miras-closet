@@ -133,7 +133,16 @@ const HomeCarousel = () => {
             w="100%"
             h="100%"
             objectFit="cover"
-            objectPosition="center"
+            objectPosition={
+              item.category === 'dresses' || item.category === 'bags' || item.category === 'heels'
+                ? 'center 60%'
+                : 'center'
+            }
+            transform={
+              item.category === 'dresses' || item.category === 'bags' || item.category === 'heels'
+                ? 'scale(0.92)'
+                : undefined
+            }
             opacity={index === current ? 1 : 0}
             transition={prefersReducedMotion ? 'none' : 'opacity 0.7s ease'}
             loading={index === 0 ? 'eager' : 'lazy'}

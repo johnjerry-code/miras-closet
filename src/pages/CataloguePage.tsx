@@ -24,11 +24,12 @@ import { useSearchParams } from 'react-router-dom'
 import { CategoryLinks } from '../components/CategoryNav'
 import ProductCard from '../components/ProductCard'
 import ProductQuickViewModal from '../components/ProductQuickViewModal'
-import { categories, categoryLabels, type Category } from '../data/categories'
+import { categories, categoryDescriptions, categoryLabels, type Category } from '../data/categories'
 import { getAllProducts, getByCategory, sortProducts, type SortOption } from '../data/products'
 import type { Product } from '../data/product'
 
 const sortOptions: { value: SortOption; label: string }[] = [
+  { value: 'all', label: 'All products' },
   { value: 'newest', label: 'Newest' },
   { value: 'price-asc', label: 'Price: low to high' },
   { value: 'price-desc', label: 'Price: high to low' },
@@ -46,11 +47,11 @@ const CataloguePage = () => {
   const sortParam = searchParams.get('sort')
   const sort: SortOption = sortOptions.some((option) => option.value === sortParam)
     ? (sortParam as SortOption)
-    : 'newest'
+    : 'all'
 
   const handleSortChange = (value: SortOption) => {
     const next = new URLSearchParams(searchParams)
-    if (value === 'newest') {
+    if (value === 'all') {
       next.delete('sort')
     } else {
       next.set('sort', value)
@@ -76,7 +77,7 @@ const CataloguePage = () => {
       .includes(term)
   })
   const searched =
-    term && sort === 'newest'
+    term && (sort === 'all' || sort === 'newest')
       ? [...filtered].sort((a, b) => {
           const aName = a.name.toLowerCase()
           const bName = b.name.toLowerCase()
@@ -86,7 +87,8 @@ const CataloguePage = () => {
         })
       : filtered
   const products = sortProducts(searched, sort)
-  const currentSortLabel = sortOptions.find((option) => option.value === sort)?.label ?? 'Newest'
+  const currentSortLabel =
+    sortOptions.find((option) => option.value === sort)?.label ?? 'All products'
   const optionHoverBg = useColorModeValue('blackAlpha.100', 'whiteAlpha.200')
 
   return (
@@ -122,8 +124,13 @@ const CataloguePage = () => {
             fontFamily="heading"
             fontSize={{ base: '3xl', md: '5xl' }}
           >
-            Catalogue
+            {category ? categoryLabels[category] : 'Catalogue'}
           </Heading>
+          {category ? (
+            <Text mt={2} maxW="2xl" opacity={0.8}>
+              {categoryDescriptions[category]}
+            </Text>
+          ) : null}
           <Text mt={2} opacity={0.8}>
             {products.length} {products.length === 1 ? 'piece' : 'pieces'}
           </Text>

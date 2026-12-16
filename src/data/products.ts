@@ -2,7 +2,7 @@ import type { Category } from './categories'
 import type { Product } from './product'
 import productsData from './products.json'
 
-export type SortOption = 'price-asc' | 'price-desc' | 'newest'
+export type SortOption = 'all' | 'price-asc' | 'price-desc' | 'newest'
 
 const products = productsData as unknown as Product[]
 
@@ -36,6 +36,8 @@ export function sortProducts(items: Product[], option: SortOption): Product[] {
   const sorted = [...items]
 
   switch (option) {
+    case 'all':
+      return sorted
     case 'price-asc':
       return sorted.sort((a, b) => effectivePrice(a) - effectivePrice(b))
     case 'price-desc':

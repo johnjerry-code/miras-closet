@@ -42,7 +42,7 @@ const FeaturedCategories = () => {
 
       <VStack spacing={{ base: 10, md: 14 }} align="stretch">
         {categories.map((category) => {
-          const products = getByCategory(category).slice(0, 4)
+          const products = getByCategory(category)
 
           return (
             <Box key={category} data-category={category}>
@@ -54,9 +54,21 @@ const FeaturedCategories = () => {
                 mb={{ base: 4, md: 5 }}
               >
                 <Box>
-                  <Heading as="h3" fontFamily="heading" fontSize={{ base: '2xl', md: '3xl' }}>
-                    {categoryLabels[category]}
-                  </Heading>
+                  <Link
+                    as={RouterLink}
+                    to={`/catalogue?category=${category}`}
+                    display="inline-block"
+                    _hover={{ color: 'accent', textDecoration: 'none' }}
+                    _focusVisible={{
+                      outline: '2px solid',
+                      outlineColor: 'accent',
+                      outlineOffset: '3px',
+                    }}
+                  >
+                    <Heading as="h3" fontFamily="heading" fontSize={{ base: '2xl', md: '3xl' }}>
+                      {categoryLabels[category]}
+                    </Heading>
+                  </Link>
                   <Text mt={1} fontSize="sm" opacity={0.75}>
                     {categoryDescriptions[category]}
                   </Text>

@@ -70,6 +70,16 @@ describe('search', () => {
 })
 
 describe('sortProducts', () => {
+  it('keeps original order for the all option without mutating the input', () => {
+    const input = getAllProducts()
+    const originalOrder = input.map((product) => product.id)
+
+    const sorted = sortProducts(input, 'all')
+
+    expect(sorted.map((product) => product.id)).toEqual(originalOrder)
+    expect(sorted).not.toBe(input)
+  })
+
   it('sorts by ascending effective price without mutating the input', () => {
     const input = getAllProducts()
     const originalOrder = input.map((product) => product.id)
