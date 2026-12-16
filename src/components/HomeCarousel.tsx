@@ -34,6 +34,10 @@ const slideCopy: Record<Category, { title: string; description: string }> = {
     title: 'A Little Sparkle',
     description: 'Finishing touches with a little extra shine.',
   },
+  'mens-casual': {
+    title: "Men's Casual, Made Easy",
+    description: 'Comfortable everyday pieces with an easy, relaxed style.',
+  },
 }
 
 const slides = categories.flatMap((category) => {
