@@ -3324,5 +3324,365 @@
     ],
     "featured": false,
     "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "cherry-red-pointed-heels",
+    "name": "Cherry Red Pointed Heels",
+    "category": "heels",
+    "description": "Bold cherry-red pointed heels with a sleek stiletto silhouette. A striking pair that instantly lifts any dressy look.",
+    "price": 420,
+    "salePrice": 365,
+    "images": [
+      "/images/products/heels/cherry-red-pointed-heels-1.jpg"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "colors": [
+      "Red"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "hot-pink-platform-pumps",
+    "name": "Hot Pink Platform Pumps",
+    "category": "heels",
+    "description": "Statement hot pink platform pumps with chunky heels and ankle straps. A fun, confident choice for parties and nights out.",
+    "price": 450,
+    "salePrice": 389,
+    "images": [
+      "/images/products/heels/hot-pink-platform-pumps-1.jpg"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "colors": [
+      "Hot Pink"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "rhinestone-strappy-heels",
+    "name": "Rhinestone Strappy Heels",
+    "category": "heels",
+    "description": "Glamorous rhinestone strappy heels with a sparkling finish. Perfect for weddings, dinners, and special occasions.",
+    "price": 480,
+    "salePrice": 415,
+    "images": [
+      "/images/products/heels/rhinestone-strappy-heels-1.jpg"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "colors": [
+      "Silver"
+    ],
+    "featured": true,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "black-lace-peep-toe-heels",
+    "name": "Black Lace Peep-Toe Heels",
+    "category": "heels",
+    "description": "Elegant black lace peep-toe heels with a delicate, feminine design. A romantic pick for events and evening wear.",
+    "price": 430,
+    "salePrice": 369,
+    "images": [
+      "/images/products/heels/black-lace-peep-toe-heels-1.jpg"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "pink-block-heel-mules",
+    "name": "Pink Block Heel Mules",
+    "category": "heels",
+    "description": "Chic pink block-heel mules with a modern square-toe shape. Comfortable height with an easy slip-on style.",
+    "price": 360,
+    "salePrice": 315,
+    "images": [
+      "/images/products/heels/pink-block-heel-mules-1.jpg"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "colors": [
+      "Pink"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "crystal-bow-slingback-heels",
+    "name": "Crystal Bow Slingback Heels",
+    "category": "heels",
+    "description": "Elegant slingback heels finished with a sparkling crystal bow. A graceful, dressy pair for standout moments.",
+    "price": 470,
+    "salePrice": 399,
+    "images": [
+      "/images/products/heels/crystal-bow-slingback-heels-1.jpg"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "colors": [
+      "Silver",
+      "Clear"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "black-gold-ankle-strap-heels",
+    "name": "Black & Gold Ankle-Strap Heels",
+    "category": "heels",
+    "description": "Sophisticated black pointed heels with gold ankle-strap detail. A polished pair that brings edge and elegance together.",
+    "price": 440,
+    "salePrice": 379,
+    "images": [
+      "/images/products/heels/black-gold-ankle-strap-heels-1.jpg"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "colors": [
+      "Black",
+      "Gold"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "black-patent-pointed-pumps",
+    "name": "Black Patent Pointed Pumps",
+    "category": "heels",
+    "description": "Classic black patent pointed pumps with a glossy finish and slim heel. A timeless essential for work and evenings.",
+    "price": 400,
+    "salePrice": 345,
+    "images": [
+      "/images/products/heels/black-patent-pointed-pumps-1.jpg"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "blue-clear-strap-heels",
+    "name": "Blue Clear-Strap Heels",
+    "category": "heels",
+    "description": "Light blue heels with modern clear straps and a sleek high heel. Fresh, feminine, and perfect for dressy occasions.",
+    "price": 390,
+    "salePrice": 335,
+    "images": [
+      "/images/products/heels/blue-clear-strap-heels-1.jpg"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "colors": [
+      "Blue",
+      "Clear"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "black-velvet-rhinestone-heels",
+    "name": "Black Velvet Rhinestone Heels",
+    "category": "heels",
+    "description": "Luxurious black velvet heels accented with rhinestone detail. A rich evening style with classic glamour.",
+    "price": 460,
+    "salePrice": 395,
+    "images": [
+      "/images/products/heels/black-velvet-rhinestone-heels-1.jpg"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "red-bow-pointed-pumps",
+    "name": "Red Bow Pointed Pumps",
+    "category": "heels",
+    "description": "Vibrant red pointed pumps topped with a bold bow detail. A playful yet elegant statement heel.",
+    "price": 410,
+    "salePrice": 355,
+    "images": [
+      "/images/products/heels/red-bow-pointed-pumps-1.jpg"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "colors": [
+      "Red"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "nude-wedge-sandals",
+    "name": "Nude Wedge Sandals",
+    "category": "heels",
+    "description": "Comfortable nude wedge sandals with a crisscross strap design. Easy height and everyday elegance for warm-weather looks.",
+    "price": 340,
+    "salePrice": 289,
+    "images": [
+      "/images/products/heels/nude-wedge-sandals-1.jpg"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "colors": [
+      "Nude"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "silver-strappy-heels",
+    "name": "Silver Strappy Heels",
+    "category": "heels",
+    "description": "Shimmery silver strappy heels with a sleek, minimal profile. The perfect finishing touch for party and evening outfits.",
+    "price": 430,
+    "salePrice": 369,
+    "images": [
+      "/images/products/heels/silver-strappy-heels-1.jpg"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "colors": [
+      "Silver"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "nude-bow-mesh-pumps",
+    "name": "Nude Bow Mesh Pumps",
+    "category": "heels",
+    "description": "Soft nude mesh pumps finished with a delicate bow. Light, elegant, and beautiful for special occasions.",
+    "price": 445,
+    "salePrice": 385,
+    "images": [
+      "/images/products/heels/nude-bow-mesh-pumps-1.jpg"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "colors": [
+      "Nude"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "black-red-sole-stilettos",
+    "name": "Black Red-Sole Stilettos",
+    "category": "heels",
+    "description": "Sleek black stilettos with a bold red sole for a classic high-fashion look. Sharp, confident, and unforgettable.",
+    "price": 490,
+    "salePrice": 425,
+    "images": [
+      "/images/products/heels/black-red-sole-stilettos-1.jpg"
+    ],
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "colors": [
+      "Black",
+      "Red"
+    ],
+    "featured": true,
+    "dateAdded": "2026-12-17"
   }
 ]
