@@ -36,8 +36,13 @@ const ProductCard = ({ product, headingLevel = 'h3', onQuickView }: ProductCardP
       borderRadius="card"
       overflow="hidden"
       boxShadow="sm"
-      transition="box-shadow 0.2s ease"
-      _hover={{ boxShadow: 'lg' }}
+      transition="transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease"
+      _hover={{
+        transform: 'translateY(-4px)',
+        boxShadow: 'xl',
+        borderColor: 'accent',
+      }}
+      className="group"
       role="group"
       position="relative"
     >
@@ -66,7 +71,8 @@ const ProductCard = ({ product, headingLevel = 'h3', onQuickView }: ProductCardP
             loading="lazy"
             draggable={false}
             opacity={imageLoaded ? 1 : 0}
-            transition="opacity 0.3s ease"
+            transition="opacity 0.3s ease, transform 0.3s ease"
+            _groupHover={{ transform: 'scale(1.05)' }}
             onLoad={() => setImageLoaded(true)}
             onError={() => setImageLoaded(true)}
           />
@@ -105,6 +111,8 @@ const ProductCard = ({ product, headingLevel = 'h3', onQuickView }: ProductCardP
               fontSize={{ base: 'sm', md: 'md' }}
               fontFamily="heading"
               noOfLines={2}
+              transition="color 0.2s ease"
+              _groupHover={{ color: 'accent' }}
             >
               {product.name}
             </Heading>
