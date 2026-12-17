@@ -3076,5 +3076,253 @@
     ],
     "featured": false,
     "dateAdded": "2026-12-16"
+  },
+  {
+    "id": "beige-top-handle-crossbody",
+    "name": "Beige Top-Handle Crossbody Bag",
+    "category": "bags",
+    "description": "A chic beige top-handle bag with a detachable crossbody strap and secure zipper closure. Compact, polished, and perfect for everyday essentials.",
+    "price": 320,
+    "salePrice": 279,
+    "images": [
+      "/images/products/bags/beige-top-handle-crossbody-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Beige"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "black-crescent-sling-bag",
+    "name": "Black Crescent Sling Bag",
+    "category": "bags",
+    "description": "A sleek black crescent sling bag with an adjustable strap and lightweight feel. A modern grab-and-go style for daily outings.",
+    "price": 260,
+    "salePrice": 219,
+    "images": [
+      "/images/products/bags/black-crescent-sling-bag-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "monogram-shoulder-bag",
+    "name": "Monogram Shoulder Bag",
+    "category": "bags",
+    "description": "A stylish monogram shoulder bag with a structured shape and comfortable strap. Adds a classic statement to casual and dressy looks.",
+    "price": 350,
+    "salePrice": 299,
+    "images": [
+      "/images/products/bags/monogram-shoulder-bag-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Brown",
+      "Tan"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "canvas-crossbody-bag",
+    "name": "Canvas Crossbody Bag",
+    "category": "bags",
+    "description": "A lightweight canvas crossbody bag with a compact silhouette and easy zip closure. Practical and stylish for travel and casual days.",
+    "price": 240,
+    "salePrice": 199,
+    "images": [
+      "/images/products/bags/canvas-crossbody-bag-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "blush-mini-backpack-purse",
+    "name": "Blush Mini Backpack Purse",
+    "category": "bags",
+    "description": "A cute blush mini backpack purse with handy compartments and a feminine finish. Perfect for carrying essentials hands-free.",
+    "price": 300,
+    "salePrice": 255,
+    "images": [
+      "/images/products/bags/blush-mini-backpack-purse-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Blush"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "textured-cream-handbag",
+    "name": "Textured Cream Handbag",
+    "category": "bags",
+    "description": "An elegant textured cream handbag with a refined top-handle design. A soft neutral piece that elevates any outfit.",
+    "price": 380,
+    "salePrice": 329,
+    "images": [
+      "/images/products/bags/textured-cream-handbag-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Cream"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "brown-leather-shoulder-tote",
+    "name": "Brown Leather Shoulder Tote",
+    "category": "bags",
+    "description": "A spacious brown leather-look shoulder tote with a clean, polished finish. Ideal for work, errands, and everyday carry.",
+    "price": 420,
+    "salePrice": 359,
+    "images": [
+      "/images/products/bags/brown-leather-shoulder-tote-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Brown"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "brown-quilted-flap-bag",
+    "name": "Brown Quilted Flap Bag",
+    "category": "bags",
+    "description": "A classic brown quilted flap bag with gold-tone hardware and a timeless silhouette. Dress it up or down with ease.",
+    "price": 450,
+    "salePrice": 389,
+    "images": [
+      "/images/products/bags/brown-quilted-flap-bag-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Brown"
+    ],
+    "featured": true,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "black-work-tote-bag",
+    "name": "Black Work Tote Bag",
+    "category": "bags",
+    "description": "A roomy black work tote with a structured shape and comfortable shoulder straps. Made to keep your daily essentials organized in style.",
+    "price": 390,
+    "salePrice": 335,
+    "images": [
+      "/images/products/bags/black-work-tote-bag-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "brown-bow-tote-bag",
+    "name": "Brown Bow Tote Bag",
+    "category": "bags",
+    "description": "A soft brown tote bag accented with a charming bow detail. Spacious, feminine, and easy to pair with everyday outfits.",
+    "price": 360,
+    "salePrice": 315,
+    "images": [
+      "/images/products/bags/brown-bow-tote-bag-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Brown"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "black-chain-shoulder-bag",
+    "name": "Black Chain Shoulder Bag",
+    "category": "bags",
+    "description": "A polished black shoulder bag with a chic chain strap and compact shape. Perfect for evenings, events, and elevated everyday wear.",
+    "price": 340,
+    "salePrice": 289,
+    "images": [
+      "/images/products/bags/black-chain-shoulder-bag-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "tan-structured-handbag",
+    "name": "Tan Structured Handbag",
+    "category": "bags",
+    "description": "A tan structured handbag with a clean silhouette and elegant finish. A versatile everyday bag that looks sharp and put-together.",
+    "price": 370,
+    "salePrice": 319,
+    "images": [
+      "/images/products/bags/tan-structured-handbag-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Tan"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "brown-retro-tote-backpack",
+    "name": "Brown Retro Tote Backpack",
+    "category": "bags",
+    "description": "A vintage-inspired brown tote backpack with a roomy interior and practical design. A stylish carryall for work, school, or travel.",
+    "price": 410,
+    "salePrice": 349,
+    "images": [
+      "/images/products/bags/brown-retro-tote-backpack-1.jpg"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      "Brown"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
   }
 ]
