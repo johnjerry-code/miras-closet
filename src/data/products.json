@@ -619,9 +619,9 @@
   },
   {
     "id": "jewelry-piece-233976143137432804",
-    "name": "Jewelry Piece 233976143137432804",
+    "name": "Gold Accent Jewelry Piece",
     "category": "jewelry",
-    "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
+    "description": "A polished gold-tone jewelry piece with a simple, elegant finish. Easy to style for everyday wear or special occasions.",
     "price": 200,
     "images": [
       "/images/products/jewelry/jewelry-piece-233976143137432804-1.jpg"
@@ -637,9 +637,9 @@
   },
   {
     "id": "jewelry-piece-266064290483502895",
-    "name": "Jewelry Piece 266064290483502895",
+    "name": "Classic Gold Jewelry Accent",
     "category": "jewelry",
-    "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
+    "description": "A classic gold-tone accent piece with a refined look. A subtle touch of shine for any outfit.",
     "price": 200,
     "images": [
       "/images/products/jewelry/jewelry-piece-266064290483502895-1.jpg"
@@ -673,9 +673,9 @@
   },
   {
     "id": "jewelry-piece-892135007464259581",
-    "name": "Jewelry Piece 892135007464259581",
+    "name": "Elegant Gold Accessory",
     "category": "jewelry",
-    "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
+    "description": "An elegant gold-tone accessory with a clean, polished finish. Perfect for adding a little shine to your look.",
     "price": 200,
     "images": [
       "/images/products/jewelry/jewelry-piece-892135007464259581-1.jpg"
@@ -691,9 +691,9 @@
   },
   {
     "id": "jewelry-piece-921056561261900018",
-    "name": "Jewelry Piece 921056561261900018",
+    "name": "Minimal Gold Jewelry Piece",
     "category": "jewelry",
-    "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
+    "description": "A minimal gold-tone jewelry piece with a smooth, refined finish. Great for everyday styling.",
     "price": 200,
     "images": [
       "/images/products/jewelry/jewelry-piece-921056561261900018-1.jpg"
@@ -961,9 +961,9 @@
   },
   {
     "id": "men-watch-set-1091067447267468664",
-    "name": "Men Watch Set 1091067447267468664",
+    "name": "Men's Gold Watch & Bracelet Set",
     "category": "jewelry",
-    "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
+    "description": "A coordinated men's watch and bracelet set with a polished gold finish. A sharp gift-ready choice for everyday or occasion wear.",
     "price": 450,
     "images": [
       "/images/products/jewelry/men-watch-set-1091067447267468664-1.jpg"
@@ -979,9 +979,9 @@
   },
   {
     "id": "men-watch-set-1133640537483248524",
-    "name": "Men Watch Set 1133640537483248524",
+    "name": "Men's Luxury Watch Gift Set",
     "category": "jewelry",
-    "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
+    "description": "A stylish men's watch gift set with matching accessories. Designed for a confident, put-together look.",
     "price": 450,
     "images": [
       "/images/products/jewelry/men-watch-set-1133640537483248524-1.jpg"
@@ -997,9 +997,9 @@
   },
   {
     "id": "men-watch-set-1133640537483248529",
-    "name": "Men Watch Set 1133640537483248529",
+    "name": "Men's Classic Watch Set",
     "category": "jewelry",
-    "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
+    "description": "A classic men's watch set with a clean, polished finish. Easy to pair with business or casual outfits.",
     "price": 450,
     "images": [
       "/images/products/jewelry/men-watch-set-1133640537483248529-1.jpg"
@@ -1195,9 +1195,9 @@
   },
   {
     "id": "men-watch-878694577321569279",
-    "name": "Men Watch 878694577321569279",
+    "name": "Men's Statement Watch",
     "category": "jewelry",
-    "description": "A sleek men's watch with a refined look. Designed to elevate both casual and dressy outfits.",
+    "description": "A sleek men's watch with a bold, refined look. A strong finishing touch for casual or dressy wear.",
     "price": 320,
     "images": [
       "/images/products/jewelry/men-watch-878694577321569279-1.jpg"
@@ -1411,9 +1411,9 @@
   },
   {
     "id": "jewelry-piece",
-    "name": "ｓｎｏｗ",
+    "name": "Snow Charm Jewelry Piece",
     "category": "jewelry",
-    "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
+    "description": "A delicate charm-style jewelry piece with a clean, elegant look. A subtle accessory for everyday outfits.",
     "price": 200,
     "images": [
       "/images/products/jewelry/jewelry-piece-1.jpg"
@@ -1429,9 +1429,9 @@
   },
   {
     "id": "mens-casual-top-1",
-    "name": "Men's Casual Top 1",
+    "name": "Men's Casual Button-Up Shirt",
     "category": "mens-casual",
-    "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
+    "description": "A casual button-up shirt with a clean, comfortable fit. Easy to style for everyday outings.",
     "price": 220,
     "images": [
       "/images/products/mens-casual/mens-casual-top-1-1.jpg"
@@ -1450,9 +1450,9 @@
   },
   {
     "id": "mens-casual-top-3",
-    "name": "Men's Casual Top 3",
+    "name": "Men's Relaxed Fit Shirt",
     "category": "mens-casual",
-    "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
+    "description": "A relaxed-fit men's shirt made for easy everyday wear. Comfortable, simple, and versatile.",
     "price": 220,
     "images": [
       "/images/products/mens-casual/mens-casual-top-3-1.jpg"
@@ -1534,9 +1534,9 @@
   },
   {
     "id": "mens-casual-top-7",
-    "name": "Men's Casual Top 7",
+    "name": "Men's Everyday Casual Shirt",
     "category": "mens-casual",
-    "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
+    "description": "An everyday casual shirt with a comfortable feel. A simple staple for relaxed looks.",
     "price": 220,
     "images": [
       "/images/products/mens-casual/mens-casual-top-7-1.jpg"
@@ -1555,9 +1555,9 @@
   },
   {
     "id": "mens-casual-top-8",
-    "name": "Men's Casual Top 8",
+    "name": "Men's Casual Street Shirt",
     "category": "mens-casual",
-    "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
+    "description": "A casual street-style shirt with an easy fit. Great for weekends and laid-back plans.",
     "price": 220,
     "images": [
       "/images/products/mens-casual/mens-casual-top-8-1.jpg"
@@ -1576,9 +1576,9 @@
   },
   {
     "id": "mens-casual-top-9",
-    "name": "Men's Casual Top 9",
+    "name": "Men's Summer Casual Shirt",
     "category": "mens-casual",
-    "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
+    "description": "A light casual shirt designed for warm days. Comfortable and easy to pair with shorts or jeans.",
     "price": 220,
     "images": [
       "/images/products/mens-casual/mens-casual-top-9-1.jpg"
@@ -1828,9 +1828,9 @@
   },
   {
     "id": "mens-casual-top-21",
-    "name": "Men's Casual Top 21",
+    "name": "Men's Casual Graphic Tee",
     "category": "mens-casual",
-    "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
+    "description": "A casual graphic tee with a relaxed everyday fit. An easy pick for effortless style.",
     "price": 220,
     "images": [
       "/images/products/mens-casual/mens-casual-top-21-1.jpg"
@@ -1849,9 +1849,9 @@
   },
   {
     "id": "mens-casual-top-22",
-    "name": "Men's Casual Top 22",
+    "name": "Men's Casual Printed Tee",
     "category": "mens-casual",
-    "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
+    "description": "A printed casual tee with a comfortable, easy feel. Perfect for daily wear and weekends.",
     "price": 220,
     "images": [
       "/images/products/mens-casual/mens-casual-top-22-1.jpg"
@@ -1975,9 +1975,9 @@
   },
   {
     "id": "10501128-81-042-888",
-    "name": "10501128 81 042 888",
+    "name": "Black Leather Dress Shoes",
     "category": "mens-shoes",
-    "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
+    "description": "Classic black leather dress shoes with a clean pointed finish. A smart choice for office and formal wear.",
     "price": 420,
     "images": [
       "/images/products/mens-shoes/10501128-81-042-888-1.jpg"
@@ -1998,9 +1998,9 @@
   },
   {
     "id": "1128222144168586-88",
-    "name": "1128222144168586 88",
+    "name": "Black Formal Lace-Up Shoes",
     "category": "mens-shoes",
-    "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
+    "description": "Polished black lace-up shoes with a sleek silhouette. Comfortable and sharp for formal occasions.",
     "price": 420,
     "images": [
       "/images/products/mens-shoes/1128222144168586-88-1.jpg"
@@ -2021,9 +2021,9 @@
   },
   {
     "id": "11-842561210460-081",
-    "name": "11 842561210460 081",
+    "name": "Men's Black Office Shoes",
     "category": "mens-shoes",
-    "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
+    "description": "Smart black office shoes with a neat, structured finish. Built for everyday professional style.",
     "price": 420,
     "images": [
       "/images/products/mens-shoes/11-842561210460-081-1.jpg"
@@ -2067,9 +2067,9 @@
   },
   {
     "id": "41088-1660-04560-2",
-    "name": "41088 1660 04560 2",
+    "name": "Black Classic Derby Shoes",
     "category": "mens-shoes",
-    "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
+    "description": "Classic black derby shoes with a smooth finish and comfortable fit. A dependable formal staple.",
     "price": 420,
     "images": [
       "/images/products/mens-shoes/41088-1660-04560-2-1.jpg"
@@ -2090,9 +2090,9 @@
   },
   {
     "id": "8-0222-26566-0",
-    "name": "8 0222 26566 0",
+    "name": "Black Pointed Dress Shoes",
     "category": "mens-shoes",
-    "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
+    "description": "Pointed black dress shoes with a refined, modern look. Ideal for business and event wear.",
     "price": 420,
     "images": [
       "/images/products/mens-shoes/8-0222-26566-0-1.jpg"
@@ -2113,9 +2113,9 @@
   },
   {
     "id": "5-285446148657782",
-    "name": "5 285446148657782",
+    "name": "Black Sleek Formal Shoes",
     "category": "mens-shoes",
-    "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
+    "description": "Sleek black formal shoes with a polished finish. A clean option for suits and smart outfits.",
     "price": 420,
     "images": [
       "/images/products/mens-shoes/5-285446148657782-1.jpg"
@@ -2136,9 +2136,9 @@
   },
   {
     "id": "5-778027-2-002446",
-    "name": "5 778027 2 002446",
+    "name": "Black Business Dress Shoes",
     "category": "mens-shoes",
-    "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
+    "description": "Business-ready black dress shoes with a comfortable fit. Simple, sharp, and easy to style.",
     "price": 420,
     "images": [
       "/images/products/mens-shoes/5-778027-2-002446-1.jpg"
@@ -2159,9 +2159,9 @@
   },
   {
     "id": "6172-6-550076-245",
-    "name": "6172 6 550076 245",
+    "name": "Black Lace Dress Shoes",
     "category": "mens-shoes",
-    "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
+    "description": "Black lace dress shoes with a classic profile and smooth finish. Great for work and special occasions.",
     "price": 420,
     "images": [
       "/images/products/mens-shoes/6172-6-550076-245-1.jpg"
@@ -2297,9 +2297,9 @@
   },
   {
     "id": "men-s-shoes-15",
-    "name": "Men's Shoes 15",
+    "name": "Black Patent Formal Shoes",
     "category": "mens-shoes",
-    "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
+    "description": "Glossy black formal shoes with a sharp, elegant finish. Perfect for weddings and dressy events.",
     "price": 420,
     "images": [
       "/images/products/mens-shoes/men-s-shoes-15-1.jpg"
@@ -2320,9 +2320,9 @@
   },
   {
     "id": "111020774567-0775",
-    "name": "111020774567 0775",
+    "name": "Brown Leather Loafers",
     "category": "mens-shoes",
-    "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
+    "description": "Brown leather loafers with an easy slip-on fit and polished look. Smart-casual comfort for everyday wear.",
     "price": 420,
     "images": [
       "/images/products/mens-shoes/111020774567-0775-1.jpg"
@@ -2343,9 +2343,9 @@
   },
   {
     "id": "11-5-627060-156157",
-    "name": "11 5 627060 156157",
+    "name": "Brown Classic Dress Shoes",
     "category": "mens-shoes",
-    "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
+    "description": "Classic brown dress shoes with a smooth leather finish. A versatile pick for office and occasions.",
     "price": 420,
     "images": [
       "/images/products/mens-shoes/11-5-627060-156157-1.jpg"
@@ -2366,9 +2366,9 @@
   },
   {
     "id": "658-2-8-2442-464",
-    "name": "658 2 8 2442 464",
+    "name": "Brown Lace-Up Formal Shoes",
     "category": "mens-shoes",
-    "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
+    "description": "Brown lace-up formal shoes with a clean silhouette. A refined option for smart and business looks.",
     "price": 420,
     "images": [
       "/images/products/mens-shoes/658-2-8-2442-464-1.jpg"
@@ -2389,9 +2389,9 @@
   },
   {
     "id": "68-824867-68210445",
-    "name": "68 824867 68210445",
+    "name": "Brown Oxford Shoes",
     "category": "mens-shoes",
-    "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
+    "description": "Brown oxford shoes with a timeless shape and neat finish. Ideal for formal and smart-casual outfits.",
     "price": 420,
     "images": [
       "/images/products/mens-shoes/68-824867-68210445-1.jpg"
@@ -2412,9 +2412,9 @@
   },
   {
     "id": "71-67-872215550856",
-    "name": "71 67 872215550856",
+    "name": "Brown Polished Dress Shoes",
     "category": "mens-shoes",
-    "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
+    "description": "Polished brown dress shoes with a comfortable fit. Adds a warm, classy touch to any outfit.",
     "price": 420,
     "images": [
       "/images/products/mens-shoes/71-67-872215550856-1.jpg"
@@ -2435,9 +2435,9 @@
   },
   {
     "id": "81-7442264-4680270",
-    "name": "81 7442264 4680270",
+    "name": "Brown Business Shoes",
     "category": "mens-shoes",
-    "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
+    "description": "Brown business shoes with a sleek, structured design. Reliable style for work and events.",
     "price": 420,
     "images": [
       "/images/products/mens-shoes/81-7442264-4680270-1.jpg"
@@ -2458,9 +2458,9 @@
   },
   {
     "id": "6820-61-01147261",
-    "name": "6820 61 01147261",
+    "name": "Brown Smart Casual Shoes",
     "category": "mens-shoes",
-    "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
+    "description": "Smart-casual brown shoes with a smooth finish. Easy to pair with trousers or jeans.",
     "price": 420,
     "images": [
       "/images/products/mens-shoes/6820-61-01147261-1.jpg"
@@ -2573,9 +2573,9 @@
   },
   {
     "id": "1018446-0-256-62665",
-    "name": "1018446 0 256 62665",
+    "name": "Men's Casual Slide Sandals",
     "category": "mens-shoes",
-    "description": "Comfortable men's sandals with an easy slip-on fit. Great for warm days and relaxed everyday wear.",
+    "description": "Comfortable men's slide sandals with an easy open fit. Perfect for warm days and relaxed wear.",
     "price": 250,
     "images": [
       "/images/products/mens-shoes/1018446-0-256-62665-1.jpg"
@@ -2596,9 +2596,9 @@
   },
   {
     "id": "10-1700765-64-8410",
-    "name": "10 1700765 64 8410",
+    "name": "Men's Black Strap Sandals",
     "category": "mens-shoes",
-    "description": "Comfortable men's sandals with an easy slip-on fit. Great for warm days and relaxed everyday wear.",
+    "description": "Black strap sandals with a secure, comfortable fit. A simple everyday choice for casual outings.",
     "price": 250,
     "images": [
       "/images/products/mens-shoes/10-1700765-64-8410-1.jpg"
@@ -2619,9 +2619,9 @@
   },
   {
     "id": "10-1700765-64-84-1",
-    "name": "10 1700765 64 84 1",
+    "name": "Men's Brown Strap Sandals",
     "category": "mens-shoes",
-    "description": "Comfortable men's sandals with an easy slip-on fit. Great for warm days and relaxed everyday wear.",
+    "description": "Brown strap sandals with a relaxed, easy-wear design. Great for everyday comfort in warm weather.",
     "price": 250,
     "images": [
       "/images/products/mens-shoes/10-1700765-64-84-1-1.jpg"
@@ -2642,9 +2642,9 @@
   },
   {
     "id": "110288-6-24-00125",
-    "name": "110288 6 24 00125",
+    "name": "Men's Comfort Sandals",
     "category": "mens-shoes",
-    "description": "Comfortable men's sandals with an easy slip-on fit. Great for warm days and relaxed everyday wear.",
+    "description": "Easy-wear comfort sandals with a sturdy sole. Made for casual days and effortless style.",
     "price": 250,
     "images": [
       "/images/products/mens-shoes/110288-6-24-00125-1.jpg"
@@ -2665,9 +2665,9 @@
   },
   {
     "id": "11284-25041-462-7",
-    "name": "11284 25041 462 7",
+    "name": "Men's Leather Sandals",
     "category": "mens-shoes",
-    "description": "Comfortable men's sandals with an easy slip-on fit. Great for warm days and relaxed everyday wear.",
+    "description": "Leather-look men's sandals with a clean, durable finish. Comfortable for daily casual wear.",
     "price": 250,
     "images": [
       "/images/products/mens-shoes/11284-25041-462-7-1.jpg"
@@ -2688,9 +2688,9 @@
   },
   {
     "id": "1128-6200-48762-0",
-    "name": "1128 6200 48762 0",
+    "name": "Men's Outdoor Sandals",
     "category": "mens-shoes",
-    "description": "Comfortable men's sandals with an easy slip-on fit. Great for warm days and relaxed everyday wear.",
+    "description": "Casual outdoor sandals with a supportive fit. A practical pick for relaxed weekends.",
     "price": 250,
     "images": [
       "/images/products/mens-shoes/1128-6200-48762-0-1.jpg"
@@ -2711,9 +2711,9 @@
   },
   {
     "id": "114750-1800-1-0-1-1",
-    "name": "114750 1800 1 0 1 1",
+    "name": "Men's Slip-On Sandals",
     "category": "mens-shoes",
-    "description": "Comfortable men's sandals with an easy slip-on fit. Great for warm days and relaxed everyday wear.",
+    "description": "Slip-on sandals with a simple, comfortable design. Easy to wear for everyday errands and lounging.",
     "price": 250,
     "images": [
       "/images/products/mens-shoes/114750-1800-1-0-1-1-1.jpg"
@@ -2734,9 +2734,9 @@
   },
   {
     "id": "16642214872268-041",
-    "name": "16642214872268 041",
+    "name": "Men's Everyday Sandals",
     "category": "mens-shoes",
-    "description": "Comfortable men's sandals with an easy slip-on fit. Great for warm days and relaxed everyday wear.",
+    "description": "Everyday men's sandals with a light, comfortable feel. A go-to pair for warm-weather style.",
     "price": 250,
     "images": [
       "/images/products/mens-shoes/16642214872268-041-1.jpg"
@@ -2757,9 +2757,9 @@
   },
   {
     "id": "2844847-5562-62",
-    "name": "2844847 5562 62",
+    "name": "Men's Classic Sandals",
     "category": "mens-shoes",
-    "description": "Comfortable men's sandals with an easy slip-on fit. Great for warm days and relaxed everyday wear.",
+    "description": "Classic men's sandals with a neat, easy fit. Simple and comfortable for daily wear.",
     "price": 250,
     "images": [
       "/images/products/mens-shoes/2844847-5562-62-1.jpg"
@@ -2780,9 +2780,9 @@
   },
   {
     "id": "721-1-015-02212-14",
-    "name": "721 1 015 02212 14",
+    "name": "Men's Casual Beach Sandals",
     "category": "mens-shoes",
-    "description": "Comfortable men's sandals with an easy slip-on fit. Great for warm days and relaxed everyday wear.",
+    "description": "Casual beach-ready sandals with an easy slip-on design. Comfortable for sunny, laid-back days.",
     "price": 250,
     "images": [
       "/images/products/mens-shoes/721-1-015-02212-14-1.jpg"
@@ -2803,9 +2803,9 @@
   },
   {
     "id": "88720-1-5-85117-0",
-    "name": "88720 1 5 85117 0",
+    "name": "Men's Brown Leather Sandals",
     "category": "mens-shoes",
-    "description": "Comfortable men's sandals with an easy slip-on fit. Great for warm days and relaxed everyday wear.",
+    "description": "Brown leather sandals with a sturdy, comfortable build. Great for relaxed everyday outfits.",
     "price": 250,
     "images": [
       "/images/products/mens-shoes/88720-1-5-85117-0-1.jpg"
@@ -2826,9 +2826,9 @@
   },
   {
     "id": "8-64-786-55-812447",
-    "name": "8 64 786 55 812447",
+    "name": "Men's Tan Slide Sandals",
     "category": "mens-shoes",
-    "description": "Comfortable men's sandals with an easy slip-on fit. Great for warm days and relaxed everyday wear.",
+    "description": "Tan slide sandals with a comfortable, easy fit. A relaxed everyday option for warm weather.",
     "price": 250,
     "images": [
       "/images/products/mens-shoes/8-64-786-55-812447-1.jpg"
@@ -3010,9 +3010,9 @@
   },
   {
     "id": "men-s-sandals-46",
-    "name": "Men's Sandals 46",
+    "name": "Men's Woven Strap Sandals",
     "category": "mens-shoes",
-    "description": "Comfortable men's sandals with an easy slip-on fit. Great for warm days and relaxed everyday wear.",
+    "description": "Woven-strap men's sandals with a breathable, comfortable design. Great for casual summer wear.",
     "price": 250,
     "images": [
       "/images/products/mens-shoes/men-s-sandals-46-1.jpg"
@@ -3056,9 +3056,9 @@
   },
   {
     "id": "men-s-sandals-48",
-    "name": "Men's Sandals 48",
+    "name": "Men's Double-Strap Sandals",
     "category": "mens-shoes",
-    "description": "Comfortable men's sandals with an easy slip-on fit. Great for warm days and relaxed everyday wear.",
+    "description": "Double-strap men's sandals with a secure, easy-wear fit. Simple and comfortable for daily use.",
     "price": 250,
     "images": [
       "/images/products/mens-shoes/men-s-sandals-48-1.jpg"
