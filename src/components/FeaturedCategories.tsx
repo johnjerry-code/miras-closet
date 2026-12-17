@@ -43,6 +43,7 @@ const FeaturedCategories = () => {
       <VStack spacing={{ base: 10, md: 14 }} align="stretch">
         {categories.map((category) => {
           const products = getByCategory(category)
+          const previewProducts = products.slice(0, 7)
 
           return (
             <Box key={category} data-category={category}>
@@ -79,7 +80,7 @@ const FeaturedCategories = () => {
               </Flex>
 
               <SimpleGrid columns={{ base: 2, md: 4 }} spacing={{ base: 3, md: 5 }}>
-                {products.map((product) => (
+                {previewProducts.map((product) => (
                   <ProductCard key={product.id} product={product} headingLevel="h4" />
                 ))}
               </SimpleGrid>
