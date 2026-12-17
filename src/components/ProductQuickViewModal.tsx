@@ -8,6 +8,7 @@ import {
   HStack,
   IconButton,
   Image,
+  Skeleton,
   Input,
   Modal,
   ModalBody,
@@ -27,6 +28,48 @@ import type { Product } from '../data/product'
 import { useCart } from '../features/cart/useCart'
 
 const formatPrice = (price: number) => `GH\u20B5 ${price.toLocaleString()}`
+
+const QuickViewImage = ({
+  src,
+  alt,
+  onLoaded,
+}: {
+  src: string
+  alt: string
+  onLoaded: () => void
+}) => {
+  const [loaded, setLoaded] = useState(false)
+
+  const handleLoaded = () => {
+    setLoaded(true)
+    onLoaded()
+  }
+
+  return (
+    <>
+      <Skeleton
+        position="absolute"
+        inset={0}
+        w="100%"
+        h="100%"
+        isLoaded={loaded}
+        fadeDuration={0.3}
+      />
+      <Image
+        src={src}
+        alt={alt}
+        w="100%"
+        h="100%"
+        objectFit="cover"
+        draggable={false}
+        opacity={loaded ? 1 : 0}
+        transition="opacity 0.3s ease"
+        onLoad={handleLoaded}
+        onError={handleLoaded}
+      />
+    </>
+  )
+}
 
 interface ProductQuickViewModalProps {
   product: Product | null
@@ -163,8 +206,15 @@ const PurchaseOptions = ({ sizes, colors, onAddToCart }: PurchaseOptionsProps) =
 const ProductQuickViewModal = ({ product, isOpen, onClose }: ProductQuickViewModalProps) => {
   const { dispatch } = useCart()
   const toast = useToast()
+  const [loadedProductId, setLoadedProductId] = useState<string | null>(null)
+  const contentLoaded = loadedProductId === product?.id
 
   if (!product) return null
+
+  const handleClose = () => {
+    setLoadedProductId(null)
+    onClose()
+  }
 
   const price = product.salePrice ?? product.price
 
@@ -189,67 +239,79 @@ const ProductQuickViewModal = ({ product, isOpen, onClose }: ProductQuickViewMod
       isClosable: true,
       position: 'bottom-right',
     })
-    onClose()
+    handleClose()
   }
 
   return (
-    <Modal isOpen={isOpen} onClose={onClose} size="4xl" isCentered scrollBehavior="inside">
+    <Modal isOpen={isOpen} onClose={handleClose} size="4xl" isCentered scrollBehavior="inside">
       <ModalOverlay bg="blackAlpha.600" />
       <ModalContent bg="surface" color="appText" mx={4} overflow="hidden">
         <ModalCloseButton aria-label="Close quick view" zIndex={1} />
         <ModalBody p={{ base: 4, md: 6 }}>
           <Grid templateColumns={{ base: '1fr', md: '1fr 1fr' }} gap={{ base: 5, md: 8 }}>
             <Box borderRadius="card" overflow="hidden" bg="appBg">
-              <Box aspectRatio="4 / 5">
-                <Image
+              <Box aspectRatio="4 / 5" position="relative">
+                <QuickViewImage
+                  key={`${product.id}-${isOpen}`}
                   src={product.images[0]}
                   alt={product.name}
-                  w="100%"
-                  h="100%"
-                  objectFit="cover"
+                  onLoaded={() => setLoadedProductId(product.id)}
                 />
               </Box>
             </Box>
-            <Stack spacing={4} align="flex-start">
-              <Text
-                fontSize="xs"
-                fontWeight="semibold"
-                letterSpacing="widest"
-                textTransform="uppercase"
-                color="accent"
-              >
-                {categoryLabels[product.category]}
-              </Text>
-              <Box>
-                <Heading as="h2" fontFamily="heading" fontSize={{ base: '2xl', md: '3xl' }} mb={2}>
-                  {product.name}
-                </Heading>
-                <HStack spacing={3} align="baseline">
-                  <Text fontSize="xl" fontWeight="semibold">
-                    {formatPrice(price)}
-                  </Text>
-                  {product.salePrice ? (
-                    <>
-                      <Text fontSize="md" opacity={0.6} textDecoration="line-through">
-                        {formatPrice(product.price)}
-                      </Text>
-                      <Badge
-                        bg="accent"
-                        color="ink"
-                        borderRadius="full"
-                        px={3}
-                        py={1}
-                        fontSize="xs"
-                      >
-                        Sale
-                      </Badge>
-                    </>
-                  ) : null}
-                </HStack>
+            <Stack spacing={4} align="flex-start" w="full">
+              <Skeleton isLoaded={contentLoaded} w="fit-content">
+                <Text
+                  fontSize="xs"
+                  fontWeight="semibold"
+                  letterSpacing="widest"
+                  textTransform="uppercase"
+                  color="accent"
+                >
+                  {categoryLabels[product.category]}
+                </Text>
+              </Skeleton>
+              <Box w="full">
+                <Skeleton isLoaded={contentLoaded} w="full">
+                  <Heading
+                    as="h2"
+                    fontFamily="heading"
+                    fontSize={{ base: '2xl', md: '3xl' }}
+                    mb={2}
+                  >
+                    {product.name}
+                  </Heading>
+                </Skeleton>
+                <Skeleton isLoaded={contentLoaded} w="fit-content">
+                  <HStack spacing={3} align="baseline">
+                    <Text fontSize="xl" fontWeight="semibold">
+                      {formatPrice(price)}
+                    </Text>
+                    {product.salePrice ? (
+                      <>
+                        <Text fontSize="md" opacity={0.6} textDecoration="line-through">
+                          {formatPrice(product.price)}
+                        </Text>
+                        <Badge
+                          bg="accent"
+                          color="ink"
+                          borderRadius="full"
+                          px={3}
+                          py={1}
+                          fontSize="xs"
+                        >
+                          Sale
+                        </Badge>
+                      </>
+                    ) : null}
+                  </HStack>
+                </Skeleton>
               </Box>
-              <Text fontSize="sm" opacity={0.85} noOfLines={4}>
-                {product.description}
-              </Text>
+              <Skeleton isLoaded={contentLoaded} w="full">
+                <Text fontSize="sm" opacity={0.85} noOfLines={4}>
+                  {product.description}
+                </Text>
+              </Skeleton>
               <PurchaseOptions
                 key={product.id}
                 sizes={product.sizes}
@@ -262,7 +324,7 @@ const ProductQuickViewModal = ({ product, isOpen, onClose }: ProductQuickViewMod
                 variant="link"
                 color="accent"
                 size="sm"
-                onClick={onClose}
+                onClick={handleClose}
               >
                 View full details
               </Button>

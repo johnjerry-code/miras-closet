@@ -9,6 +9,7 @@ import {
   IconButton,
   Image,
   Input,
+  Skeleton,
   Stack,
   Text,
   useToast,
@@ -28,11 +29,18 @@ const formatPrice = (price: number) => `GH\u20B5 ${price.toLocaleString()}`
 interface ProductGalleryProps {
   images: string[]
   name: string
+  onImageLoaded: () => void
 }
 
-const ProductGallery = ({ images, name }: ProductGalleryProps) => {
+const ProductGallery = ({ images, name, onImageLoaded }: ProductGalleryProps) => {
   const [selectedIndex, setSelectedIndex] = useState(0)
+  const [imageLoaded, setImageLoaded] = useState(false)
   const selectedImage = images[selectedIndex] ?? images[0]
+
+  const handleImageLoaded = () => {
+    setImageLoaded(true)
+    onImageLoaded()
+  }
 
   return (
     <Stack spacing={4}>
@@ -43,13 +51,25 @@ const ProductGallery = ({ images, name }: ProductGalleryProps) => {
         overflow="hidden"
         bg="surface"
       >
-        <Box aspectRatio="4 / 5" bg="appBg">
+        <Box aspectRatio="4 / 5" bg="appBg" position="relative">
+          <Skeleton
+            position="absolute"
+            inset={0}
+            w="100%"
+            h="100%"
+            isLoaded={imageLoaded}
+            fadeDuration={0.3}
+          />
           <Image
             src={selectedImage}
             alt={`${name} image ${selectedIndex + 1}`}
             w="100%"
             h="100%"
             objectFit="cover"
+            opacity={imageLoaded ? 1 : 0}
+            transition="opacity 0.3s ease"
+            onLoad={handleImageLoaded}
+            onError={handleImageLoaded}
           />
         </Box>
       </Box>
@@ -250,6 +270,8 @@ const ProductPage = () => {
   const product = id ? getById(id) : undefined
   const { dispatch } = useCart()
   const toast = useToast()
+  const [loadedProductId, setLoadedProductId] = useState<string | null>(null)
+  const contentLoaded = loadedProductId === product?.id
 
   if (!product) {
     return (
@@ -342,49 +364,62 @@ const ProductPage = () => {
         <meta name="twitter:image" content={imageUrl} />
       </Head>
       <Grid templateColumns={{ base: '1fr', lg: '1.1fr 0.9fr' }} gap={{ base: 8, lg: 12 }}>
-        <ProductGallery key={product.id} images={product.images} name={product.name} />
+        <ProductGallery
+          key={product.id}
+          images={product.images}
+          name={product.name}
+          onImageLoaded={() => setLoadedProductId(product.id)}
+        />
 
-        <Stack spacing={5} align="flex-start" py={{ base: 0, lg: 4 }}>
-          <Text
-            fontSize="sm"
-            fontWeight="semibold"
-            letterSpacing="widest"
-            textTransform="uppercase"
-            color="accent"
-          >
-            {categoryLabels[product.category]}
-          </Text>
-          <Box>
-            <Heading as="h1" fontFamily="heading" fontSize={{ base: '3xl', md: '5xl' }} mb={3}>
-              {product.name}
-            </Heading>
-            <HStack spacing={3} align="baseline">
-              <Text fontSize="2xl" fontWeight="semibold">
-                {formatPrice(price)}
-              </Text>
-              {product.salePrice ? (
-                <>
-                  <Text fontSize="lg" opacity={0.6} textDecoration="line-through">
-                    {formatPrice(product.price)}
-                  </Text>
-                  <Badge
-                    bg="accent"
-                    color="ink"
-                    borderRadius="full"
-                    px={3}
-                    py={1}
-                    fontSize="xs"
-                    letterSpacing="wide"
-                  >
-                    Sale
-                  </Badge>
-                </>
-              ) : null}
-            </HStack>
+        <Stack spacing={5} align="flex-start" py={{ base: 0, lg: 4 }} w="full">
+          <Skeleton isLoaded={contentLoaded} w="fit-content">
+            <Text
+              fontSize="sm"
+              fontWeight="semibold"
+              letterSpacing="widest"
+              textTransform="uppercase"
+              color="accent"
+            >
+              {categoryLabels[product.category]}
+            </Text>
+          </Skeleton>
+          <Box w="full">
+            <Skeleton isLoaded={contentLoaded} w="full">
+              <Heading as="h1" fontFamily="heading" fontSize={{ base: '3xl', md: '5xl' }} mb={3}>
+                {product.name}
+              </Heading>
+            </Skeleton>
+            <Skeleton isLoaded={contentLoaded} w="fit-content">
+              <HStack spacing={3} align="baseline">
+                <Text fontSize="2xl" fontWeight="semibold">
+                  {formatPrice(price)}
+                </Text>
+                {product.salePrice ? (
+                  <>
+                    <Text fontSize="lg" opacity={0.6} textDecoration="line-through">
+                      {formatPrice(product.price)}
+                    </Text>
+                    <Badge
+                      bg="accent"
+                      color="ink"
+                      borderRadius="full"
+                      px={3}
+                      py={1}
+                      fontSize="xs"
+                      letterSpacing="wide"
+                    >
+                      Sale
+                    </Badge>
+                  </>
+                ) : null}
+              </HStack>
+            </Skeleton>
           </Box>
-          <Text fontSize={{ base: 'md', md: 'lg' }} lineHeight="tall" maxW="60ch">
-            {product.description}
-          </Text>
+          <Skeleton isLoaded={contentLoaded} w="full" maxW="60ch">
+            <Text fontSize={{ base: 'md', md: 'lg' }} lineHeight="tall" maxW="60ch">
+              {product.description}
+            </Text>
+          </Skeleton>
           <HStack spacing={3} pt={1}>
             <Button
               variant="outline"

@@ -1,4 +1,16 @@
-import { Badge, Box, Button, Heading, HStack, Image, Link, Text, VStack } from '@chakra-ui/react'
+import { useState } from 'react'
+import {
+  Badge,
+  Box,
+  Button,
+  Heading,
+  HStack,
+  Image,
+  Link,
+  Skeleton,
+  Text,
+  VStack,
+} from '@chakra-ui/react'
 import { FiEye } from 'react-icons/fi'
 import { Link as RouterLink } from 'react-router-dom'
 import { categoryLabels } from '../data/categories'
@@ -14,6 +26,7 @@ interface ProductCardProps {
 
 const ProductCard = ({ product, headingLevel = 'h3', onQuickView }: ProductCardProps) => {
   const price = product.salePrice ?? product.price
+  const [imageLoaded, setImageLoaded] = useState(false)
 
   return (
     <Box
@@ -36,6 +49,14 @@ const ProductCard = ({ product, headingLevel = 'h3', onQuickView }: ProductCardP
         _focusVisible={{ outline: '2px solid', outlineColor: 'accent', outlineOffset: '3px' }}
       >
         <Box aspectRatio="4 / 5" overflow="hidden" bg="appBg" position="relative">
+          <Skeleton
+            position="absolute"
+            inset={0}
+            w="100%"
+            h="100%"
+            isLoaded={imageLoaded}
+            fadeDuration={0.3}
+          />
           <Image
             src={product.images[0]}
             alt={product.name}
@@ -44,6 +65,10 @@ const ProductCard = ({ product, headingLevel = 'h3', onQuickView }: ProductCardP
             objectFit="cover"
             loading="lazy"
             draggable={false}
+            opacity={imageLoaded ? 1 : 0}
+            transition="opacity 0.3s ease"
+            onLoad={() => setImageLoaded(true)}
+            onError={() => setImageLoaded(true)}
           />
           {product.salePrice ? (
             <Badge
@@ -63,31 +88,37 @@ const ProductCard = ({ product, headingLevel = 'h3', onQuickView }: ProductCardP
           ) : null}
         </Box>
         <VStack align="flex-start" spacing={1} p={{ base: 3, md: 4 }}>
-          <Text
-            fontSize="xs"
-            fontWeight="semibold"
-            letterSpacing="wide"
-            textTransform="uppercase"
-            color="accent"
-          >
-            {categoryLabels[product.category]}
-          </Text>
-          <Heading
-            as={headingLevel}
-            fontSize={{ base: 'sm', md: 'md' }}
-            fontFamily="heading"
-            noOfLines={2}
-          >
-            {product.name}
-          </Heading>
-          <HStack spacing={2} pt={1}>
-            <Text fontWeight="semibold">{formatPrice(price)}</Text>
-            {product.salePrice ? (
-              <Text fontSize="sm" opacity={0.6} textDecoration="line-through">
-                {formatPrice(product.price)}
-              </Text>
-            ) : null}
-          </HStack>
+          <Skeleton isLoaded={imageLoaded} w="45%">
+            <Text
+              fontSize="xs"
+              fontWeight="semibold"
+              letterSpacing="wide"
+              textTransform="uppercase"
+              color="accent"
+            >
+              {categoryLabels[product.category]}
+            </Text>
+          </Skeleton>
+          <Skeleton isLoaded={imageLoaded} w="100%">
+            <Heading
+              as={headingLevel}
+              fontSize={{ base: 'sm', md: 'md' }}
+              fontFamily="heading"
+              noOfLines={2}
+            >
+              {product.name}
+            </Heading>
+          </Skeleton>
+          <Skeleton isLoaded={imageLoaded} w="60%">
+            <HStack spacing={2} pt={1}>
+              <Text fontWeight="semibold">{formatPrice(price)}</Text>
+              {product.salePrice ? (
+                <Text fontSize="sm" opacity={0.6} textDecoration="line-through">
+                  {formatPrice(product.price)}
+                </Text>
+              ) : null}
+            </HStack>
+          </Skeleton>
         </VStack>
       </Link>
       {onQuickView ? (

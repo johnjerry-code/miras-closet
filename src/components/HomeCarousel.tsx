@@ -6,6 +6,7 @@ import {
   HStack,
   IconButton,
   Image,
+  Skeleton,
   Text,
   usePrefersReducedMotion,
   VisuallyHidden,
@@ -67,6 +68,7 @@ const lastIndex = slides.length - 1
 const HomeCarousel = () => {
   const [current, setCurrent] = useState(0)
   const [isFocused, setIsFocused] = useState(false)
+  const [loaded, setLoaded] = useState<Record<string, boolean>>({})
   const prefersReducedMotion = usePrefersReducedMotion()
   const slide = slides[current]
 
@@ -135,6 +137,7 @@ const HomeCarousel = () => {
       <VisuallyHidden as="h1">{config.site.name}</VisuallyHidden>
 
       <Box position="absolute" inset={0} aria-hidden="true">
+        <Skeleton position="absolute" inset={0} w="100%" h="100%" isLoaded={!!loaded[slide.category]} fadeDuration={0.4} />
         {slides.map((item, index) => (
           <Image
             key={item.category}
@@ -159,6 +162,8 @@ const HomeCarousel = () => {
             transition={prefersReducedMotion ? 'none' : 'opacity 0.7s ease'}
             loading={index === 0 ? 'eager' : 'lazy'}
             draggable={false}
+            onLoad={() => setLoaded((prev) => ({ ...prev, [item.category]: true }))}
+            onError={() => setLoaded((prev) => ({ ...prev, [item.category]: true }))}
           />
         ))}
       </Box>
