@@ -40,7 +40,11 @@ const slideCopy: Record<Category, { title: string; description: string }> = {
   },
   'mens-shoes': {
     title: 'Step Out in Style',
-    description: 'Smart shoes and sandals built for comfort and confidence.',
+    description: 'Smart shoes built for comfort and confidence.',
+  },
+  sandals: {
+    title: 'Easy Sandals for Every Day',
+    description: 'Open-toe comfort made for warm days and relaxed plans.',
   },
 }
 

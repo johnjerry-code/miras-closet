@@ -2574,7 +2574,7 @@
   {
     "id": "1018446-0-256-62665",
     "name": "Men's Casual Slide Sandals",
-    "category": "mens-shoes",
+    "category": "sandals",
     "description": "Comfortable men's slide sandals with an easy open fit. Perfect for warm days and relaxed wear.",
     "price": 250,
     "images": [
@@ -2597,7 +2597,7 @@
   {
     "id": "10-1700765-64-8410",
     "name": "Men's Black Strap Sandals",
-    "category": "mens-shoes",
+    "category": "sandals",
     "description": "Black strap sandals with a secure, comfortable fit. A simple everyday choice for casual outings.",
     "price": 250,
     "images": [
@@ -2620,7 +2620,7 @@
   {
     "id": "10-1700765-64-84-1",
     "name": "Men's Brown Strap Sandals",
-    "category": "mens-shoes",
+    "category": "sandals",
     "description": "Brown strap sandals with a relaxed, easy-wear design. Great for everyday comfort in warm weather.",
     "price": 250,
     "images": [
@@ -2643,7 +2643,7 @@
   {
     "id": "110288-6-24-00125",
     "name": "Men's Comfort Sandals",
-    "category": "mens-shoes",
+    "category": "sandals",
     "description": "Easy-wear comfort sandals with a sturdy sole. Made for casual days and effortless style.",
     "price": 250,
     "images": [
@@ -2666,7 +2666,7 @@
   {
     "id": "11284-25041-462-7",
     "name": "Men's Leather Sandals",
-    "category": "mens-shoes",
+    "category": "sandals",
     "description": "Leather-look men's sandals with a clean, durable finish. Comfortable for daily casual wear.",
     "price": 250,
     "images": [
@@ -2689,7 +2689,7 @@
   {
     "id": "1128-6200-48762-0",
     "name": "Men's Outdoor Sandals",
-    "category": "mens-shoes",
+    "category": "sandals",
     "description": "Casual outdoor sandals with a supportive fit. A practical pick for relaxed weekends.",
     "price": 250,
     "images": [
@@ -2712,7 +2712,7 @@
   {
     "id": "114750-1800-1-0-1-1",
     "name": "Men's Slip-On Sandals",
-    "category": "mens-shoes",
+    "category": "sandals",
     "description": "Slip-on sandals with a simple, comfortable design. Easy to wear for everyday errands and lounging.",
     "price": 250,
     "images": [
@@ -2735,7 +2735,7 @@
   {
     "id": "16642214872268-041",
     "name": "Men's Everyday Sandals",
-    "category": "mens-shoes",
+    "category": "sandals",
     "description": "Everyday men's sandals with a light, comfortable feel. A go-to pair for warm-weather style.",
     "price": 250,
     "images": [
@@ -2758,7 +2758,7 @@
   {
     "id": "2844847-5562-62",
     "name": "Men's Classic Sandals",
-    "category": "mens-shoes",
+    "category": "sandals",
     "description": "Classic men's sandals with a neat, easy fit. Simple and comfortable for daily wear.",
     "price": 250,
     "images": [
@@ -2781,7 +2781,7 @@
   {
     "id": "721-1-015-02212-14",
     "name": "Men's Casual Beach Sandals",
-    "category": "mens-shoes",
+    "category": "sandals",
     "description": "Casual beach-ready sandals with an easy slip-on design. Comfortable for sunny, laid-back days.",
     "price": 250,
     "images": [
@@ -2804,7 +2804,7 @@
   {
     "id": "88720-1-5-85117-0",
     "name": "Men's Brown Leather Sandals",
-    "category": "mens-shoes",
+    "category": "sandals",
     "description": "Brown leather sandals with a sturdy, comfortable build. Great for relaxed everyday outfits.",
     "price": 250,
     "images": [
@@ -2827,7 +2827,7 @@
   {
     "id": "8-64-786-55-812447",
     "name": "Men's Tan Slide Sandals",
-    "category": "mens-shoes",
+    "category": "sandals",
     "description": "Tan slide sandals with a comfortable, easy fit. A relaxed everyday option for warm weather.",
     "price": 250,
     "images": [
@@ -2849,9 +2849,9 @@
   },
   {
     "id": "best-streetwear-shoes-for-men",
-    "name": "Best Streetwear Shoes For Men",
-    "category": "mens-shoes",
-    "description": "Comfortable men's sandals with an easy slip-on fit. Great for warm days and relaxed everyday wear.",
+    "name": "Men's Streetwear Slide Sandals",
+    "category": "sandals",
+    "description": "Easy streetwear slide sandals with a relaxed, comfortable fit. Great for warm days and casual outfits.",
     "price": 250,
     "images": [
       "/images/products/mens-shoes/best-streetwear-shoes-for-men-1.jpg"
@@ -2872,9 +2872,9 @@
   },
   {
     "id": "daisy-s-create",
-    "name": "Daisy S Create",
-    "category": "mens-shoes",
-    "description": "Comfortable men's sandals with an easy slip-on fit. Great for warm days and relaxed everyday wear.",
+    "name": "Men's Woven Slide Sandals",
+    "category": "sandals",
+    "description": "Woven slide sandals with a breathable, easy slip-on design. Comfortable for everyday warm-weather wear.",
     "price": 250,
     "images": [
       "/images/products/mens-shoes/daisy-s-create-1.jpg"
@@ -2895,9 +2895,9 @@
   },
   {
     "id": "handmade-slides-for-men",
-    "name": "Handmade Slides For Men",
-    "category": "mens-shoes",
-    "description": "Comfortable men's sandals with an easy slip-on fit. Great for warm days and relaxed everyday wear.",
+    "name": "Men's Handmade Slide Sandals",
+    "category": "sandals",
+    "description": "Handmade-style slide sandals with a comfortable open fit. A simple choice for relaxed daily wear.",
     "price": 250,
     "images": [
       "/images/products/mens-shoes/handmade-slides-for-men-1.jpg"
@@ -2918,9 +2918,9 @@
   },
   {
     "id": "home",
-    "name": "Home",
-    "category": "mens-shoes",
-    "description": "Comfortable men's sandals with an easy slip-on fit. Great for warm days and relaxed everyday wear.",
+    "name": "Men's Classic Leather Sandals",
+    "category": "sandals",
+    "description": "Classic leather-look sandals with a sturdy, comfortable sole. Easy to wear for everyday errands and outings.",
     "price": 250,
     "images": [
       "/images/products/mens-shoes/home-1.jpg"
@@ -2941,9 +2941,9 @@
   },
   {
     "id": "pams",
-    "name": "Pams",
-    "category": "mens-shoes",
-    "description": "Comfortable men's sandals with an easy slip-on fit. Great for warm days and relaxed everyday wear.",
+    "name": "Men's Brown Leather Pams",
+    "category": "sandals",
+    "description": "Brown leather pams with a clean, comfortable fit. A relaxed staple for warm-weather days.",
     "price": 250,
     "images": [
       "/images/products/mens-shoes/pams-1.jpg"
@@ -2964,9 +2964,9 @@
   },
   {
     "id": "quality-handmade-footwear",
-    "name": "Quality Handmade Footwear",
-    "category": "mens-shoes",
-    "description": "Comfortable men's sandals with an easy slip-on fit. Great for warm days and relaxed everyday wear.",
+    "name": "Men's Handmade Leather Sandals",
+    "category": "sandals",
+    "description": "Handmade-style leather sandals with a durable, comfortable finish. Built for easy everyday wear.",
     "price": 250,
     "images": [
       "/images/products/mens-shoes/quality-handmade-footwear-1.jpg"
@@ -2987,9 +2987,9 @@
   },
   {
     "id": "step-out-in-this-full-brown-leather-pam-solid",
-    "name": "Step Out In This Full Brown Leather Pam Solid",
-    "category": "mens-shoes",
-    "description": "Comfortable men's sandals with an easy slip-on fit. Great for warm days and relaxed everyday wear.",
+    "name": "Men's Solid Brown Leather Pams",
+    "category": "sandals",
+    "description": "Solid brown leather pams with a neat, comfortable build. Easy to pair with casual everyday looks.",
     "price": 250,
     "images": [
       "/images/products/mens-shoes/step-out-in-this-full-brown-leather-pam-solid-1.jpg"
@@ -3011,7 +3011,7 @@
   {
     "id": "men-s-sandals-46",
     "name": "Men's Woven Strap Sandals",
-    "category": "mens-shoes",
+    "category": "sandals",
     "description": "Woven-strap men's sandals with a breathable, comfortable design. Great for casual summer wear.",
     "price": 250,
     "images": [
@@ -3033,9 +3033,9 @@
   },
   {
     "id": "men-pam-s",
-    "name": "Men Pam S",
-    "category": "mens-shoes",
-    "description": "Comfortable men's sandals with an easy slip-on fit. Great for warm days and relaxed everyday wear.",
+    "name": "Men's Casual Leather Pams",
+    "category": "sandals",
+    "description": "Casual leather pams with an easy slip-on fit. Comfortable and simple for daily wear.",
     "price": 250,
     "images": [
       "/images/products/mens-shoes/men-pam-s-1.jpg"
@@ -3057,7 +3057,7 @@
   {
     "id": "men-s-sandals-48",
     "name": "Men's Double-Strap Sandals",
-    "category": "mens-shoes",
+    "category": "sandals",
     "description": "Double-strap men's sandals with a secure, easy-wear fit. Simple and comfortable for daily use.",
     "price": 250,
     "images": [

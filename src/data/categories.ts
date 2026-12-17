@@ -5,6 +5,7 @@ export const categories = [
   'jewelry',
   'mens-casual',
   'mens-shoes',
+  'sandals',
 ] as const
 
 export type Category = (typeof categories)[number]
@@ -16,6 +17,7 @@ export const categoryLabels: Record<Category, string> = {
   jewelry: 'Jewelry',
   'mens-casual': "Men's Casual",
   'mens-shoes': "Men's Shoes",
+  sandals: 'Sandals',
 }
 
 export const categoryDescriptions: Record<Category, string> = {
@@ -24,5 +26,6 @@ export const categoryDescriptions: Record<Category, string> = {
   heels: 'Statement soles for days that deserve an entrance.',
   jewelry: 'Finishing touches with a little extra shine.',
   'mens-casual': 'Easy, comfortable pieces for relaxed everyday style.',
-  'mens-shoes': 'Smart shoes and sandals for polished, comfortable steps.',
+  'mens-shoes': 'Smart, polished shoes for work, occasions, and everyday wear.',
+  sandals: 'Easy open-toe styles for warm days and relaxed comfort.',
 }
