@@ -3684,5 +3684,339 @@
     ],
     "featured": true,
     "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "black-lace-overlay-maxi-dress",
+    "name": "Black Lace Overlay Maxi Dress",
+    "category": "dresses",
+    "description": "A romantic black maxi dress with delicate floral lace overlay and elegant long sleeves. Perfect for cocktail events and evening dates.",
+    "price": 680,
+    "salePrice": 579,
+    "images": [
+      "/images/products/dresses/black-lace-overlay-maxi-dress-1.jpg"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "blue-floral-maxi-dress",
+    "name": "Blue Floral Maxi Dress",
+    "category": "dresses",
+    "description": "A flowing blue floral maxi dress with a soft feminine silhouette. A beautiful choice for weddings, brunches, and summer occasions.",
+    "price": 560,
+    "salePrice": 479,
+    "images": [
+      "/images/products/dresses/blue-floral-maxi-dress-1.jpg"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue",
+      "White"
+    ],
+    "featured": true,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "white-floral-embroidered-gown",
+    "name": "White Floral Embroidered Gown",
+    "category": "dresses",
+    "description": "A dreamy white gown with red floral embroidery and a graceful full-length drape. Elegant, romantic, and made for special moments.",
+    "price": 890,
+    "salePrice": 759,
+    "images": [
+      "/images/products/dresses/white-floral-embroidered-gown-1.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "White",
+      "Red"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "floral-v-neck-midi-dress",
+    "name": "Floral V-Neck Midi Dress",
+    "category": "dresses",
+    "description": "A chic floral V-neck midi dress with a flattering A-line shape. Easy elegance for parties, dinners, and daytime events.",
+    "price": 450,
+    "salePrice": 385,
+    "images": [
+      "/images/products/dresses/floral-v-neck-midi-dress-1.jpg"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Multicolor"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "burgundy-satin-gown",
+    "name": "Burgundy Satin Gown",
+    "category": "dresses",
+    "description": "A rich burgundy satin gown with a smooth, luxe finish and flattering drape. A standout look for formal nights and celebrations.",
+    "price": 720,
+    "salePrice": 615,
+    "images": [
+      "/images/products/dresses/burgundy-satin-gown-1.jpg"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Burgundy"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "emerald-satin-maxi-gown",
+    "name": "Emerald Satin Maxi Gown",
+    "category": "dresses",
+    "description": "A stunning emerald satin maxi gown with a sleek, elegant silhouette. Made to turn heads at weddings and evening events.",
+    "price": 740,
+    "salePrice": 629,
+    "images": [
+      "/images/products/dresses/emerald-satin-maxi-gown-1.jpg"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Emerald Green"
+    ],
+    "featured": true,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "yellow-sequin-evening-gown",
+    "name": "Yellow Sequin Evening Gown",
+    "category": "dresses",
+    "description": "A glamorous yellow sequin evening gown with a bold, radiant finish. Perfect for galas, receptions, and statement entrances.",
+    "price": 820,
+    "salePrice": 699,
+    "images": [
+      "/images/products/dresses/yellow-sequin-evening-gown-1.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Yellow"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "navy-satin-maxi-dress",
+    "name": "Navy Satin Maxi Dress",
+    "category": "dresses",
+    "description": "An elegant navy satin maxi dress with a refined neckline and graceful flow. A polished option for bridesmaids and formal occasions.",
+    "price": 610,
+    "salePrice": 519,
+    "images": [
+      "/images/products/dresses/navy-satin-maxi-dress-1.jpg"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Navy"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "black-satin-maxi-dress",
+    "name": "Black Satin Maxi Dress",
+    "category": "dresses",
+    "description": "A sleek black satin maxi dress with a timeless, minimalist silhouette. Effortlessly elegant for dinners, parties, and formal events.",
+    "price": 640,
+    "salePrice": 549,
+    "images": [
+      "/images/products/dresses/black-satin-maxi-dress-1.jpg"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "navy-strapless-midi-dress",
+    "name": "Navy Strapless Midi Dress",
+    "category": "dresses",
+    "description": "A sophisticated navy strapless midi dress with a clean, sculpted fit. A chic choice for cocktail parties and special outings.",
+    "price": 520,
+    "salePrice": 445,
+    "images": [
+      "/images/products/dresses/navy-strapless-midi-dress-1.jpg"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Navy"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "white-bow-mini-dress",
+    "name": "White Bow Mini Dress",
+    "category": "dresses",
+    "description": "A playful white mini dress with a statement bow detail and flirty silhouette. Perfect for celebrations, showers, and nights out.",
+    "price": 430,
+    "salePrice": 365,
+    "images": [
+      "/images/products/dresses/white-bow-mini-dress-1.jpg"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "White"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "black-halter-open-back-gown",
+    "name": "Black Halter Open-Back Gown",
+    "category": "dresses",
+    "description": "A stunning black halter gown with an elegant open back and flowing maxi length. Sophisticated drama for unforgettable evenings.",
+    "price": 760,
+    "salePrice": 649,
+    "images": [
+      "/images/products/dresses/black-halter-open-back-gown-1.jpg"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "black-one-shoulder-evening-dress",
+    "name": "Black One-Shoulder Evening Dress",
+    "category": "dresses",
+    "description": "A sleek black one-shoulder evening dress with a modern asymmetrical neckline. Refined, flattering, and effortlessly classy.",
+    "price": 590,
+    "salePrice": 499,
+    "images": [
+      "/images/products/dresses/black-one-shoulder-evening-dress-1.jpg"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "black-satin-high-neck-midi-dress",
+    "name": "Black Satin High-Neck Midi Dress",
+    "category": "dresses",
+    "description": "A polished black satin midi dress with a high neckline and long sleeves. Understated elegance for formal dinners and events.",
+    "price": 540,
+    "salePrice": 459,
+    "images": [
+      "/images/products/dresses/black-satin-high-neck-midi-dress-1.jpg"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
+  },
+  {
+    "id": "black-bow-back-evening-gown",
+    "name": "Black Bow-Back Evening Gown",
+    "category": "dresses",
+    "description": "An elegant black evening gown with a graceful bow-back detail and flowing silhouette. A timeless statement for formal occasions.",
+    "price": 780,
+    "salePrice": 665,
+    "images": [
+      "/images/products/dresses/black-bow-back-evening-gown-1.jpg"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      "Black",
+      "Silver"
+    ],
+    "featured": false,
+    "dateAdded": "2026-12-17"
   }
 ]
