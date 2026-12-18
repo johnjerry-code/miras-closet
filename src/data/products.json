@@ -7,9 +7,9 @@
     "price": 480,
     "salePrice": 399,
     "images": [
-      "/images/products/dresses/champagne-silk-slip-1.jpg",
-      "/images/products/dresses/champagne-silk-slip-2.jpg",
-      "/images/products/dresses/champagne-silk-slip-3.jpg"
+      "/images/products/dresses/champagne-silk-slip-1.webp",
+      "/images/products/dresses/champagne-silk-slip-2.webp",
+      "/images/products/dresses/champagne-silk-slip-3.webp"
     ],
     "sizes": [
       "XS",
@@ -32,9 +32,9 @@
     "price": 950,
     "salePrice": 799,
     "images": [
-      "/images/products/dresses/ivory-embellished-gown-1.jpg",
-      "/images/products/dresses/ivory-embellished-gown-2.jpg",
-      "/images/products/dresses/ivory-embellished-gown-3.jpg"
+      "/images/products/dresses/ivory-embellished-gown-1.webp",
+      "/images/products/dresses/ivory-embellished-gown-2.webp",
+      "/images/products/dresses/ivory-embellished-gown-3.webp"
     ],
     "sizes": [
       "S",
@@ -55,9 +55,9 @@
     "description": "A sleek evening dress in deep charcoal with a flattering studio-ready finish. Understated glamour that moves with you.",
     "price": 620,
     "images": [
-      "/images/products/dresses/midnight-evening-dress-1.jpg",
-      "/images/products/dresses/midnight-evening-dress-2.jpg",
-      "/images/products/dresses/midnight-evening-dress-3.jpg"
+      "/images/products/dresses/midnight-evening-dress-1.webp",
+      "/images/products/dresses/midnight-evening-dress-2.webp",
+      "/images/products/dresses/midnight-evening-dress-3.webp"
     ],
     "sizes": [
       "XS",
@@ -81,9 +81,9 @@
     "price": 540,
     "salePrice": 459,
     "images": [
-      "/images/products/bags/emerald-leather-handbag-1.jpg",
-      "/images/products/bags/emerald-leather-handbag-2.jpg",
-      "/images/products/bags/emerald-leather-handbag-3.jpg"
+      "/images/products/bags/emerald-leather-handbag-1.webp",
+      "/images/products/bags/emerald-leather-handbag-2.webp",
+      "/images/products/bags/emerald-leather-handbag-3.webp"
     ],
     "sizes": [
       "One Size"
@@ -101,9 +101,9 @@
     "description": "A timeless cognac leather tote with supple grain and a detachable strap. Designed to carry essentials from desk to dinner.",
     "price": 610,
     "images": [
-      "/images/products/bags/cognac-leather-tote-1.jpg",
-      "/images/products/bags/cognac-leather-tote-2.jpg",
-      "/images/products/bags/cognac-leather-tote-3.jpg"
+      "/images/products/bags/cognac-leather-tote-1.webp",
+      "/images/products/bags/cognac-leather-tote-2.webp",
+      "/images/products/bags/cognac-leather-tote-3.webp"
     ],
     "sizes": [
       "One Size"
@@ -123,9 +123,9 @@
     "price": 430,
     "salePrice": 365,
     "images": [
-      "/images/products/bags/two-tone-leather-handbag-1.jpg",
-      "/images/products/bags/two-tone-leather-handbag-2.jpg",
-      "/images/products/bags/two-tone-leather-handbag-3.jpg"
+      "/images/products/bags/two-tone-leather-handbag-1.webp",
+      "/images/products/bags/two-tone-leather-handbag-2.webp",
+      "/images/products/bags/two-tone-leather-handbag-3.webp"
     ],
     "sizes": [
       "One Size"
@@ -143,9 +143,9 @@
     "description": "Classic nude stilettos in soft textured leather with a slender heel. A wardrobe staple that lengthens and complements every look.",
     "price": 390,
     "images": [
-      "/images/products/heels/nude-leather-stilettos-1.jpg",
-      "/images/products/heels/nude-leather-stilettos-2.jpg",
-      "/images/products/heels/nude-leather-stilettos-3.jpg"
+      "/images/products/heels/nude-leather-stilettos-1.webp",
+      "/images/products/heels/nude-leather-stilettos-2.webp",
+      "/images/products/heels/nude-leather-stilettos-3.webp"
     ],
     "sizes": [
       "36",
@@ -170,9 +170,9 @@
     "price": 420,
     "salePrice": 349,
     "images": [
-      "/images/products/heels/noir-ankle-strap-heels-1.jpg",
-      "/images/products/heels/noir-ankle-strap-heels-2.jpg",
-      "/images/products/heels/noir-ankle-strap-heels-3.jpg"
+      "/images/products/heels/noir-ankle-strap-heels-1.webp",
+      "/images/products/heels/noir-ankle-strap-heels-2.webp",
+      "/images/products/heels/noir-ankle-strap-heels-3.webp"
     ],
     "sizes": [
       "36",
@@ -194,9 +194,9 @@
     "description": "A radiant gold-toned jewellery set featuring a necklace, earrings and ring. Heritage-inspired detailing for celebrations and keepsakes.",
     "price": 780,
     "images": [
-      "/images/products/jewelry/gold-heritage-set-1.jpg",
-      "/images/products/jewelry/gold-heritage-set-2.jpg",
-      "/images/products/jewelry/gold-heritage-set-3.jpg"
+      "/images/products/jewelry/gold-heritage-set-1.webp",
+      "/images/products/jewelry/gold-heritage-set-2.webp",
+      "/images/products/jewelry/gold-heritage-set-3.webp"
     ],
     "sizes": [
       "One Size"
@@ -215,9 +215,9 @@
     "price": 460,
     "salePrice": 399,
     "images": [
-      "/images/products/jewelry/pearl-evening-set-1.jpg",
-      "/images/products/jewelry/pearl-evening-set-2.jpg",
-      "/images/products/jewelry/pearl-evening-set-3.jpg"
+      "/images/products/jewelry/pearl-evening-set-1.webp",
+      "/images/products/jewelry/pearl-evening-set-2.webp",
+      "/images/products/jewelry/pearl-evening-set-3.webp"
     ],
     "sizes": [
       "One Size"
@@ -236,7 +236,7 @@
     "description": "A structured purple handbag with a polished silhouette and roomy carry space. A bold accent for day or evening looks.",
     "price": 380,
     "images": [
-      "/images/products/bags/purple-handbag-1.jpg"
+      "/images/products/bags/purple-handbag-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -254,7 +254,7 @@
     "description": "A classic everyday tote with clean lines and comfortable shoulder carry. Easy to style with work or weekend outfits.",
     "price": 350,
     "images": [
-      "/images/products/bags/ladies-tote-bag-1.jpg"
+      "/images/products/bags/ladies-tote-bag-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -272,7 +272,7 @@
     "description": "A chic handbag from the Nikky collection with a refined finish and practical interior. Made for effortless everyday elegance.",
     "price": 420,
     "images": [
-      "/images/products/bags/nikky-collection-bag-1.jpg"
+      "/images/products/bags/nikky-collection-bag-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -291,7 +291,7 @@
     "price": 450,
     "salePrice": 399,
     "images": [
-      "/images/products/heels/black-platform-ankle-heels-1.jpg"
+      "/images/products/heels/black-platform-ankle-heels-1.webp"
     ],
     "sizes": [
       "37",
@@ -313,7 +313,7 @@
     "description": "Classic black court heels with a clean pointed profile. A versatile pair that moves from office to occasion.",
     "price": 360,
     "images": [
-      "/images/products/heels/classic-black-heels-1.jpg"
+      "/images/products/heels/classic-black-heels-1.webp"
     ],
     "sizes": [
       "37",
@@ -336,7 +336,7 @@
     "description": "Pointed heels finished with a bowknot and rhinestone detail. Elegant sparkle for weddings, dates, and special events.",
     "price": 490,
     "images": [
-      "/images/products/heels/bowknot-rhinestone-heels-1.jpg"
+      "/images/products/heels/bowknot-rhinestone-heels-1.webp"
     ],
     "sizes": [
       "36",
@@ -358,7 +358,7 @@
     "description": "Elegant black high heels with a glossy finish and flattering lift. Designed to complete a polished party look.",
     "price": 410,
     "images": [
-      "/images/products/heels/elegant-black-party-heels-1.jpg"
+      "/images/products/heels/elegant-black-party-heels-1.webp"
     ],
     "sizes": [
       "36",
@@ -381,8 +381,8 @@
     "description": "A burgundy peplum dress with a flattering waist and feminine shape. Perfect for dinners, events, and polished daytime wear.",
     "price": 340,
     "images": [
-      "/images/products/dresses/burgundy-peplum-dress-1.jpg",
-      "/images/products/dresses/burgundy-peplum-dress-2.jpg"
+      "/images/products/dresses/burgundy-peplum-dress-1.webp",
+      "/images/products/dresses/burgundy-peplum-dress-2.webp"
     ],
     "sizes": [
       "S",
@@ -403,8 +403,8 @@
     "description": "A striped button-front dress with a light, easy fit. A casual-chic piece for warm days and relaxed outings.",
     "price": 290,
     "images": [
-      "/images/products/dresses/striped-button-dress-1.jpg",
-      "/images/products/dresses/striped-button-dress-2.jpg"
+      "/images/products/dresses/striped-button-dress-1.webp",
+      "/images/products/dresses/striped-button-dress-2.webp"
     ],
     "sizes": [
       "S",
@@ -425,8 +425,8 @@
     "description": "A vibrant blue dress with bell sleeves and a graceful peplum finish. A standout look for celebrations and special moments.",
     "price": 360,
     "images": [
-      "/images/products/dresses/blue-bell-sleeve-dress-1.jpg",
-      "/images/products/dresses/blue-bell-sleeve-dress-2.jpg"
+      "/images/products/dresses/blue-bell-sleeve-dress-1.webp",
+      "/images/products/dresses/blue-bell-sleeve-dress-2.webp"
     ],
     "sizes": [
       "S",
@@ -448,8 +448,8 @@
     "price": 320,
     "salePrice": 279,
     "images": [
-      "/images/products/jewelry/gold-watch-bracelet-set-1.jpg",
-      "/images/products/jewelry/gold-watch-bracelet-set-2.jpg"
+      "/images/products/jewelry/gold-watch-bracelet-set-1.webp",
+      "/images/products/jewelry/gold-watch-bracelet-set-2.webp"
     ],
     "sizes": [
       "One Size"
@@ -467,8 +467,8 @@
     "description": "A rich gold jewelry set accented with ruby-toned stones. Romantic and eye-catching for occasions that call for glamour.",
     "price": 450,
     "images": [
-      "/images/products/jewelry/ruby-gold-jewelry-set-1.jpg",
-      "/images/products/jewelry/ruby-gold-jewelry-set-2.jpg"
+      "/images/products/jewelry/ruby-gold-jewelry-set-1.webp",
+      "/images/products/jewelry/ruby-gold-jewelry-set-2.webp"
     ],
     "sizes": [
       "One Size"
@@ -487,8 +487,8 @@
     "description": "A sparkling rhinestone watch set with classic detailing. Adds polished shine to everyday and dressy outfits.",
     "price": 300,
     "images": [
-      "/images/products/jewelry/rhinestone-watch-set-1.jpg",
-      "/images/products/jewelry/rhinestone-watch-set-2.jpg"
+      "/images/products/jewelry/rhinestone-watch-set-1.webp",
+      "/images/products/jewelry/rhinestone-watch-set-2.webp"
     ],
     "sizes": [
       "One Size"
@@ -508,8 +508,8 @@
     "price": 390,
     "salePrice": 340,
     "images": [
-      "/images/products/jewelry/black-gold-watch-set-1.jpg",
-      "/images/products/jewelry/black-gold-watch-set-2.jpg"
+      "/images/products/jewelry/black-gold-watch-set-1.webp",
+      "/images/products/jewelry/black-gold-watch-set-2.webp"
     ],
     "sizes": [
       "One Size"
@@ -528,7 +528,7 @@
     "description": "An easy casual-chic dress with a flattering shape and soft everyday comfort. Simple to style for daytime plans.",
     "price": 280,
     "images": [
-      "/images/products/dresses/casual-chic-dress-1.jpg"
+      "/images/products/dresses/casual-chic-dress-1.webp"
     ],
     "sizes": [
       "S",
@@ -549,7 +549,7 @@
     "description": "A relaxed colorblock dress with a side drawstring detail for adjustable shape. Comfortable, playful, and easy to wear.",
     "price": 310,
     "images": [
-      "/images/products/dresses/colorblock-drawstring-dress-1.jpg"
+      "/images/products/dresses/colorblock-drawstring-dress-1.webp"
     ],
     "sizes": [
       "M",
@@ -570,7 +570,7 @@
     "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
     "price": 220,
     "images": [
-      "/images/products/jewelry/1-7pcs-minimalist-stainless-steel-cross-chain-neck-1.jpg"
+      "/images/products/jewelry/1-7pcs-minimalist-stainless-steel-cross-chain-neck-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -588,7 +588,7 @@
     "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
     "price": 220,
     "images": [
-      "/images/products/jewelry/1pc-7-mm-mens-luxury-chain-necklace-for-1.jpg"
+      "/images/products/jewelry/1pc-7-mm-mens-luxury-chain-necklace-for-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -606,7 +606,7 @@
     "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
     "price": 200,
     "images": [
-      "/images/products/jewelry/1pc-gothic-retro-volcanic-stone-st-benedict-men-39-1.jpg"
+      "/images/products/jewelry/1pc-gothic-retro-volcanic-stone-st-benedict-men-39-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -624,7 +624,7 @@
     "description": "A polished gold-tone jewelry piece with a simple, elegant finish. Easy to style for everyday wear or special occasions.",
     "price": 200,
     "images": [
-      "/images/products/jewelry/jewelry-piece-233976143137432804-1.jpg"
+      "/images/products/jewelry/jewelry-piece-233976143137432804-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -642,7 +642,7 @@
     "description": "A classic gold-tone accent piece with a refined look. A subtle touch of shine for any outfit.",
     "price": 200,
     "images": [
-      "/images/products/jewelry/jewelry-piece-266064290483502895-1.jpg"
+      "/images/products/jewelry/jewelry-piece-266064290483502895-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -660,7 +660,7 @@
     "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
     "price": 200,
     "images": [
-      "/images/products/jewelry/30-gorgeous-accessories-under-25-for-your-wedding-1.jpg"
+      "/images/products/jewelry/30-gorgeous-accessories-under-25-for-your-wedding-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -678,7 +678,7 @@
     "description": "An elegant gold-tone accessory with a clean, polished finish. Perfect for adding a little shine to your look.",
     "price": 200,
     "images": [
-      "/images/products/jewelry/jewelry-piece-892135007464259581-1.jpg"
+      "/images/products/jewelry/jewelry-piece-892135007464259581-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -696,7 +696,7 @@
     "description": "A minimal gold-tone jewelry piece with a smooth, refined finish. Great for everyday styling.",
     "price": 200,
     "images": [
-      "/images/products/jewelry/jewelry-piece-921056561261900018-1.jpg"
+      "/images/products/jewelry/jewelry-piece-921056561261900018-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -714,7 +714,7 @@
     "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
     "price": 200,
     "images": [
-      "/images/products/jewelry/aesthetic-everyday-outfit-jewellery-1.jpg"
+      "/images/products/jewelry/aesthetic-everyday-outfit-jewellery-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -732,7 +732,7 @@
     "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
     "price": 220,
     "images": [
-      "/images/products/jewelry/elegant-gold-floral-necklace-1.jpg"
+      "/images/products/jewelry/elegant-gold-floral-necklace-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -750,7 +750,7 @@
     "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
     "price": 220,
     "images": [
-      "/images/products/jewelry/gold-butterfly-star-charm-necklace-1.jpg"
+      "/images/products/jewelry/gold-butterfly-star-charm-necklace-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -768,7 +768,7 @@
     "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
     "price": 220,
     "images": [
-      "/images/products/jewelry/howlite-and-hematite-mens-beaded-necklace-24-1.jpg"
+      "/images/products/jewelry/howlite-and-hematite-mens-beaded-necklace-24-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -786,7 +786,7 @@
     "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
     "price": 200,
     "images": [
-      "/images/products/jewelry/luxury-gold-toned-cuban-chain-butterfly-pendant-ma-1.jpg"
+      "/images/products/jewelry/luxury-gold-toned-cuban-chain-butterfly-pendant-ma-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -804,7 +804,7 @@
     "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
     "price": 220,
     "images": [
-      "/images/products/jewelry/luxury-silver-pendant-necklace-for-men-modern-mini-1.jpg"
+      "/images/products/jewelry/luxury-silver-pendant-necklace-for-men-modern-mini-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -822,7 +822,7 @@
     "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
     "price": 200,
     "images": [
-      "/images/products/jewelry/modern-jewellery-collection-1.jpg"
+      "/images/products/jewelry/modern-jewellery-collection-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -840,7 +840,7 @@
     "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
     "price": 200,
     "images": [
-      "/images/products/jewelry/persoonlijke-naamketting-voor-heren-kroon-en-sterr-1.jpg"
+      "/images/products/jewelry/persoonlijke-naamketting-voor-heren-kroon-en-sterr-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -858,7 +858,7 @@
     "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
     "price": 450,
     "images": [
-      "/images/products/jewelry/premium-mens-jewelry-set-modern-elegance-1.jpg"
+      "/images/products/jewelry/premium-mens-jewelry-set-modern-elegance-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -876,7 +876,7 @@
     "description": "An elegant watch with a timeless, polished style. A beautiful accessory for everyday wear or special moments.",
     "price": 320,
     "images": [
-      "/images/products/jewelry/shop-off-daily-luxury-cry-minimalist-wristwatch-wa-1.jpg"
+      "/images/products/jewelry/shop-off-daily-luxury-cry-minimalist-wristwatch-wa-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -894,7 +894,7 @@
     "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
     "price": 200,
     "images": [
-      "/images/products/jewelry/this-minimal-gold-jewelry-look-is-pure-luxury-1.jpg"
+      "/images/products/jewelry/this-minimal-gold-jewelry-look-is-pure-luxury-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -912,7 +912,7 @@
     "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
     "price": 220,
     "images": [
-      "/images/products/jewelry/this-necklace-features-a-charming-design-with-1.jpg"
+      "/images/products/jewelry/this-necklace-features-a-charming-design-with-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -930,7 +930,7 @@
     "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
     "price": 220,
     "images": [
-      "/images/products/jewelry/vintage-men-fashionable-stainless-steel-necklace-p-1.jpg"
+      "/images/products/jewelry/vintage-men-fashionable-stainless-steel-necklace-p-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -948,7 +948,7 @@
     "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
     "price": 200,
     "images": [
-      "/images/products/jewelry/new-design-for-girls-1.jpg"
+      "/images/products/jewelry/new-design-for-girls-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -966,7 +966,7 @@
     "description": "A coordinated men's watch and bracelet set with a polished gold finish. A sharp gift-ready choice for everyday or occasion wear.",
     "price": 450,
     "images": [
-      "/images/products/jewelry/men-watch-set-1091067447267468664-1.jpg"
+      "/images/products/jewelry/men-watch-set-1091067447267468664-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -984,7 +984,7 @@
     "description": "A stylish men's watch gift set with matching accessories. Designed for a confident, put-together look.",
     "price": 450,
     "images": [
-      "/images/products/jewelry/men-watch-set-1133640537483248524-1.jpg"
+      "/images/products/jewelry/men-watch-set-1133640537483248524-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1002,7 +1002,7 @@
     "description": "A classic men's watch set with a clean, polished finish. Easy to pair with business or casual outfits.",
     "price": 450,
     "images": [
-      "/images/products/jewelry/men-watch-set-1133640537483248529-1.jpg"
+      "/images/products/jewelry/men-watch-set-1133640537483248529-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1020,7 +1020,7 @@
     "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
     "price": 450,
     "images": [
-      "/images/products/jewelry/3pcs-mens-steel-quartz-watch-set-lion-crown-1.jpg"
+      "/images/products/jewelry/3pcs-mens-steel-quartz-watch-set-lion-crown-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1038,7 +1038,7 @@
     "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
     "price": 450,
     "images": [
-      "/images/products/jewelry/3pcs-set-luxury-hiphop-business-mens-roman-numeral-1.jpg"
+      "/images/products/jewelry/3pcs-set-luxury-hiphop-business-mens-roman-numeral-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1056,7 +1056,7 @@
     "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
     "price": 450,
     "images": [
-      "/images/products/jewelry/4pcs-men-quartz-watch-set-steel-band-round-1.jpg"
+      "/images/products/jewelry/4pcs-men-quartz-watch-set-steel-band-round-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1074,7 +1074,7 @@
     "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
     "price": 450,
     "images": [
-      "/images/products/jewelry/6pcs-set-fashion-womens-quartz-watch-stainless-ste-1.jpg"
+      "/images/products/jewelry/6pcs-set-fashion-womens-quartz-watch-stainless-ste-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1092,7 +1092,7 @@
     "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
     "price": 450,
     "images": [
-      "/images/products/jewelry/deyros-luxury-mens-calendar-quartz-watch-gift-set-1.jpg"
+      "/images/products/jewelry/deyros-luxury-mens-calendar-quartz-watch-gift-set-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1110,7 +1110,7 @@
     "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
     "price": 450,
     "images": [
-      "/images/products/jewelry/luxury-4-in-1-mens-black-premium-gift-set-1.jpg"
+      "/images/products/jewelry/luxury-4-in-1-mens-black-premium-gift-set-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1128,7 +1128,7 @@
     "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
     "price": 450,
     "images": [
-      "/images/products/jewelry/luxury-mens-quartz-watch-and-jewelry-set-three-1.jpg"
+      "/images/products/jewelry/luxury-mens-quartz-watch-and-jewelry-set-three-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1146,7 +1146,7 @@
     "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
     "price": 450,
     "images": [
-      "/images/products/jewelry/mens-quartz-watch-jewelry-set-roman-numeral-stainl-1.jpg"
+      "/images/products/jewelry/mens-quartz-watch-jewelry-set-roman-numeral-stainl-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1164,7 +1164,7 @@
     "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
     "price": 450,
     "images": [
-      "/images/products/jewelry/mens-watch-and-breslat-1.jpg"
+      "/images/products/jewelry/mens-watch-and-breslat-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1182,7 +1182,7 @@
     "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
     "price": 450,
     "images": [
-      "/images/products/jewelry/time-is-a-luxury-wear-it-well-with-our-exquisite-1.jpg"
+      "/images/products/jewelry/time-is-a-luxury-wear-it-well-with-our-exquisite-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1200,7 +1200,7 @@
     "description": "A sleek men's watch with a bold, refined look. A strong finishing touch for casual or dressy wear.",
     "price": 320,
     "images": [
-      "/images/products/jewelry/men-watch-878694577321569279-1.jpg"
+      "/images/products/jewelry/men-watch-878694577321569279-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1218,7 +1218,7 @@
     "description": "A sleek men's watch with a refined look. Designed to elevate both casual and dressy outfits.",
     "price": 200,
     "images": [
-      "/images/products/jewelry/discover-the-mysteries-of-ancient-humans-1.jpg"
+      "/images/products/jewelry/discover-the-mysteries-of-ancient-humans-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1236,7 +1236,7 @@
     "description": "A sleek men's watch with a refined look. Designed to elevate both casual and dressy outfits.",
     "price": 320,
     "images": [
-      "/images/products/jewelry/elegant-rose-gold-rhinestone-watch-with-floral-dia-1.jpg"
+      "/images/products/jewelry/elegant-rose-gold-rhinestone-watch-with-floral-dia-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1254,7 +1254,7 @@
     "description": "A sleek men's watch with a refined look. Designed to elevate both casual and dressy outfits.",
     "price": 320,
     "images": [
-      "/images/products/jewelry/luxury-black-gold-watch-for-men-premium-stylish-wr-1.jpg"
+      "/images/products/jewelry/luxury-black-gold-watch-for-men-premium-stylish-wr-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1272,7 +1272,7 @@
     "description": "A sleek men's watch with a refined look. Designed to elevate both casual and dressy outfits.",
     "price": 320,
     "images": [
-      "/images/products/jewelry/magical-mens-watch-style-that-say-it-all-1.jpg"
+      "/images/products/jewelry/magical-mens-watch-style-that-say-it-all-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1290,7 +1290,7 @@
     "description": "A sleek men's watch with a refined look. Designed to elevate both casual and dressy outfits.",
     "price": 320,
     "images": [
-      "/images/products/jewelry/rolex-black-watch-for-men-all-black-1.jpg"
+      "/images/products/jewelry/rolex-black-watch-for-men-all-black-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1308,7 +1308,7 @@
     "description": "An elegant watch with a timeless, polished style. A beautiful accessory for everyday wear or special moments.",
     "price": 320,
     "images": [
-      "/images/products/jewelry/luxury-watchaesthetic-chronograph-1.jpg"
+      "/images/products/jewelry/luxury-watchaesthetic-chronograph-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1326,7 +1326,7 @@
     "description": "An elegant watch with a timeless, polished style. A beautiful accessory for everyday wear or special moments.",
     "price": 320,
     "images": [
-      "/images/products/jewelry/shop-off-daily-green-sophisticated-watchaesthetic--1.jpg"
+      "/images/products/jewelry/shop-off-daily-green-sophisticated-watchaesthetic--1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1344,7 +1344,7 @@
     "description": "An elegant watch with a timeless, polished style. A beautiful accessory for everyday wear or special moments.",
     "price": 320,
     "images": [
-      "/images/products/jewelry/classic-ladies-watch-154-1.jpg"
+      "/images/products/jewelry/classic-ladies-watch-154-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1362,7 +1362,7 @@
     "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
     "price": 200,
     "images": [
-      "/images/products/jewelry/luxury-jewelry-1.jpg"
+      "/images/products/jewelry/luxury-jewelry-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1380,7 +1380,7 @@
     "description": "A sleek men's watch with a refined look. Designed to elevate both casual and dressy outfits.",
     "price": 320,
     "images": [
-      "/images/products/jewelry/luxury-womens-diamond-roman-numeral-quartz-watch-1.jpg"
+      "/images/products/jewelry/luxury-womens-diamond-roman-numeral-quartz-watch-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1398,7 +1398,7 @@
     "description": "A matching necklace and earring set with a delicate shine. An easy way to add elegance to any outfit.",
     "price": 450,
     "images": [
-      "/images/products/jewelry/elegant-gold-necklace-set-with-matching-earrings-1.jpg"
+      "/images/products/jewelry/elegant-gold-necklace-set-with-matching-earrings-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1416,7 +1416,7 @@
     "description": "A delicate charm-style jewelry piece with a clean, elegant look. A subtle accessory for everyday outfits.",
     "price": 200,
     "images": [
-      "/images/products/jewelry/jewelry-piece-1.jpg"
+      "/images/products/jewelry/jewelry-piece-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -1434,7 +1434,7 @@
     "description": "A casual button-up shirt with a clean, comfortable fit. Easy to style for everyday outings.",
     "price": 220,
     "images": [
-      "/images/products/mens-casual/mens-casual-top-1-1.jpg"
+      "/images/products/mens-casual/mens-casual-top-1-1.webp"
     ],
     "sizes": [
       "M",
@@ -1455,7 +1455,7 @@
     "description": "A relaxed-fit men's shirt made for easy everyday wear. Comfortable, simple, and versatile.",
     "price": 220,
     "images": [
-      "/images/products/mens-casual/mens-casual-top-3-1.jpg"
+      "/images/products/mens-casual/mens-casual-top-3-1.webp"
     ],
     "sizes": [
       "M",
@@ -1476,7 +1476,7 @@
     "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
     "price": 220,
     "images": [
-      "/images/products/mens-casual/1pc-boys-casual-never-stop-graffiti-cartoon-print-1.jpg"
+      "/images/products/mens-casual/1pc-boys-casual-never-stop-graffiti-cartoon-print-1.webp"
     ],
     "sizes": [
       "S",
@@ -1497,7 +1497,7 @@
     "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
     "price": 220,
     "images": [
-      "/images/products/mens-casual/1pc-tween-boy-crew-neck-graphic-1.jpg"
+      "/images/products/mens-casual/1pc-tween-boy-crew-neck-graphic-1.webp"
     ],
     "sizes": [
       "S",
@@ -1518,7 +1518,7 @@
     "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
     "price": 220,
     "images": [
-      "/images/products/mens-casual/2-pe-as-conjunto-casual-masculino-de-camisa-de-1.jpg"
+      "/images/products/mens-casual/2-pe-as-conjunto-casual-masculino-de-camisa-de-1.webp"
     ],
     "sizes": [
       "M",
@@ -1539,7 +1539,7 @@
     "description": "An everyday casual shirt with a comfortable feel. A simple staple for relaxed looks.",
     "price": 220,
     "images": [
-      "/images/products/mens-casual/mens-casual-top-7-1.jpg"
+      "/images/products/mens-casual/mens-casual-top-7-1.webp"
     ],
     "sizes": [
       "M",
@@ -1560,7 +1560,7 @@
     "description": "A casual street-style shirt with an easy fit. Great for weekends and laid-back plans.",
     "price": 220,
     "images": [
-      "/images/products/mens-casual/mens-casual-top-8-1.jpg"
+      "/images/products/mens-casual/mens-casual-top-8-1.webp"
     ],
     "sizes": [
       "M",
@@ -1581,7 +1581,7 @@
     "description": "A light casual shirt designed for warm days. Comfortable and easy to pair with shorts or jeans.",
     "price": 220,
     "images": [
-      "/images/products/mens-casual/mens-casual-top-9-1.jpg"
+      "/images/products/mens-casual/mens-casual-top-9-1.webp"
     ],
     "sizes": [
       "M",
@@ -1602,7 +1602,7 @@
     "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
     "price": 220,
     "images": [
-      "/images/products/mens-casual/camisa-com-estampa-floral-e-gr-fica-de-letras-1.jpg"
+      "/images/products/mens-casual/camisa-com-estampa-floral-e-gr-fica-de-letras-1.webp"
     ],
     "sizes": [
       "M",
@@ -1623,7 +1623,7 @@
     "description": "A relaxed men's matching set with an easy, breathable feel. Great for weekends, trips, and casual outings.",
     "price": 380,
     "images": [
-      "/images/products/mens-casual/camiseta-casual-de-manga-curta-solta-e-macia-1.jpg"
+      "/images/products/mens-casual/camiseta-casual-de-manga-curta-solta-e-macia-1.webp"
     ],
     "sizes": [
       "M",
@@ -1644,7 +1644,7 @@
     "description": "A smart-casual polo with a clean, comfortable fit. Easy to dress up or down for everyday wear.",
     "price": 260,
     "images": [
-      "/images/products/mens-casual/elevate-your-summer-fits-with-this-embroidered-pol-1.jpg"
+      "/images/products/mens-casual/elevate-your-summer-fits-with-this-embroidered-pol-1.webp"
     ],
     "sizes": [
       "M",
@@ -1665,7 +1665,7 @@
     "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
     "price": 220,
     "images": [
-      "/images/products/mens-casual/explore-the-latest-clothing-beauty-home-jewelry-mo-1.jpg"
+      "/images/products/mens-casual/explore-the-latest-clothing-beauty-home-jewelry-mo-1.webp"
     ],
     "sizes": [
       "M",
@@ -1686,7 +1686,7 @@
     "description": "A relaxed men's matching set with an easy, breathable feel. Great for weekends, trips, and casual outings.",
     "price": 380,
     "images": [
-      "/images/products/mens-casual/men-floral-graphic-print-short-sleeve-shirt-for-1.jpg"
+      "/images/products/mens-casual/men-floral-graphic-print-short-sleeve-shirt-for-1.webp"
     ],
     "sizes": [
       "M",
@@ -1707,7 +1707,7 @@
     "description": "A relaxed men's matching set with an easy, breathable feel. Great for weekends, trips, and casual outings.",
     "price": 380,
     "images": [
-      "/images/products/mens-casual/mens-casual-striped-long-sleeve-shirt-set-striped--1.jpg"
+      "/images/products/mens-casual/mens-casual-striped-long-sleeve-shirt-set-striped--1.webp"
     ],
     "sizes": [
       "M",
@@ -1728,7 +1728,7 @@
     "description": "A comfortable casual tee with an easy everyday fit. A go-to pick for relaxed, effortless style.",
     "price": 220,
     "images": [
-      "/images/products/mens-casual/mens-letter-print-athletic-crew-neck-tee-giving-1.jpg"
+      "/images/products/mens-casual/mens-letter-print-athletic-crew-neck-tee-giving-1.webp"
     ],
     "sizes": [
       "M",
@@ -1749,7 +1749,7 @@
     "description": "A smart-casual polo with a clean, comfortable fit. Easy to dress up or down for everyday wear.",
     "price": 260,
     "images": [
-      "/images/products/mens-casual/mens-textured-golf-polos-shirts-casual-holiday-cla-1.jpg"
+      "/images/products/mens-casual/mens-textured-golf-polos-shirts-casual-holiday-cla-1.webp"
     ],
     "sizes": [
       "M",
@@ -1770,7 +1770,7 @@
     "description": "A casual men's shirt with a comfortable fit and easy style. Perfect for everyday outings and relaxed weekends.",
     "price": 280,
     "images": [
-      "/images/products/mens-casual/mens-outfit-videos-casual-t-shirt-1.jpg"
+      "/images/products/mens-casual/mens-outfit-videos-casual-t-shirt-1.webp"
     ],
     "sizes": [
       "M",
@@ -1791,7 +1791,7 @@
     "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
     "price": 220,
     "images": [
-      "/images/products/mens-casual/myntra-new-1.jpg"
+      "/images/products/mens-casual/myntra-new-1.webp"
     ],
     "sizes": [
       "M",
@@ -1812,7 +1812,7 @@
     "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
     "price": 220,
     "images": [
-      "/images/products/mens-casual/new-arrivals-color-as-displayed-price-1.jpg"
+      "/images/products/mens-casual/new-arrivals-color-as-displayed-price-1.webp"
     ],
     "sizes": [
       "M",
@@ -1833,7 +1833,7 @@
     "description": "A casual graphic tee with a relaxed everyday fit. An easy pick for effortless style.",
     "price": 220,
     "images": [
-      "/images/products/mens-casual/mens-casual-top-21-1.jpg"
+      "/images/products/mens-casual/mens-casual-top-21-1.webp"
     ],
     "sizes": [
       "M",
@@ -1854,7 +1854,7 @@
     "description": "A printed casual tee with a comfortable, easy feel. Perfect for daily wear and weekends.",
     "price": 220,
     "images": [
-      "/images/products/mens-casual/mens-casual-top-22-1.jpg"
+      "/images/products/mens-casual/mens-casual-top-22-1.webp"
     ],
     "sizes": [
       "M",
@@ -1875,7 +1875,7 @@
     "description": "A casual men's shirt with a comfortable fit and easy style. Perfect for everyday outings and relaxed weekends.",
     "price": 280,
     "images": [
-      "/images/products/mens-casual/mens-casual-t-shirt-23-1.jpg"
+      "/images/products/mens-casual/mens-casual-t-shirt-23-1.webp"
     ],
     "sizes": [
       "M",
@@ -1896,7 +1896,7 @@
     "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
     "price": 220,
     "images": [
-      "/images/products/mens-casual/tailored-hands-1.jpg"
+      "/images/products/mens-casual/tailored-hands-1.webp"
     ],
     "sizes": [
       "M",
@@ -1917,7 +1917,7 @@
     "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
     "price": 220,
     "images": [
-      "/images/products/mens-casual/y2k-1.jpg"
+      "/images/products/mens-casual/y2k-1.webp"
     ],
     "sizes": [
       "M",
@@ -1938,7 +1938,7 @@
     "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
     "price": 220,
     "images": [
-      "/images/products/mens-casual/comfort-fit-mens-casual-long-sleeve-button-up-1.jpg"
+      "/images/products/mens-casual/comfort-fit-mens-casual-long-sleeve-button-up-1.webp"
     ],
     "sizes": [
       "M",
@@ -1959,7 +1959,7 @@
     "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
     "price": 220,
     "images": [
-      "/images/products/mens-casual/one-of-the-best-1.jpg"
+      "/images/products/mens-casual/one-of-the-best-1.webp"
     ],
     "sizes": [
       "M",
@@ -1980,7 +1980,7 @@
     "description": "Classic black leather dress shoes with a clean pointed finish. A smart choice for office and formal wear.",
     "price": 420,
     "images": [
-      "/images/products/mens-shoes/10501128-81-042-888-1.jpg"
+      "/images/products/mens-shoes/10501128-81-042-888-1.webp"
     ],
     "sizes": [
       "40",
@@ -2003,7 +2003,7 @@
     "description": "Polished black lace-up shoes with a sleek silhouette. Comfortable and sharp for formal occasions.",
     "price": 420,
     "images": [
-      "/images/products/mens-shoes/1128222144168586-88-1.jpg"
+      "/images/products/mens-shoes/1128222144168586-88-1.webp"
     ],
     "sizes": [
       "40",
@@ -2026,7 +2026,7 @@
     "description": "Smart black office shoes with a neat, structured finish. Built for everyday professional style.",
     "price": 420,
     "images": [
-      "/images/products/mens-shoes/11-842561210460-081-1.jpg"
+      "/images/products/mens-shoes/11-842561210460-081-1.webp"
     ],
     "sizes": [
       "40",
@@ -2049,7 +2049,7 @@
     "description": "Smart men's dress shoes with a sleek finish. A polished choice for office, events, and formal wear.",
     "price": 480,
     "images": [
-      "/images/products/mens-shoes/1pair-new-men-s-british-business-formal-pointed-1.jpg"
+      "/images/products/mens-shoes/1pair-new-men-s-british-business-formal-pointed-1.webp"
     ],
     "sizes": [
       "40",
@@ -2072,7 +2072,7 @@
     "description": "Classic black derby shoes with a smooth finish and comfortable fit. A dependable formal staple.",
     "price": 420,
     "images": [
-      "/images/products/mens-shoes/41088-1660-04560-2-1.jpg"
+      "/images/products/mens-shoes/41088-1660-04560-2-1.webp"
     ],
     "sizes": [
       "40",
@@ -2095,7 +2095,7 @@
     "description": "Pointed black dress shoes with a refined, modern look. Ideal for business and event wear.",
     "price": 420,
     "images": [
-      "/images/products/mens-shoes/8-0222-26566-0-1.jpg"
+      "/images/products/mens-shoes/8-0222-26566-0-1.webp"
     ],
     "sizes": [
       "40",
@@ -2118,7 +2118,7 @@
     "description": "Sleek black formal shoes with a polished finish. A clean option for suits and smart outfits.",
     "price": 420,
     "images": [
-      "/images/products/mens-shoes/5-285446148657782-1.jpg"
+      "/images/products/mens-shoes/5-285446148657782-1.webp"
     ],
     "sizes": [
       "40",
@@ -2141,7 +2141,7 @@
     "description": "Business-ready black dress shoes with a comfortable fit. Simple, sharp, and easy to style.",
     "price": 420,
     "images": [
-      "/images/products/mens-shoes/5-778027-2-002446-1.jpg"
+      "/images/products/mens-shoes/5-778027-2-002446-1.webp"
     ],
     "sizes": [
       "40",
@@ -2164,7 +2164,7 @@
     "description": "Black lace dress shoes with a classic profile and smooth finish. Great for work and special occasions.",
     "price": 420,
     "images": [
-      "/images/products/mens-shoes/6172-6-550076-245-1.jpg"
+      "/images/products/mens-shoes/6172-6-550076-245-1.webp"
     ],
     "sizes": [
       "40",
@@ -2187,7 +2187,7 @@
     "description": "Smart men's dress shoes with a sleek finish. A polished choice for office, events, and formal wear.",
     "price": 420,
     "images": [
-      "/images/products/mens-shoes/new-men-s-business-casual-leather-dress-shoes-1.jpg"
+      "/images/products/mens-shoes/new-men-s-business-casual-leather-dress-shoes-1.webp"
     ],
     "sizes": [
       "40",
@@ -2210,7 +2210,7 @@
     "description": "Smart men's dress shoes with a sleek finish. A polished choice for office, events, and formal wear.",
     "price": 480,
     "images": [
-      "/images/products/mens-shoes/new-patent-leather-men-dress-shoes-pointed-toe-1.jpg"
+      "/images/products/mens-shoes/new-patent-leather-men-dress-shoes-pointed-toe-1.webp"
     ],
     "sizes": [
       "40",
@@ -2233,7 +2233,7 @@
     "description": "Glossy patent men's shoes with a sharp, dressy finish. Perfect for formal occasions and standout looks.",
     "price": 480,
     "images": [
-      "/images/products/mens-shoes/official-patent-leather-shoes-size-8-42-available-1.jpg"
+      "/images/products/mens-shoes/official-patent-leather-shoes-size-8-42-available-1.webp"
     ],
     "sizes": [
       "40",
@@ -2256,7 +2256,7 @@
     "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
     "price": 420,
     "images": [
-      "/images/products/mens-shoes/download-1.jpg"
+      "/images/products/mens-shoes/download-1.webp"
     ],
     "sizes": [
       "40",
@@ -2279,7 +2279,7 @@
     "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
     "price": 420,
     "images": [
-      "/images/products/mens-shoes/sophisticated-luxury-clean-shoes-for-men-1.jpg"
+      "/images/products/mens-shoes/sophisticated-luxury-clean-shoes-for-men-1.webp"
     ],
     "sizes": [
       "40",
@@ -2302,7 +2302,7 @@
     "description": "Glossy black formal shoes with a sharp, elegant finish. Perfect for weddings and dressy events.",
     "price": 420,
     "images": [
-      "/images/products/mens-shoes/men-s-shoes-15-1.jpg"
+      "/images/products/mens-shoes/men-s-shoes-15-1.webp"
     ],
     "sizes": [
       "40",
@@ -2325,7 +2325,7 @@
     "description": "Brown leather loafers with an easy slip-on fit and polished look. Smart-casual comfort for everyday wear.",
     "price": 420,
     "images": [
-      "/images/products/mens-shoes/111020774567-0775-1.jpg"
+      "/images/products/mens-shoes/111020774567-0775-1.webp"
     ],
     "sizes": [
       "40",
@@ -2348,7 +2348,7 @@
     "description": "Classic brown dress shoes with a smooth leather finish. A versatile pick for office and occasions.",
     "price": 420,
     "images": [
-      "/images/products/mens-shoes/11-5-627060-156157-1.jpg"
+      "/images/products/mens-shoes/11-5-627060-156157-1.webp"
     ],
     "sizes": [
       "40",
@@ -2371,7 +2371,7 @@
     "description": "Brown lace-up formal shoes with a clean silhouette. A refined option for smart and business looks.",
     "price": 420,
     "images": [
-      "/images/products/mens-shoes/658-2-8-2442-464-1.jpg"
+      "/images/products/mens-shoes/658-2-8-2442-464-1.webp"
     ],
     "sizes": [
       "40",
@@ -2394,7 +2394,7 @@
     "description": "Brown oxford shoes with a timeless shape and neat finish. Ideal for formal and smart-casual outfits.",
     "price": 420,
     "images": [
-      "/images/products/mens-shoes/68-824867-68210445-1.jpg"
+      "/images/products/mens-shoes/68-824867-68210445-1.webp"
     ],
     "sizes": [
       "40",
@@ -2417,7 +2417,7 @@
     "description": "Polished brown dress shoes with a comfortable fit. Adds a warm, classy touch to any outfit.",
     "price": 420,
     "images": [
-      "/images/products/mens-shoes/71-67-872215550856-1.jpg"
+      "/images/products/mens-shoes/71-67-872215550856-1.webp"
     ],
     "sizes": [
       "40",
@@ -2440,7 +2440,7 @@
     "description": "Brown business shoes with a sleek, structured design. Reliable style for work and events.",
     "price": 420,
     "images": [
-      "/images/products/mens-shoes/81-7442264-4680270-1.jpg"
+      "/images/products/mens-shoes/81-7442264-4680270-1.webp"
     ],
     "sizes": [
       "40",
@@ -2463,7 +2463,7 @@
     "description": "Smart-casual brown shoes with a smooth finish. Easy to pair with trousers or jeans.",
     "price": 420,
     "images": [
-      "/images/products/mens-shoes/6820-61-01147261-1.jpg"
+      "/images/products/mens-shoes/6820-61-01147261-1.webp"
     ],
     "sizes": [
       "40",
@@ -2486,7 +2486,7 @@
     "description": "Classic men's loafers with a clean, polished look. Easy to wear for smart-casual and dress occasions.",
     "price": 420,
     "images": [
-      "/images/products/mens-shoes/brown-leather-loafers-by-calibre-shoes-1.jpg"
+      "/images/products/mens-shoes/brown-leather-loafers-by-calibre-shoes-1.webp"
     ],
     "sizes": [
       "40",
@@ -2509,7 +2509,7 @@
     "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
     "price": 420,
     "images": [
-      "/images/products/mens-shoes/gucci-leather-shoes-1.jpg"
+      "/images/products/mens-shoes/gucci-leather-shoes-1.webp"
     ],
     "sizes": [
       "40",
@@ -2532,7 +2532,7 @@
     "description": "Smart men's dress shoes with a sleek finish. A polished choice for office, events, and formal wear.",
     "price": 480,
     "images": [
-      "/images/products/mens-shoes/oxford-leather-wedding-flats-footwear-rubber-weddi-1.jpg"
+      "/images/products/mens-shoes/oxford-leather-wedding-flats-footwear-rubber-weddi-1.webp"
     ],
     "sizes": [
       "40",
@@ -2555,7 +2555,7 @@
     "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
     "price": 420,
     "images": [
-      "/images/products/mens-shoes/women-s-men-s-clothing-shop-online-fashion-1.jpg"
+      "/images/products/mens-shoes/women-s-men-s-clothing-shop-online-fashion-1.webp"
     ],
     "sizes": [
       "40",
@@ -2578,7 +2578,7 @@
     "description": "Comfortable men's slide sandals with an easy open fit. Perfect for warm days and relaxed wear.",
     "price": 250,
     "images": [
-      "/images/products/mens-shoes/1018446-0-256-62665-1.jpg"
+      "/images/products/mens-shoes/1018446-0-256-62665-1.webp"
     ],
     "sizes": [
       "40",
@@ -2601,7 +2601,7 @@
     "description": "Black strap sandals with a secure, comfortable fit. A simple everyday choice for casual outings.",
     "price": 250,
     "images": [
-      "/images/products/mens-shoes/10-1700765-64-8410-1.jpg"
+      "/images/products/mens-shoes/10-1700765-64-8410-1.webp"
     ],
     "sizes": [
       "40",
@@ -2624,7 +2624,7 @@
     "description": "Brown strap sandals with a relaxed, easy-wear design. Great for everyday comfort in warm weather.",
     "price": 250,
     "images": [
-      "/images/products/mens-shoes/10-1700765-64-84-1-1.jpg"
+      "/images/products/mens-shoes/10-1700765-64-84-1-1.webp"
     ],
     "sizes": [
       "40",
@@ -2647,7 +2647,7 @@
     "description": "Easy-wear comfort sandals with a sturdy sole. Made for casual days and effortless style.",
     "price": 250,
     "images": [
-      "/images/products/mens-shoes/110288-6-24-00125-1.jpg"
+      "/images/products/mens-shoes/110288-6-24-00125-1.webp"
     ],
     "sizes": [
       "40",
@@ -2670,7 +2670,7 @@
     "description": "Leather-look men's sandals with a clean, durable finish. Comfortable for daily casual wear.",
     "price": 250,
     "images": [
-      "/images/products/mens-shoes/11284-25041-462-7-1.jpg"
+      "/images/products/mens-shoes/11284-25041-462-7-1.webp"
     ],
     "sizes": [
       "40",
@@ -2693,7 +2693,7 @@
     "description": "Casual outdoor sandals with a supportive fit. A practical pick for relaxed weekends.",
     "price": 250,
     "images": [
-      "/images/products/mens-shoes/1128-6200-48762-0-1.jpg"
+      "/images/products/mens-shoes/1128-6200-48762-0-1.webp"
     ],
     "sizes": [
       "40",
@@ -2716,7 +2716,7 @@
     "description": "Slip-on sandals with a simple, comfortable design. Easy to wear for everyday errands and lounging.",
     "price": 250,
     "images": [
-      "/images/products/mens-shoes/114750-1800-1-0-1-1-1.jpg"
+      "/images/products/mens-shoes/114750-1800-1-0-1-1-1.webp"
     ],
     "sizes": [
       "40",
@@ -2739,7 +2739,7 @@
     "description": "Everyday men's sandals with a light, comfortable feel. A go-to pair for warm-weather style.",
     "price": 250,
     "images": [
-      "/images/products/mens-shoes/16642214872268-041-1.jpg"
+      "/images/products/mens-shoes/16642214872268-041-1.webp"
     ],
     "sizes": [
       "40",
@@ -2762,7 +2762,7 @@
     "description": "Classic men's sandals with a neat, easy fit. Simple and comfortable for daily wear.",
     "price": 250,
     "images": [
-      "/images/products/mens-shoes/2844847-5562-62-1.jpg"
+      "/images/products/mens-shoes/2844847-5562-62-1.webp"
     ],
     "sizes": [
       "40",
@@ -2785,7 +2785,7 @@
     "description": "Casual beach-ready sandals with an easy slip-on design. Comfortable for sunny, laid-back days.",
     "price": 250,
     "images": [
-      "/images/products/mens-shoes/721-1-015-02212-14-1.jpg"
+      "/images/products/mens-shoes/721-1-015-02212-14-1.webp"
     ],
     "sizes": [
       "40",
@@ -2808,7 +2808,7 @@
     "description": "Brown leather sandals with a sturdy, comfortable build. Great for relaxed everyday outfits.",
     "price": 250,
     "images": [
-      "/images/products/mens-shoes/88720-1-5-85117-0-1.jpg"
+      "/images/products/mens-shoes/88720-1-5-85117-0-1.webp"
     ],
     "sizes": [
       "40",
@@ -2831,7 +2831,7 @@
     "description": "Tan slide sandals with a comfortable, easy fit. A relaxed everyday option for warm weather.",
     "price": 250,
     "images": [
-      "/images/products/mens-shoes/8-64-786-55-812447-1.jpg"
+      "/images/products/mens-shoes/8-64-786-55-812447-1.webp"
     ],
     "sizes": [
       "40",
@@ -2854,7 +2854,7 @@
     "description": "Easy streetwear slide sandals with a relaxed, comfortable fit. Great for warm days and casual outfits.",
     "price": 250,
     "images": [
-      "/images/products/mens-shoes/best-streetwear-shoes-for-men-1.jpg"
+      "/images/products/mens-shoes/best-streetwear-shoes-for-men-1.webp"
     ],
     "sizes": [
       "40",
@@ -2877,7 +2877,7 @@
     "description": "Woven slide sandals with a breathable, easy slip-on design. Comfortable for everyday warm-weather wear.",
     "price": 250,
     "images": [
-      "/images/products/mens-shoes/daisy-s-create-1.jpg"
+      "/images/products/mens-shoes/daisy-s-create-1.webp"
     ],
     "sizes": [
       "40",
@@ -2900,7 +2900,7 @@
     "description": "Handmade-style slide sandals with a comfortable open fit. A simple choice for relaxed daily wear.",
     "price": 250,
     "images": [
-      "/images/products/mens-shoes/handmade-slides-for-men-1.jpg"
+      "/images/products/mens-shoes/handmade-slides-for-men-1.webp"
     ],
     "sizes": [
       "40",
@@ -2923,7 +2923,7 @@
     "description": "Classic leather-look sandals with a sturdy, comfortable sole. Easy to wear for everyday errands and outings.",
     "price": 250,
     "images": [
-      "/images/products/mens-shoes/home-1.jpg"
+      "/images/products/mens-shoes/home-1.webp"
     ],
     "sizes": [
       "40",
@@ -2946,7 +2946,7 @@
     "description": "Brown leather pams with a clean, comfortable fit. A relaxed staple for warm-weather days.",
     "price": 250,
     "images": [
-      "/images/products/mens-shoes/pams-1.jpg"
+      "/images/products/mens-shoes/pams-1.webp"
     ],
     "sizes": [
       "40",
@@ -2969,7 +2969,7 @@
     "description": "Handmade-style leather sandals with a durable, comfortable finish. Built for easy everyday wear.",
     "price": 250,
     "images": [
-      "/images/products/mens-shoes/quality-handmade-footwear-1.jpg"
+      "/images/products/mens-shoes/quality-handmade-footwear-1.webp"
     ],
     "sizes": [
       "40",
@@ -2992,7 +2992,7 @@
     "description": "Solid brown leather pams with a neat, comfortable build. Easy to pair with casual everyday looks.",
     "price": 250,
     "images": [
-      "/images/products/mens-shoes/step-out-in-this-full-brown-leather-pam-solid-1.jpg"
+      "/images/products/mens-shoes/step-out-in-this-full-brown-leather-pam-solid-1.webp"
     ],
     "sizes": [
       "40",
@@ -3015,7 +3015,7 @@
     "description": "Woven-strap men's sandals with a breathable, comfortable design. Great for casual summer wear.",
     "price": 250,
     "images": [
-      "/images/products/mens-shoes/men-s-sandals-46-1.jpg"
+      "/images/products/mens-shoes/men-s-sandals-46-1.webp"
     ],
     "sizes": [
       "40",
@@ -3038,7 +3038,7 @@
     "description": "Casual leather pams with an easy slip-on fit. Comfortable and simple for daily wear.",
     "price": 250,
     "images": [
-      "/images/products/mens-shoes/men-pam-s-1.jpg"
+      "/images/products/mens-shoes/men-pam-s-1.webp"
     ],
     "sizes": [
       "40",
@@ -3061,7 +3061,7 @@
     "description": "Double-strap men's sandals with a secure, easy-wear fit. Simple and comfortable for daily use.",
     "price": 250,
     "images": [
-      "/images/products/mens-shoes/men-s-sandals-48-1.jpg"
+      "/images/products/mens-shoes/men-s-sandals-48-1.webp"
     ],
     "sizes": [
       "40",
@@ -3085,7 +3085,7 @@
     "price": 320,
     "salePrice": 279,
     "images": [
-      "/images/products/bags/beige-top-handle-crossbody-1.jpg"
+      "/images/products/bags/beige-top-handle-crossbody-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -3104,7 +3104,7 @@
     "price": 260,
     "salePrice": 219,
     "images": [
-      "/images/products/bags/black-crescent-sling-bag-1.jpg"
+      "/images/products/bags/black-crescent-sling-bag-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -3123,7 +3123,7 @@
     "price": 350,
     "salePrice": 299,
     "images": [
-      "/images/products/bags/monogram-shoulder-bag-1.jpg"
+      "/images/products/bags/monogram-shoulder-bag-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -3143,7 +3143,7 @@
     "price": 240,
     "salePrice": 199,
     "images": [
-      "/images/products/bags/canvas-crossbody-bag-1.jpg"
+      "/images/products/bags/canvas-crossbody-bag-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -3162,7 +3162,7 @@
     "price": 300,
     "salePrice": 255,
     "images": [
-      "/images/products/bags/blush-mini-backpack-purse-1.jpg"
+      "/images/products/bags/blush-mini-backpack-purse-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -3181,7 +3181,7 @@
     "price": 380,
     "salePrice": 329,
     "images": [
-      "/images/products/bags/textured-cream-handbag-1.jpg"
+      "/images/products/bags/textured-cream-handbag-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -3200,7 +3200,7 @@
     "price": 420,
     "salePrice": 359,
     "images": [
-      "/images/products/bags/brown-leather-shoulder-tote-1.jpg"
+      "/images/products/bags/brown-leather-shoulder-tote-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -3219,7 +3219,7 @@
     "price": 450,
     "salePrice": 389,
     "images": [
-      "/images/products/bags/brown-quilted-flap-bag-1.jpg"
+      "/images/products/bags/brown-quilted-flap-bag-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -3238,7 +3238,7 @@
     "price": 390,
     "salePrice": 335,
     "images": [
-      "/images/products/bags/black-work-tote-bag-1.jpg"
+      "/images/products/bags/black-work-tote-bag-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -3257,7 +3257,7 @@
     "price": 360,
     "salePrice": 315,
     "images": [
-      "/images/products/bags/brown-bow-tote-bag-1.jpg"
+      "/images/products/bags/brown-bow-tote-bag-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -3276,7 +3276,7 @@
     "price": 340,
     "salePrice": 289,
     "images": [
-      "/images/products/bags/black-chain-shoulder-bag-1.jpg"
+      "/images/products/bags/black-chain-shoulder-bag-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -3295,7 +3295,7 @@
     "price": 370,
     "salePrice": 319,
     "images": [
-      "/images/products/bags/tan-structured-handbag-1.jpg"
+      "/images/products/bags/tan-structured-handbag-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -3314,7 +3314,7 @@
     "price": 410,
     "salePrice": 349,
     "images": [
-      "/images/products/bags/brown-retro-tote-backpack-1.jpg"
+      "/images/products/bags/brown-retro-tote-backpack-1.webp"
     ],
     "sizes": [
       "One Size"
@@ -3333,7 +3333,7 @@
     "price": 420,
     "salePrice": 365,
     "images": [
-      "/images/products/heels/cherry-red-pointed-heels-1.jpg"
+      "/images/products/heels/cherry-red-pointed-heels-1.webp"
     ],
     "sizes": [
       "36",
@@ -3357,7 +3357,7 @@
     "price": 450,
     "salePrice": 389,
     "images": [
-      "/images/products/heels/hot-pink-platform-pumps-1.jpg"
+      "/images/products/heels/hot-pink-platform-pumps-1.webp"
     ],
     "sizes": [
       "36",
@@ -3381,7 +3381,7 @@
     "price": 480,
     "salePrice": 415,
     "images": [
-      "/images/products/heels/rhinestone-strappy-heels-1.jpg"
+      "/images/products/heels/rhinestone-strappy-heels-1.webp"
     ],
     "sizes": [
       "36",
@@ -3404,7 +3404,7 @@
     "price": 430,
     "salePrice": 369,
     "images": [
-      "/images/products/heels/black-lace-peep-toe-heels-1.jpg"
+      "/images/products/heels/black-lace-peep-toe-heels-1.webp"
     ],
     "sizes": [
       "36",
@@ -3428,7 +3428,7 @@
     "price": 360,
     "salePrice": 315,
     "images": [
-      "/images/products/heels/pink-block-heel-mules-1.jpg"
+      "/images/products/heels/pink-block-heel-mules-1.webp"
     ],
     "sizes": [
       "36",
@@ -3452,7 +3452,7 @@
     "price": 470,
     "salePrice": 399,
     "images": [
-      "/images/products/heels/crystal-bow-slingback-heels-1.jpg"
+      "/images/products/heels/crystal-bow-slingback-heels-1.webp"
     ],
     "sizes": [
       "36",
@@ -3476,7 +3476,7 @@
     "price": 440,
     "salePrice": 379,
     "images": [
-      "/images/products/heels/black-gold-ankle-strap-heels-1.jpg"
+      "/images/products/heels/black-gold-ankle-strap-heels-1.webp"
     ],
     "sizes": [
       "36",
@@ -3501,7 +3501,7 @@
     "price": 400,
     "salePrice": 345,
     "images": [
-      "/images/products/heels/black-patent-pointed-pumps-1.jpg"
+      "/images/products/heels/black-patent-pointed-pumps-1.webp"
     ],
     "sizes": [
       "36",
@@ -3525,7 +3525,7 @@
     "price": 390,
     "salePrice": 335,
     "images": [
-      "/images/products/heels/blue-clear-strap-heels-1.jpg"
+      "/images/products/heels/blue-clear-strap-heels-1.webp"
     ],
     "sizes": [
       "36",
@@ -3550,7 +3550,7 @@
     "price": 460,
     "salePrice": 395,
     "images": [
-      "/images/products/heels/black-velvet-rhinestone-heels-1.jpg"
+      "/images/products/heels/black-velvet-rhinestone-heels-1.webp"
     ],
     "sizes": [
       "36",
@@ -3573,7 +3573,7 @@
     "price": 410,
     "salePrice": 355,
     "images": [
-      "/images/products/heels/red-bow-pointed-pumps-1.jpg"
+      "/images/products/heels/red-bow-pointed-pumps-1.webp"
     ],
     "sizes": [
       "36",
@@ -3597,7 +3597,7 @@
     "price": 340,
     "salePrice": 289,
     "images": [
-      "/images/products/heels/nude-wedge-sandals-1.jpg"
+      "/images/products/heels/nude-wedge-sandals-1.webp"
     ],
     "sizes": [
       "36",
@@ -3621,7 +3621,7 @@
     "price": 430,
     "salePrice": 369,
     "images": [
-      "/images/products/heels/silver-strappy-heels-1.jpg"
+      "/images/products/heels/silver-strappy-heels-1.webp"
     ],
     "sizes": [
       "36",
@@ -3645,7 +3645,7 @@
     "price": 445,
     "salePrice": 385,
     "images": [
-      "/images/products/heels/nude-bow-mesh-pumps-1.jpg"
+      "/images/products/heels/nude-bow-mesh-pumps-1.webp"
     ],
     "sizes": [
       "36",
@@ -3668,7 +3668,7 @@
     "price": 490,
     "salePrice": 425,
     "images": [
-      "/images/products/heels/black-red-sole-stilettos-1.jpg"
+      "/images/products/heels/black-red-sole-stilettos-1.webp"
     ],
     "sizes": [
       "36",
@@ -3693,7 +3693,7 @@
     "price": 680,
     "salePrice": 579,
     "images": [
-      "/images/products/dresses/black-lace-overlay-maxi-dress-1.jpg"
+      "/images/products/dresses/black-lace-overlay-maxi-dress-1.webp"
     ],
     "sizes": [
       "XS",
@@ -3715,7 +3715,7 @@
     "price": 560,
     "salePrice": 479,
     "images": [
-      "/images/products/dresses/blue-floral-maxi-dress-1.jpg"
+      "/images/products/dresses/blue-floral-maxi-dress-1.webp"
     ],
     "sizes": [
       "XS",
@@ -3739,7 +3739,7 @@
     "price": 890,
     "salePrice": 759,
     "images": [
-      "/images/products/dresses/white-floral-embroidered-gown-1.jpg"
+      "/images/products/dresses/white-floral-embroidered-gown-1.webp"
     ],
     "sizes": [
       "S",
@@ -3761,7 +3761,7 @@
     "price": 450,
     "salePrice": 385,
     "images": [
-      "/images/products/dresses/floral-v-neck-midi-dress-1.jpg"
+      "/images/products/dresses/floral-v-neck-midi-dress-1.webp"
     ],
     "sizes": [
       "XS",
@@ -3784,7 +3784,7 @@
     "price": 720,
     "salePrice": 615,
     "images": [
-      "/images/products/dresses/burgundy-satin-gown-1.jpg"
+      "/images/products/dresses/burgundy-satin-gown-1.webp"
     ],
     "sizes": [
       "XS",
@@ -3806,7 +3806,7 @@
     "price": 740,
     "salePrice": 629,
     "images": [
-      "/images/products/dresses/emerald-satin-maxi-gown-1.jpg"
+      "/images/products/dresses/emerald-satin-maxi-gown-1.webp"
     ],
     "sizes": [
       "XS",
@@ -3828,7 +3828,7 @@
     "price": 820,
     "salePrice": 699,
     "images": [
-      "/images/products/dresses/yellow-sequin-evening-gown-1.jpg"
+      "/images/products/dresses/yellow-sequin-evening-gown-1.webp"
     ],
     "sizes": [
       "S",
@@ -3849,7 +3849,7 @@
     "price": 610,
     "salePrice": 519,
     "images": [
-      "/images/products/dresses/navy-satin-maxi-dress-1.jpg"
+      "/images/products/dresses/navy-satin-maxi-dress-1.webp"
     ],
     "sizes": [
       "XS",
@@ -3872,7 +3872,7 @@
     "price": 640,
     "salePrice": 549,
     "images": [
-      "/images/products/dresses/black-satin-maxi-dress-1.jpg"
+      "/images/products/dresses/black-satin-maxi-dress-1.webp"
     ],
     "sizes": [
       "XS",
@@ -3894,7 +3894,7 @@
     "price": 520,
     "salePrice": 445,
     "images": [
-      "/images/products/dresses/navy-strapless-midi-dress-1.jpg"
+      "/images/products/dresses/navy-strapless-midi-dress-1.webp"
     ],
     "sizes": [
       "XS",
@@ -3916,7 +3916,7 @@
     "price": 430,
     "salePrice": 365,
     "images": [
-      "/images/products/dresses/white-bow-mini-dress-1.jpg"
+      "/images/products/dresses/white-bow-mini-dress-1.webp"
     ],
     "sizes": [
       "XS",
@@ -3938,7 +3938,7 @@
     "price": 760,
     "salePrice": 649,
     "images": [
-      "/images/products/dresses/black-halter-open-back-gown-1.jpg"
+      "/images/products/dresses/black-halter-open-back-gown-1.webp"
     ],
     "sizes": [
       "XS",
@@ -3960,7 +3960,7 @@
     "price": 590,
     "salePrice": 499,
     "images": [
-      "/images/products/dresses/black-one-shoulder-evening-dress-1.jpg"
+      "/images/products/dresses/black-one-shoulder-evening-dress-1.webp"
     ],
     "sizes": [
       "XS",
@@ -3982,7 +3982,7 @@
     "price": 540,
     "salePrice": 459,
     "images": [
-      "/images/products/dresses/black-satin-high-neck-midi-dress-1.jpg"
+      "/images/products/dresses/black-satin-high-neck-midi-dress-1.webp"
     ],
     "sizes": [
       "XS",
@@ -4005,7 +4005,7 @@
     "price": 780,
     "salePrice": 665,
     "images": [
-      "/images/products/dresses/black-bow-back-evening-gown-1.jpg"
+      "/images/products/dresses/black-bow-back-evening-gown-1.webp"
     ],
     "sizes": [
       "S",

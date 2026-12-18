@@ -18,7 +18,7 @@ const banners: PromoBanner[] = [
     body: 'Statement silhouettes and refined finishes for every occasion.',
     ctaLabel: 'Shop dresses',
     to: '/catalogue?category=dresses',
-    image: '/images/products/dresses/ivory-embellished-gown-1.jpg',
+    image: '/images/products/dresses/ivory-embellished-gown-1.webp',
     imageAlt: 'Ivory embellished gown',
   },
   {
@@ -27,7 +27,7 @@ const banners: PromoBanner[] = [
     body: 'Bags, heels, and jewelry chosen to elevate every outfit.',
     ctaLabel: 'Shop the collection',
     to: '/catalogue',
-    image: '/images/products/bags/emerald-leather-handbag-1.jpg',
+    image: '/images/products/bags/emerald-leather-handbag-1.webp',
     imageAlt: 'Emerald leather handbag',
   },
 ]
