@@ -26,7 +26,7 @@ const checkoutSchema = z.object({
     .trim()
     .min(10, 'Enter a valid phone number')
     .regex(/^\d+$/, 'Enter numbers only'),
-  deliveryLocation: z.string().trim().min(5, 'Delivery location must be at least 5 characters'),
+  deliveryLocation: z.string().trim().min(3, 'Delivery location must be at least 3 characters'),
 })
 
 type CheckoutFormValues = z.infer<typeof checkoutSchema>
