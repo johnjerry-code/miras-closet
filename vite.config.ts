@@ -30,6 +30,25 @@ function validateProducts(): Plugin {
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [react(), validateProducts()],
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          if (!id.includes('node_modules')) return
+          if (
+            id.includes('@chakra-ui') ||
+            id.includes('@emotion') ||
+            id.includes('framer-motion')
+          ) {
+            return 'ui'
+          }
+          if (id.includes('react-hook-form') || id.includes('@hookform') || id.includes('/zod/')) {
+            return 'forms'
+          }
+        },
+      },
+    },
+  },
   ssgOptions: {
     entry: 'src/main.tsx',
   },

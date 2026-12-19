@@ -11,6 +11,14 @@ const socials = [
 const hasSocialLinks = socials.some((social) => Boolean(social.href))
 
 const Footer = () => {
+  const whatsappTarget = config.whatsappNumber
+  const whatsappHref = whatsappTarget.startsWith('http')
+    ? whatsappTarget
+    : `https://wa.me/${whatsappTarget}`
+  const whatsappLabel = whatsappTarget.startsWith('http')
+    ? 'Chat on WhatsApp'
+    : `WhatsApp: +${whatsappTarget}`
+
   return (
     <Box
       as="footer"
@@ -40,7 +48,7 @@ const Footer = () => {
 
         <VStack spacing={3} align={{ base: 'center', md: 'flex-end' }}>
           <Link
-            href={`https://wa.me/${config.whatsappNumber}`}
+            href={whatsappHref}
             isExternal
             display="inline-flex"
             alignItems="center"
@@ -49,7 +57,7 @@ const Footer = () => {
             _hover={{ color: 'accent', textDecoration: 'none' }}
           >
             <Icon as={FaWhatsapp} boxSize={5} aria-hidden />
-            <Text>WhatsApp: +{config.whatsappNumber}</Text>
+            <Text>{whatsappLabel}</Text>
           </Link>
 
           <HStack spacing={1}>
