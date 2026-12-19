@@ -137,7 +137,14 @@ const HomeCarousel = () => {
       <VisuallyHidden as="h1">{config.site.name}</VisuallyHidden>
 
       <Box position="absolute" inset={0} aria-hidden="true">
-        <Skeleton position="absolute" inset={0} w="100%" h="100%" isLoaded={!!loaded[slide.category]} fadeDuration={0.4} />
+        <Skeleton
+          position="absolute"
+          inset={0}
+          w="100%"
+          h="100%"
+          isLoaded={!!loaded[slide.category]}
+          fadeDuration={0.4}
+        />
         {slides.map((item, index) => (
           <Image
             key={item.category}

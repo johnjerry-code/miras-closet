@@ -29,8 +29,8 @@ const ShippingReturnsPage = () => (
           Order confirmation
         </Heading>
         <Text opacity={0.9}>
-          After you place an order on the website, your order details are sent to us on WhatsApp.
-          We will confirm item availability, delivery fee, and delivery timeline with you there.
+          After you place an order on the website, your order details are sent to us on WhatsApp. We
+          will confirm item availability, delivery fee, and delivery timeline with you there.
         </Text>
       </Stack>
 
@@ -39,8 +39,8 @@ const ShippingReturnsPage = () => (
           Delivery
         </Heading>
         <Text opacity={0.9}>
-          Delivery location and timing are arranged during WhatsApp confirmation. Delivery fees, when
-          applicable, will be communicated before you complete your order.
+          Delivery location and timing are arranged during WhatsApp confirmation. Delivery fees,
+          when applicable, will be communicated before you complete your order.
         </Text>
       </Stack>
 

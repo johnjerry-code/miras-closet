@@ -8,9 +8,7 @@ interface ProductSectionProps {
   title: string
   description: string
   products: Product[]
-  columns?: { base?: number;
-     md?: number;
-      lg?: number }
+  columns?: { base?: number; md?: number; lg?: number }
 }
 
 const ProductSection = ({

@@ -48,8 +48,8 @@ const TermsPage = () => (
           Delivery
         </Heading>
         <Text opacity={0.9}>
-          Delivery arrangements are agreed during order confirmation. Please provide accurate contact
-          and delivery information so we can fulfill your order.
+          Delivery arrangements are agreed during order confirmation. Please provide accurate
+          contact and delivery information so we can fulfill your order.
         </Text>
       </Stack>
 
