@@ -1,15 +1,5 @@
 import type { RouteRecord } from 'vite-react-ssg'
 import RootLayout from './layouts/RootLayout'
-import AboutPage from './pages/AboutPage'
-import CataloguePage from './pages/CataloguePage'
-import CheckoutPage from './pages/CheckoutPage'
-import ContactPage from './pages/ContactPage'
-import HomePage from './pages/HomePage'
-import NotFoundPage from './pages/NotFoundPage'
-import PrivacyPage from './pages/PrivacyPage'
-import ProductPage from './pages/ProductPage'
-import ShippingReturnsPage from './pages/ShippingReturnsPage'
-import TermsPage from './pages/TermsPage'
 import products from './data/products.json'
 
 export const routes: RouteRecord[] = [
@@ -17,20 +7,77 @@ export const routes: RouteRecord[] = [
     path: '/',
     element: <RootLayout />,
     children: [
-      { index: true, element: <HomePage /> },
-      { path: 'catalogue', element: <CataloguePage /> },
+      {
+        index: true,
+        lazy: async () => {
+          const { default: Component } = await import('./pages/HomePage')
+          return { Component }
+        },
+      },
+      {
+        path: 'catalogue',
+        lazy: async () => {
+          const { default: Component } = await import('./pages/CataloguePage')
+          return { Component }
+        },
+      },
       {
         path: 'product/:id',
-        element: <ProductPage />,
+        lazy: async () => {
+          const { default: Component } = await import('./pages/ProductPage')
+          return { Component }
+        },
         getStaticPaths: () => products.map((product) => `product/${product.id}`),
       },
-      { path: 'checkout', element: <CheckoutPage /> },
-      { path: 'about', element: <AboutPage /> },
-      { path: 'contact', element: <ContactPage /> },
-      { path: 'shipping-returns', element: <ShippingReturnsPage /> },
-      { path: 'privacy', element: <PrivacyPage /> },
-      { path: 'terms', element: <TermsPage /> },
-      { path: '*', element: <NotFoundPage /> },
+      {
+        path: 'checkout',
+        lazy: async () => {
+          const { default: Component } = await import('./pages/CheckoutPage')
+          return { Component }
+        },
+      },
+      {
+        path: 'about',
+        lazy: async () => {
+          const { default: Component } = await import('./pages/AboutPage')
+          return { Component }
+        },
+      },
+      {
+        path: 'contact',
+        lazy: async () => {
+          const { default: Component } = await import('./pages/ContactPage')
+          return { Component }
+        },
+      },
+      {
+        path: 'shipping-returns',
+        lazy: async () => {
+          const { default: Component } = await import('./pages/ShippingReturnsPage')
+          return { Component }
+        },
+      },
+      {
+        path: 'privacy',
+        lazy: async () => {
+          const { default: Component } = await import('./pages/PrivacyPage')
+          return { Component }
+        },
+      },
+      {
+        path: 'terms',
+        lazy: async () => {
+          const { default: Component } = await import('./pages/TermsPage')
+          return { Component }
+        },
+      },
+      {
+        path: '*',
+        lazy: async () => {
+          const { default: Component } = await import('./pages/NotFoundPage')
+          return { Component }
+        },
+      },
     ],
   },
 ]
