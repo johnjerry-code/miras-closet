@@ -16,8 +16,10 @@ export function getByCategory(category: Category): Product[] {
   return products.filter((product) => product.category === category)
 }
 
-export function getById(id: string): Product | undefined {
-  return products.find((product) => product.id === id)
+export function getById(id: number | string): Product | undefined {
+  const numericId = typeof id === 'number' ? id : Number(id)
+  if (!Number.isInteger(numericId)) return undefined
+  return products.find((product) => product.id === numericId)
 }
 
 export function search(query: string): Product[] {

@@ -270,8 +270,8 @@ const ProductPage = () => {
   const product = id ? getById(id) : undefined
   const { dispatch } = useCart()
   const toast = useToast()
-  const [loadedProductId, setLoadedProductId] = useState<string | null>(null)
-  const contentLoaded = loadedProductId === product?.id
+  const [loadedProductId, setLoadedProductId] = useState<number | null>(null)
+  const contentLoaded = loadedProductId === (product?.id ?? null)
 
   if (!product) {
     return (

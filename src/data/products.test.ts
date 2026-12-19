@@ -37,7 +37,7 @@ describe('getByCategory', () => {
 
 describe('getById', () => {
   it('returns the matching product', () => {
-    const product = getById('champagne-silk-slip-dress')
+    const product = getById(1)
 
     expect(product).toBeDefined()
     expect(product?.name).toBe('Champagne Silk Slip Dress')
@@ -50,11 +50,11 @@ describe('getById', () => {
 
 describe('search', () => {
   it('matches names case-insensitively', () => {
-    expect(search('EMERALD').map((product) => product.id)).toContain('emerald-leather-handbag')
+    expect(search('EMERALD').map((product) => product.id)).toContain(4)
   })
 
   it('matches colours', () => {
-    expect(search('chocolate').map((product) => product.id)).toContain('cognac-leather-tote')
+    expect(search('chocolate').map((product) => product.id)).toContain(5)
   })
 
   it('trims the query and returns all products when empty', () => {

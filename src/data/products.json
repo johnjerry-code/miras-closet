@@ -1,6 +1,6 @@
 [
   {
-    "id": "champagne-silk-slip-dress",
+    "id": 1,
     "name": "Champagne Silk Slip Dress",
     "category": "dresses",
     "description": "A fluid silk slip dress with a soft champagne sheen, cut on the bias for a graceful drape. Perfect for evening events or elevated daywear.",
@@ -25,7 +25,7 @@
     "dateAdded": "2026-11-02"
   },
   {
-    "id": "ivory-embellished-gown",
+    "id": 2,
     "name": "Ivory Embellished Gown",
     "category": "dresses",
     "description": "An ivory statement gown with intricate hand-set embellishments and a sculpted silhouette. Made for weddings and grand occasions.",
@@ -49,7 +49,7 @@
     "dateAdded": "2026-11-18"
   },
   {
-    "id": "midnight-evening-dress",
+    "id": 3,
     "name": "Midnight Evening Dress",
     "category": "dresses",
     "description": "A sleek evening dress in deep charcoal with a flattering studio-ready finish. Understated glamour that moves with you.",
@@ -74,7 +74,7 @@
     "dateAdded": "2026-10-21"
   },
   {
-    "id": "emerald-leather-handbag",
+    "id": 4,
     "name": "Emerald Leather Handbag",
     "category": "bags",
     "description": "A structured emerald leather handbag with a pastel-finish sheen and roomy interior. A confident pop of colour for everyday styling.",
@@ -95,7 +95,7 @@
     "dateAdded": "2026-11-09"
   },
   {
-    "id": "cognac-leather-tote",
+    "id": 5,
     "name": "Cognac Leather Tote",
     "category": "bags",
     "description": "A timeless cognac leather tote with supple grain and a detachable strap. Designed to carry essentials from desk to dinner.",
@@ -116,7 +116,7 @@
     "dateAdded": "2026-09-27"
   },
   {
-    "id": "two-tone-leather-handbag",
+    "id": 6,
     "name": "Two-Tone Leather Handbag",
     "category": "bags",
     "description": "A compact two-tone handbag pairing black and rich red leather. Polished hardware and a convertible strap make it endlessly versatile.",
@@ -137,7 +137,7 @@
     "dateAdded": "2026-10-05"
   },
   {
-    "id": "nude-leather-stilettos",
+    "id": 7,
     "name": "Nude Leather Stilettos",
     "category": "heels",
     "description": "Classic nude stilettos in soft textured leather with a slender heel. A wardrobe staple that lengthens and complements every look.",
@@ -163,7 +163,7 @@
     "dateAdded": "2026-11-25"
   },
   {
-    "id": "noir-ankle-strap-heels",
+    "id": 8,
     "name": "Noir Ankle-Strap Heels",
     "category": "heels",
     "description": "Elegant black heels with delicate ankle straps and a sculpted heel. The go-to pair for evenings that call for effortless polish.",
@@ -188,7 +188,7 @@
     "dateAdded": "2026-10-30"
   },
   {
-    "id": "gold-heritage-set",
+    "id": 9,
     "name": "Gold Heritage Set",
     "category": "jewelry",
     "description": "A radiant gold-toned jewellery set featuring a necklace, earrings and ring. Heritage-inspired detailing for celebrations and keepsakes.",
@@ -208,7 +208,7 @@
     "dateAdded": "2026-12-01"
   },
   {
-    "id": "pearl-evening-set",
+    "id": 10,
     "name": "Pearl Evening Set",
     "category": "jewelry",
     "description": "A luminous pearl and silver-tone set with elegant clasps. Timeless pieces that bring a refined finish to any outfit.",
@@ -230,7 +230,7 @@
     "dateAdded": "2026-11-14"
   },
   {
-    "id": "purple-structured-handbag",
+    "id": 11,
     "name": "Purple Structured Handbag",
     "category": "bags",
     "description": "A structured purple handbag with a polished silhouette and roomy carry space. A bold accent for day or evening looks.",
@@ -248,7 +248,7 @@
     "dateAdded": "2026-12-03"
   },
   {
-    "id": "classic-ladies-tote",
+    "id": 12,
     "name": "Classic Ladies Tote",
     "category": "bags",
     "description": "A classic everyday tote with clean lines and comfortable shoulder carry. Easy to style with work or weekend outfits.",
@@ -266,7 +266,7 @@
     "dateAdded": "2026-12-05"
   },
   {
-    "id": "nikky-collection-handbag",
+    "id": 13,
     "name": "Nikky Collection Handbag",
     "category": "bags",
     "description": "A chic handbag from the Nikky collection with a refined finish and practical interior. Made for effortless everyday elegance.",
@@ -284,7 +284,7 @@
     "dateAdded": "2026-12-06"
   },
   {
-    "id": "black-platform-ankle-heels",
+    "id": 14,
     "name": "Black Platform Ankle Heels",
     "category": "heels",
     "description": "Black platform heels with an ankle strap for a secure, confident fit. A sleek choice for parties and nights out.",
@@ -307,7 +307,7 @@
     "dateAdded": "2026-12-02"
   },
   {
-    "id": "classic-black-court-heels",
+    "id": 15,
     "name": "Classic Black Court Heels",
     "category": "heels",
     "description": "Classic black court heels with a clean pointed profile. A versatile pair that moves from office to occasion.",
@@ -330,7 +330,7 @@
     "dateAdded": "2026-12-04"
   },
   {
-    "id": "bowknot-rhinestone-heels",
+    "id": 16,
     "name": "Bowknot Rhinestone Heels",
     "category": "heels",
     "description": "Pointed heels finished with a bowknot and rhinestone detail. Elegant sparkle for weddings, dates, and special events.",
@@ -352,7 +352,7 @@
     "dateAdded": "2026-12-07"
   },
   {
-    "id": "elegant-black-party-heels",
+    "id": 17,
     "name": "Elegant Black Party Heels",
     "category": "heels",
     "description": "Elegant black high heels with a glossy finish and flattering lift. Designed to complete a polished party look.",
@@ -375,7 +375,7 @@
     "dateAdded": "2026-12-08"
   },
   {
-    "id": "burgundy-peplum-dress",
+    "id": 18,
     "name": "Burgundy Peplum Dress",
     "category": "dresses",
     "description": "A burgundy peplum dress with a flattering waist and feminine shape. Perfect for dinners, events, and polished daytime wear.",
@@ -397,7 +397,7 @@
     "dateAdded": "2026-12-01"
   },
   {
-    "id": "striped-button-dress",
+    "id": 19,
     "name": "Striped Button Dress",
     "category": "dresses",
     "description": "A striped button-front dress with a light, easy fit. A casual-chic piece for warm days and relaxed outings.",
@@ -419,7 +419,7 @@
     "dateAdded": "2026-12-05"
   },
   {
-    "id": "blue-bell-sleeve-dress",
+    "id": 20,
     "name": "Blue Bell-Sleeve Dress",
     "category": "dresses",
     "description": "A vibrant blue dress with bell sleeves and a graceful peplum finish. A standout look for celebrations and special moments.",
@@ -441,7 +441,7 @@
     "dateAdded": "2026-12-09"
   },
   {
-    "id": "gold-watch-bracelet-set",
+    "id": 21,
     "name": "Gold Watch & Bracelet Set",
     "category": "jewelry",
     "description": "A coordinated gold watch and bracelet set with a refined, feminine glow. An easy gift-ready finishing touch.",
@@ -461,7 +461,7 @@
     "dateAdded": "2026-12-02"
   },
   {
-    "id": "ruby-gold-jewelry-set",
+    "id": 22,
     "name": "Ruby Gold Jewelry Set",
     "category": "jewelry",
     "description": "A rich gold jewelry set accented with ruby-toned stones. Romantic and eye-catching for occasions that call for glamour.",
@@ -481,7 +481,7 @@
     "dateAdded": "2026-12-04"
   },
   {
-    "id": "rhinestone-watch-set",
+    "id": 23,
     "name": "Rhinestone Watch Set",
     "category": "jewelry",
     "description": "A sparkling rhinestone watch set with classic detailing. Adds polished shine to everyday and dressy outfits.",
@@ -501,7 +501,7 @@
     "dateAdded": "2026-12-06"
   },
   {
-    "id": "black-gold-watch-set",
+    "id": 24,
     "name": "Black & Gold Watch Set",
     "category": "jewelry",
     "description": "A bold black and gold watch set with matching accessories. A luxe statement for modern, confident styling.",
@@ -522,7 +522,7 @@
     "dateAdded": "2026-12-10"
   },
   {
-    "id": "casual-chic-dress",
+    "id": 25,
     "name": "Casual Chic Dress",
     "category": "dresses",
     "description": "An easy casual-chic dress with a flattering shape and soft everyday comfort. Simple to style for daytime plans.",
@@ -543,7 +543,7 @@
     "dateAdded": "2026-12-11"
   },
   {
-    "id": "colorblock-drawstring-dress",
+    "id": 26,
     "name": "Colorblock Drawstring Dress",
     "category": "dresses",
     "description": "A relaxed colorblock dress with a side drawstring detail for adjustable shape. Comfortable, playful, and easy to wear.",
@@ -564,7 +564,7 @@
     "dateAdded": "2026-12-12"
   },
   {
-    "id": "1-7pcs-minimalist-stainless-steel-cross-chain-neck",
+    "id": 27,
     "name": "1-7pcs Minimalist Stainless Steel Cross Chain Necklaces, Casual",
     "category": "jewelry",
     "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
@@ -582,7 +582,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "1pc-7-mm-mens-luxury-chain-necklace-for",
+    "id": 28,
     "name": "1pc 7 Mm Men'S Luxury Chain Necklace For",
     "category": "jewelry",
     "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
@@ -600,7 +600,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "1pc-gothic-retro-volcanic-stone-st-benedict-men-39",
+    "id": 29,
     "name": "1pc Gothic Retro Volcanic Stone St Benedict Men&#39;S",
     "category": "jewelry",
     "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
@@ -618,7 +618,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "jewelry-piece-233976143137432804",
+    "id": 30,
     "name": "Gold Accent Jewelry Piece",
     "category": "jewelry",
     "description": "A polished gold-tone jewelry piece with a simple, elegant finish. Easy to style for everyday wear or special occasions.",
@@ -636,7 +636,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "jewelry-piece-266064290483502895",
+    "id": 31,
     "name": "Classic Gold Jewelry Accent",
     "category": "jewelry",
     "description": "A classic gold-tone accent piece with a refined look. A subtle touch of shine for any outfit.",
@@ -654,7 +654,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "30-gorgeous-accessories-under-25-for-your-wedding",
+    "id": 32,
     "name": "30 Gorgeous Accessories Under $25 For Your Wedding",
     "category": "jewelry",
     "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
@@ -672,7 +672,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "jewelry-piece-892135007464259581",
+    "id": 33,
     "name": "Elegant Gold Accessory",
     "category": "jewelry",
     "description": "An elegant gold-tone accessory with a clean, polished finish. Perfect for adding a little shine to your look.",
@@ -690,7 +690,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "jewelry-piece-921056561261900018",
+    "id": 34,
     "name": "Minimal Gold Jewelry Piece",
     "category": "jewelry",
     "description": "A minimal gold-tone jewelry piece with a smooth, refined finish. Great for everyday styling.",
@@ -708,7 +708,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "aesthetic-everyday-outfit-jewellery",
+    "id": 35,
     "name": "Aesthetic Everyday Outfit Jewellery 🧚",
     "category": "jewelry",
     "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
@@ -726,7 +726,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "elegant-gold-floral-necklace",
+    "id": 36,
     "name": "Elegant Gold Floral Necklace",
     "category": "jewelry",
     "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
@@ -744,7 +744,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "gold-butterfly-star-charm-necklace",
+    "id": 37,
     "name": "Gold Butterfly & Star Charm Necklace ✨🦋",
     "category": "jewelry",
     "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
@@ -762,7 +762,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "howlite-and-hematite-mens-beaded-necklace-24",
+    "id": 38,
     "name": "Howlite And Hematite Mens Beaded Necklace - 24",
     "category": "jewelry",
     "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
@@ -780,7 +780,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "luxury-gold-toned-cuban-chain-butterfly-pendant-ma",
+    "id": 39,
     "name": "Luxury Gold-Toned Cuban Chain Butterfly Pendant & Matching",
     "category": "jewelry",
     "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
@@ -798,7 +798,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "luxury-silver-pendant-necklace-for-men-modern-mini",
+    "id": 40,
     "name": "Luxury Silver Pendant Necklace For Men Modern Minimalist",
     "category": "jewelry",
     "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
@@ -816,7 +816,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "modern-jewellery-collection",
+    "id": 41,
     "name": "Modern Jewellery Collection",
     "category": "jewelry",
     "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
@@ -834,7 +834,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "persoonlijke-naamketting-voor-heren-kroon-en-sterr",
+    "id": 42,
     "name": "Persoonlijke Naamketting Voor Heren, Kroon En Sterrenbeeld, Van",
     "category": "jewelry",
     "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
@@ -852,7 +852,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "premium-mens-jewelry-set-modern-elegance",
+    "id": 43,
     "name": "Premium Men'S Jewelry Set – Modern Elegance",
     "category": "jewelry",
     "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
@@ -870,7 +870,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "shop-off-daily-luxury-cry-minimalist-wristwatch-wa",
+    "id": 44,
     "name": "Shop Off Daily Luxury Cry Minimalist Wristwatch Wardrobe",
     "category": "jewelry",
     "description": "An elegant watch with a timeless, polished style. A beautiful accessory for everyday wear or special moments.",
@@ -888,7 +888,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "this-minimal-gold-jewelry-look-is-pure-luxury",
+    "id": 45,
     "name": "This Minimal Gold Jewelry Look Is Pure Luxury",
     "category": "jewelry",
     "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
@@ -906,7 +906,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "this-necklace-features-a-charming-design-with",
+    "id": 46,
     "name": "This Necklace Features A Charming Design With…",
     "category": "jewelry",
     "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
@@ -924,7 +924,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "vintage-men-fashionable-stainless-steel-necklace-p",
+    "id": 47,
     "name": "Vintage Men Fashionable Stainless Steel Necklace Personalized Pop",
     "category": "jewelry",
     "description": "A beautiful necklace with a refined, eye-catching finish. Perfect for layering or wearing as a standout piece.",
@@ -942,7 +942,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "new-design-for-girls",
+    "id": 48,
     "name": "New Design For Girls",
     "category": "jewelry",
     "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
@@ -960,7 +960,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "men-watch-set-1091067447267468664",
+    "id": 49,
     "name": "Men's Gold Watch & Bracelet Set",
     "category": "jewelry",
     "description": "A coordinated men's watch and bracelet set with a polished gold finish. A sharp gift-ready choice for everyday or occasion wear.",
@@ -978,7 +978,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "men-watch-set-1133640537483248524",
+    "id": 50,
     "name": "Men's Luxury Watch Gift Set",
     "category": "jewelry",
     "description": "A stylish men's watch gift set with matching accessories. Designed for a confident, put-together look.",
@@ -996,7 +996,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "men-watch-set-1133640537483248529",
+    "id": 51,
     "name": "Men's Classic Watch Set",
     "category": "jewelry",
     "description": "A classic men's watch set with a clean, polished finish. Easy to pair with business or casual outfits.",
@@ -1014,7 +1014,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "3pcs-mens-steel-quartz-watch-set-lion-crown",
+    "id": 52,
     "name": "3pcs Men’S Steel Quartz Watch Set Lion Crown",
     "category": "jewelry",
     "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
@@ -1032,7 +1032,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "3pcs-set-luxury-hiphop-business-mens-roman-numeral",
+    "id": 53,
     "name": "3pcs Set Luxury Hiphop Business Men'S Roman Numeral",
     "category": "jewelry",
     "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
@@ -1050,7 +1050,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "4pcs-men-quartz-watch-set-steel-band-round",
+    "id": 54,
     "name": "4Pcs Men Quartz Watch Set Steel Band Round",
     "category": "jewelry",
     "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
@@ -1068,7 +1068,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "6pcs-set-fashion-womens-quartz-watch-stainless-ste",
+    "id": 55,
     "name": "6PCS Set Fashion Women'S Quartz Watch Stainless Steel",
     "category": "jewelry",
     "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
@@ -1086,7 +1086,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "deyros-luxury-mens-calendar-quartz-watch-gift-set",
+    "id": 56,
     "name": "DEYROS Luxury Men'S Calendar Quartz Watch Gift Set",
     "category": "jewelry",
     "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
@@ -1104,7 +1104,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "luxury-4-in-1-mens-black-premium-gift-set",
+    "id": 57,
     "name": "Luxury 4-In-1 Men'S Black Premium Gift Set -",
     "category": "jewelry",
     "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
@@ -1122,7 +1122,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "luxury-mens-quartz-watch-and-jewelry-set-three",
+    "id": 58,
     "name": "Luxury Men'S Quartz Watch And Jewelry Set Three",
     "category": "jewelry",
     "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
@@ -1140,7 +1140,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "mens-quartz-watch-jewelry-set-roman-numeral-stainl",
+    "id": 59,
     "name": "Men'S Quartz Watch Jewelry Set Roman Numeral Stainless",
     "category": "jewelry",
     "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
@@ -1158,7 +1158,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "mens-watch-and-breslat",
+    "id": 60,
     "name": "Mens Watch And Breslat",
     "category": "jewelry",
     "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
@@ -1176,7 +1176,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "time-is-a-luxury-wear-it-well-with-our-exquisite",
+    "id": 61,
     "name": "“TIME IS A LUXURY WEAR IT WELL WITH OUR EXQUISITE…",
     "category": "jewelry",
     "description": "A stylish men's jewelry set with a polished finish. A great gift-ready pick for everyday wear or special occasions.",
@@ -1194,7 +1194,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "men-watch-878694577321569279",
+    "id": 62,
     "name": "Men's Statement Watch",
     "category": "jewelry",
     "description": "A sleek men's watch with a bold, refined look. A strong finishing touch for casual or dressy wear.",
@@ -1212,7 +1212,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "discover-the-mysteries-of-ancient-humans",
+    "id": 63,
     "name": "Discover The Mysteries Of Ancient Humans",
     "category": "jewelry",
     "description": "A sleek men's watch with a refined look. Designed to elevate both casual and dressy outfits.",
@@ -1230,7 +1230,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "elegant-rose-gold-rhinestone-watch-with-floral-dia",
+    "id": 64,
     "name": "Elegant Rose Gold Rhinestone Watch With Floral Dial 🌸⌚",
     "category": "jewelry",
     "description": "A sleek men's watch with a refined look. Designed to elevate both casual and dressy outfits.",
@@ -1248,7 +1248,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "luxury-black-gold-watch-for-men-premium-stylish-wr",
+    "id": 65,
     "name": "Luxury Black & Gold Watch For Men Premium Stylish Wristwatch",
     "category": "jewelry",
     "description": "A sleek men's watch with a refined look. Designed to elevate both casual and dressy outfits.",
@@ -1266,7 +1266,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "magical-mens-watch-style-that-say-it-all",
+    "id": 66,
     "name": "Magical Mens Watch Style That Say It All",
     "category": "jewelry",
     "description": "A sleek men's watch with a refined look. Designed to elevate both casual and dressy outfits.",
@@ -1284,7 +1284,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "rolex-black-watch-for-men-all-black",
+    "id": 67,
     "name": "Rolex Black Watch For Men - All Black",
     "category": "jewelry",
     "description": "A sleek men's watch with a refined look. Designed to elevate both casual and dressy outfits.",
@@ -1302,7 +1302,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "luxury-watchaesthetic-chronograph",
+    "id": 68,
     "name": "Luxury WatchAesthetic Chronograph 👇👇",
     "category": "jewelry",
     "description": "An elegant watch with a timeless, polished style. A beautiful accessory for everyday wear or special moments.",
@@ -1320,7 +1320,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "shop-off-daily-green-sophisticated-watchaesthetic-",
+    "id": 69,
     "name": "Shop Off Daily Green Sophisticated WatchAesthetic Fashio",
     "category": "jewelry",
     "description": "An elegant watch with a timeless, polished style. A beautiful accessory for everyday wear or special moments.",
@@ -1338,7 +1338,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "classic-ladies-watch-154",
+    "id": 70,
     "name": "Classic Ladies Watch 154",
     "category": "jewelry",
     "description": "An elegant watch with a timeless, polished style. A beautiful accessory for everyday wear or special moments.",
@@ -1356,7 +1356,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "luxury-jewelry",
+    "id": 71,
     "name": "Luxury Jewelry",
     "category": "jewelry",
     "description": "A beautiful jewelry piece with a polished finish. A lovely accent for everyday wear or special occasions.",
@@ -1374,7 +1374,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "luxury-womens-diamond-roman-numeral-quartz-watch",
+    "id": 72,
     "name": "✨ Luxury Women’S Diamond Roman Numeral Quartz Watch",
     "category": "jewelry",
     "description": "A sleek men's watch with a refined look. Designed to elevate both casual and dressy outfits.",
@@ -1392,7 +1392,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "elegant-gold-necklace-set-with-matching-earrings",
+    "id": 73,
     "name": "✨ Elegant Gold Necklace Set With Matching Earrings",
     "category": "jewelry",
     "description": "A matching necklace and earring set with a delicate shine. An easy way to add elegance to any outfit.",
@@ -1410,7 +1410,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "jewelry-piece",
+    "id": 74,
     "name": "Snow Charm Jewelry Piece",
     "category": "jewelry",
     "description": "A delicate charm-style jewelry piece with a clean, elegant look. A subtle accessory for everyday outfits.",
@@ -1428,7 +1428,7 @@
     "dateAdded": "2026-12-15"
   },
   {
-    "id": "mens-casual-top-1",
+    "id": 75,
     "name": "Men's Casual Button-Up Shirt",
     "category": "mens-casual",
     "description": "A casual button-up shirt with a clean, comfortable fit. Easy to style for everyday outings.",
@@ -1449,7 +1449,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "mens-casual-top-3",
+    "id": 76,
     "name": "Men's Relaxed Fit Shirt",
     "category": "mens-casual",
     "description": "A relaxed-fit men's shirt made for easy everyday wear. Comfortable, simple, and versatile.",
@@ -1470,7 +1470,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "1pc-boys-casual-never-stop-graffiti-cartoon-print",
+    "id": 77,
     "name": "1pc Boys' Casual NEVER STOP Graffiti Cartoon Print",
     "category": "mens-casual",
     "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
@@ -1491,7 +1491,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "1pc-tween-boy-crew-neck-graphic",
+    "id": 78,
     "name": "1pc Tween Boy Crew Neck Graphic",
     "category": "mens-casual",
     "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
@@ -1512,7 +1512,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "2-pe-as-conjunto-casual-masculino-de-camisa-de",
+    "id": 79,
     "name": "2 PeçAs Conjunto Casual Masculino De Camisa De",
     "category": "mens-casual",
     "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
@@ -1533,7 +1533,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "mens-casual-top-7",
+    "id": 80,
     "name": "Men's Everyday Casual Shirt",
     "category": "mens-casual",
     "description": "An everyday casual shirt with a comfortable feel. A simple staple for relaxed looks.",
@@ -1554,7 +1554,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "mens-casual-top-8",
+    "id": 81,
     "name": "Men's Casual Street Shirt",
     "category": "mens-casual",
     "description": "A casual street-style shirt with an easy fit. Great for weekends and laid-back plans.",
@@ -1575,7 +1575,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "mens-casual-top-9",
+    "id": 82,
     "name": "Men's Summer Casual Shirt",
     "category": "mens-casual",
     "description": "A light casual shirt designed for warm days. Comfortable and easy to pair with shorts or jeans.",
@@ -1596,7 +1596,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "camisa-com-estampa-floral-e-gr-fica-de-letras",
+    "id": 83,
     "name": "Camisa Com Estampa Floral E GráFica De Letras",
     "category": "mens-casual",
     "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
@@ -1617,7 +1617,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "camiseta-casual-de-manga-curta-solta-e-macia",
+    "id": 84,
     "name": "Camiseta Casual De Manga Curta Solta E Macia",
     "category": "mens-casual",
     "description": "A relaxed men's matching set with an easy, breathable feel. Great for weekends, trips, and casual outings.",
@@ -1638,7 +1638,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "elevate-your-summer-fits-with-this-embroidered-pol",
+    "id": 85,
     "name": "Elevate Your Summer Fits With This Embroidered Polo",
     "category": "mens-casual",
     "description": "A smart-casual polo with a clean, comfortable fit. Easy to dress up or down for everyday wear.",
@@ -1659,7 +1659,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "explore-the-latest-clothing-beauty-home-jewelry-mo",
+    "id": 86,
     "name": "Explore The Latest Clothing, Beauty, Home, Jewelry & More",
     "category": "mens-casual",
     "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
@@ -1680,7 +1680,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "men-floral-graphic-print-short-sleeve-shirt-for",
+    "id": 87,
     "name": "Men Floral Graphic Print Short Sleeve Shirt, For",
     "category": "mens-casual",
     "description": "A relaxed men's matching set with an easy, breathable feel. Great for weekends, trips, and casual outings.",
@@ -1701,7 +1701,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "mens-casual-striped-long-sleeve-shirt-set-striped-",
+    "id": 88,
     "name": "Men'S Casual Striped Long-Sleeve Shirt Set, Striped Patchwork",
     "category": "mens-casual",
     "description": "A relaxed men's matching set with an easy, breathable feel. Great for weekends, trips, and casual outings.",
@@ -1722,7 +1722,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "mens-letter-print-athletic-crew-neck-tee-giving",
+    "id": 89,
     "name": "Men'S Letter Print Athletic Crew Neck Tee Giving",
     "category": "mens-casual",
     "description": "A comfortable casual tee with an easy everyday fit. A go-to pick for relaxed, effortless style.",
@@ -1743,7 +1743,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "mens-textured-golf-polos-shirts-casual-holiday-cla",
+    "id": 90,
     "name": "Men'S Textured Golf Polos Shirts Casual Holiday Classic",
     "category": "mens-casual",
     "description": "A smart-casual polo with a clean, comfortable fit. Easy to dress up or down for everyday wear.",
@@ -1764,7 +1764,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "mens-outfit-videos-casual-t-shirt",
+    "id": 91,
     "name": "Men'S Outfit Videos 《Casual T-Shirt 》",
     "category": "mens-casual",
     "description": "A casual men's shirt with a comfortable fit and easy style. Perfect for everyday outings and relaxed weekends.",
@@ -1785,7 +1785,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "myntra-new",
+    "id": 92,
     "name": "Myntra New",
     "category": "mens-casual",
     "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
@@ -1806,7 +1806,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "new-arrivals-color-as-displayed-price",
+    "id": 93,
     "name": "New Arrivals 🔥 Color As Displayed Price…",
     "category": "mens-casual",
     "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
@@ -1827,7 +1827,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "mens-casual-top-21",
+    "id": 94,
     "name": "Men's Casual Graphic Tee",
     "category": "mens-casual",
     "description": "A casual graphic tee with a relaxed everyday fit. An easy pick for effortless style.",
@@ -1848,7 +1848,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "mens-casual-top-22",
+    "id": 95,
     "name": "Men's Casual Printed Tee",
     "category": "mens-casual",
     "description": "A printed casual tee with a comfortable, easy feel. Perfect for daily wear and weekends.",
@@ -1869,7 +1869,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "mens-casual-t-shirt-23",
+    "id": 96,
     "name": "Men's Casual T-Shirt 23",
     "category": "mens-casual",
     "description": "A casual men's shirt with a comfortable fit and easy style. Perfect for everyday outings and relaxed weekends.",
@@ -1890,7 +1890,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "tailored-hands",
+    "id": 97,
     "name": "Tailored Hands",
     "category": "mens-casual",
     "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
@@ -1911,7 +1911,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "y2k",
+    "id": 98,
     "name": "Y2k 👖",
     "category": "mens-casual",
     "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
@@ -1932,7 +1932,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "comfort-fit-mens-casual-long-sleeve-button-up",
+    "id": 99,
     "name": "[Comfort Fit] Men'S Casual Long Sleeve Button-Up…",
     "category": "mens-casual",
     "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
@@ -1953,7 +1953,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "one-of-the-best",
+    "id": 100,
     "name": "One Of The Best",
     "category": "mens-casual",
     "description": "A comfortable men's casual piece with an easy everyday fit. Simple, stylish, and ready for relaxed wear.",
@@ -1974,7 +1974,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "10501128-81-042-888",
+    "id": 101,
     "name": "Black Leather Dress Shoes",
     "category": "mens-shoes",
     "description": "Classic black leather dress shoes with a clean pointed finish. A smart choice for office and formal wear.",
@@ -1997,7 +1997,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "1128222144168586-88",
+    "id": 102,
     "name": "Black Formal Lace-Up Shoes",
     "category": "mens-shoes",
     "description": "Polished black lace-up shoes with a sleek silhouette. Comfortable and sharp for formal occasions.",
@@ -2020,7 +2020,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "11-842561210460-081",
+    "id": 103,
     "name": "Men's Black Office Shoes",
     "category": "mens-shoes",
     "description": "Smart black office shoes with a neat, structured finish. Built for everyday professional style.",
@@ -2043,7 +2043,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "1pair-new-men-s-british-business-formal-pointed",
+    "id": 104,
     "name": "1pair New Men S British Business Formal Pointed",
     "category": "mens-shoes",
     "description": "Smart men's dress shoes with a sleek finish. A polished choice for office, events, and formal wear.",
@@ -2066,7 +2066,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "41088-1660-04560-2",
+    "id": 105,
     "name": "Black Classic Derby Shoes",
     "category": "mens-shoes",
     "description": "Classic black derby shoes with a smooth finish and comfortable fit. A dependable formal staple.",
@@ -2089,7 +2089,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "8-0222-26566-0",
+    "id": 106,
     "name": "Black Pointed Dress Shoes",
     "category": "mens-shoes",
     "description": "Pointed black dress shoes with a refined, modern look. Ideal for business and event wear.",
@@ -2112,7 +2112,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "5-285446148657782",
+    "id": 107,
     "name": "Black Sleek Formal Shoes",
     "category": "mens-shoes",
     "description": "Sleek black formal shoes with a polished finish. A clean option for suits and smart outfits.",
@@ -2135,7 +2135,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "5-778027-2-002446",
+    "id": 108,
     "name": "Black Business Dress Shoes",
     "category": "mens-shoes",
     "description": "Business-ready black dress shoes with a comfortable fit. Simple, sharp, and easy to style.",
@@ -2158,7 +2158,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "6172-6-550076-245",
+    "id": 109,
     "name": "Black Lace Dress Shoes",
     "category": "mens-shoes",
     "description": "Black lace dress shoes with a classic profile and smooth finish. Great for work and special occasions.",
@@ -2181,7 +2181,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "new-men-s-business-casual-leather-dress-shoes",
+    "id": 110,
     "name": "New Men S Business Casual Leather Dress Shoes",
     "category": "mens-shoes",
     "description": "Smart men's dress shoes with a sleek finish. A polished choice for office, events, and formal wear.",
@@ -2204,7 +2204,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "new-patent-leather-men-dress-shoes-pointed-toe",
+    "id": 111,
     "name": "New Patent Leather Men Dress Shoes Pointed Toe",
     "category": "mens-shoes",
     "description": "Smart men's dress shoes with a sleek finish. A polished choice for office, events, and formal wear.",
@@ -2227,7 +2227,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "official-patent-leather-shoes-size-8-42-available",
+    "id": 112,
     "name": "Official Patent Leather Shoes Size 8-42 Available",
     "category": "mens-shoes",
     "description": "Glossy patent men's shoes with a sharp, dressy finish. Perfect for formal occasions and standout looks.",
@@ -2250,7 +2250,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "download",
+    "id": 113,
     "name": "Download",
     "category": "mens-shoes",
     "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
@@ -2273,7 +2273,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "sophisticated-luxury-clean-shoes-for-men",
+    "id": 114,
     "name": "Sophisticated Luxury Clean Shoes For Men",
     "category": "mens-shoes",
     "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
@@ -2296,7 +2296,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "men-s-shoes-15",
+    "id": 115,
     "name": "Black Patent Formal Shoes",
     "category": "mens-shoes",
     "description": "Glossy black formal shoes with a sharp, elegant finish. Perfect for weddings and dressy events.",
@@ -2319,7 +2319,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "111020774567-0775",
+    "id": 116,
     "name": "Brown Leather Loafers",
     "category": "mens-shoes",
     "description": "Brown leather loafers with an easy slip-on fit and polished look. Smart-casual comfort for everyday wear.",
@@ -2342,7 +2342,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "11-5-627060-156157",
+    "id": 117,
     "name": "Brown Classic Dress Shoes",
     "category": "mens-shoes",
     "description": "Classic brown dress shoes with a smooth leather finish. A versatile pick for office and occasions.",
@@ -2365,7 +2365,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "658-2-8-2442-464",
+    "id": 118,
     "name": "Brown Lace-Up Formal Shoes",
     "category": "mens-shoes",
     "description": "Brown lace-up formal shoes with a clean silhouette. A refined option for smart and business looks.",
@@ -2388,7 +2388,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "68-824867-68210445",
+    "id": 119,
     "name": "Brown Oxford Shoes",
     "category": "mens-shoes",
     "description": "Brown oxford shoes with a timeless shape and neat finish. Ideal for formal and smart-casual outfits.",
@@ -2411,7 +2411,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "71-67-872215550856",
+    "id": 120,
     "name": "Brown Polished Dress Shoes",
     "category": "mens-shoes",
     "description": "Polished brown dress shoes with a comfortable fit. Adds a warm, classy touch to any outfit.",
@@ -2434,7 +2434,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "81-7442264-4680270",
+    "id": 121,
     "name": "Brown Business Shoes",
     "category": "mens-shoes",
     "description": "Brown business shoes with a sleek, structured design. Reliable style for work and events.",
@@ -2457,7 +2457,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "6820-61-01147261",
+    "id": 122,
     "name": "Brown Smart Casual Shoes",
     "category": "mens-shoes",
     "description": "Smart-casual brown shoes with a smooth finish. Easy to pair with trousers or jeans.",
@@ -2480,7 +2480,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "brown-leather-loafers-by-calibre-shoes",
+    "id": 123,
     "name": "Brown Leather Loafers By Calibre Shoes",
     "category": "mens-shoes",
     "description": "Classic men's loafers with a clean, polished look. Easy to wear for smart-casual and dress occasions.",
@@ -2503,7 +2503,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "gucci-leather-shoes",
+    "id": 124,
     "name": "Gucci Leather Shoes",
     "category": "mens-shoes",
     "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
@@ -2526,7 +2526,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "oxford-leather-wedding-flats-footwear-rubber-weddi",
+    "id": 125,
     "name": "Oxford Leather Wedding Flats Footwear Rubber Wedding Flats",
     "category": "mens-shoes",
     "description": "Smart men's dress shoes with a sleek finish. A polished choice for office, events, and formal wear.",
@@ -2549,7 +2549,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "women-s-men-s-clothing-shop-online-fashion",
+    "id": 126,
     "name": "Women S Men S Clothing Shop Online Fashion",
     "category": "mens-shoes",
     "description": "Stylish men's shoes with a comfortable fit and clean finish. A versatile choice for everyday and smart-casual wear.",
@@ -2572,7 +2572,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "1018446-0-256-62665",
+    "id": 127,
     "name": "Men's Casual Slide Sandals",
     "category": "sandals",
     "description": "Comfortable men's slide sandals with an easy open fit. Perfect for warm days and relaxed wear.",
@@ -2595,7 +2595,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "10-1700765-64-8410",
+    "id": 128,
     "name": "Men's Black Strap Sandals",
     "category": "sandals",
     "description": "Black strap sandals with a secure, comfortable fit. A simple everyday choice for casual outings.",
@@ -2618,7 +2618,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "10-1700765-64-84-1",
+    "id": 129,
     "name": "Men's Brown Strap Sandals",
     "category": "sandals",
     "description": "Brown strap sandals with a relaxed, easy-wear design. Great for everyday comfort in warm weather.",
@@ -2641,7 +2641,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "110288-6-24-00125",
+    "id": 130,
     "name": "Men's Comfort Sandals",
     "category": "sandals",
     "description": "Easy-wear comfort sandals with a sturdy sole. Made for casual days and effortless style.",
@@ -2664,7 +2664,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "11284-25041-462-7",
+    "id": 131,
     "name": "Men's Leather Sandals",
     "category": "sandals",
     "description": "Leather-look men's sandals with a clean, durable finish. Comfortable for daily casual wear.",
@@ -2687,7 +2687,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "1128-6200-48762-0",
+    "id": 132,
     "name": "Men's Outdoor Sandals",
     "category": "sandals",
     "description": "Casual outdoor sandals with a supportive fit. A practical pick for relaxed weekends.",
@@ -2710,7 +2710,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "114750-1800-1-0-1-1",
+    "id": 133,
     "name": "Men's Slip-On Sandals",
     "category": "sandals",
     "description": "Slip-on sandals with a simple, comfortable design. Easy to wear for everyday errands and lounging.",
@@ -2733,7 +2733,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "16642214872268-041",
+    "id": 134,
     "name": "Men's Everyday Sandals",
     "category": "sandals",
     "description": "Everyday men's sandals with a light, comfortable feel. A go-to pair for warm-weather style.",
@@ -2756,7 +2756,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "2844847-5562-62",
+    "id": 135,
     "name": "Men's Classic Sandals",
     "category": "sandals",
     "description": "Classic men's sandals with a neat, easy fit. Simple and comfortable for daily wear.",
@@ -2779,7 +2779,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "721-1-015-02212-14",
+    "id": 136,
     "name": "Men's Casual Beach Sandals",
     "category": "sandals",
     "description": "Casual beach-ready sandals with an easy slip-on design. Comfortable for sunny, laid-back days.",
@@ -2802,7 +2802,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "88720-1-5-85117-0",
+    "id": 137,
     "name": "Men's Brown Leather Sandals",
     "category": "sandals",
     "description": "Brown leather sandals with a sturdy, comfortable build. Great for relaxed everyday outfits.",
@@ -2825,7 +2825,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "8-64-786-55-812447",
+    "id": 138,
     "name": "Men's Tan Slide Sandals",
     "category": "sandals",
     "description": "Tan slide sandals with a comfortable, easy fit. A relaxed everyday option for warm weather.",
@@ -2848,7 +2848,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "best-streetwear-shoes-for-men",
+    "id": 139,
     "name": "Men's Streetwear Slide Sandals",
     "category": "sandals",
     "description": "Easy streetwear slide sandals with a relaxed, comfortable fit. Great for warm days and casual outfits.",
@@ -2871,7 +2871,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "daisy-s-create",
+    "id": 140,
     "name": "Men's Woven Slide Sandals",
     "category": "sandals",
     "description": "Woven slide sandals with a breathable, easy slip-on design. Comfortable for everyday warm-weather wear.",
@@ -2894,7 +2894,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "handmade-slides-for-men",
+    "id": 141,
     "name": "Men's Handmade Slide Sandals",
     "category": "sandals",
     "description": "Handmade-style slide sandals with a comfortable open fit. A simple choice for relaxed daily wear.",
@@ -2917,7 +2917,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "home",
+    "id": 142,
     "name": "Men's Classic Leather Sandals",
     "category": "sandals",
     "description": "Classic leather-look sandals with a sturdy, comfortable sole. Easy to wear for everyday errands and outings.",
@@ -2940,7 +2940,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "pams",
+    "id": 143,
     "name": "Men's Brown Leather Pams",
     "category": "sandals",
     "description": "Brown leather pams with a clean, comfortable fit. A relaxed staple for warm-weather days.",
@@ -2963,7 +2963,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "quality-handmade-footwear",
+    "id": 144,
     "name": "Men's Handmade Leather Sandals",
     "category": "sandals",
     "description": "Handmade-style leather sandals with a durable, comfortable finish. Built for easy everyday wear.",
@@ -2986,7 +2986,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "step-out-in-this-full-brown-leather-pam-solid",
+    "id": 145,
     "name": "Men's Solid Brown Leather Pams",
     "category": "sandals",
     "description": "Solid brown leather pams with a neat, comfortable build. Easy to pair with casual everyday looks.",
@@ -3009,7 +3009,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "men-s-sandals-46",
+    "id": 146,
     "name": "Men's Woven Strap Sandals",
     "category": "sandals",
     "description": "Woven-strap men's sandals with a breathable, comfortable design. Great for casual summer wear.",
@@ -3032,7 +3032,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "men-pam-s",
+    "id": 147,
     "name": "Men's Casual Leather Pams",
     "category": "sandals",
     "description": "Casual leather pams with an easy slip-on fit. Comfortable and simple for daily wear.",
@@ -3055,7 +3055,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "men-s-sandals-48",
+    "id": 148,
     "name": "Men's Double-Strap Sandals",
     "category": "sandals",
     "description": "Double-strap men's sandals with a secure, easy-wear fit. Simple and comfortable for daily use.",
@@ -3078,7 +3078,7 @@
     "dateAdded": "2026-12-16"
   },
   {
-    "id": "beige-top-handle-crossbody",
+    "id": 149,
     "name": "Beige Top-Handle Crossbody Bag",
     "category": "bags",
     "description": "A chic beige top-handle bag with a detachable crossbody strap and secure zipper closure. Compact, polished, and perfect for everyday essentials.",
@@ -3097,7 +3097,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "black-crescent-sling-bag",
+    "id": 150,
     "name": "Black Crescent Sling Bag",
     "category": "bags",
     "description": "A sleek black crescent sling bag with an adjustable strap and lightweight feel. A modern grab-and-go style for daily outings.",
@@ -3116,7 +3116,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "monogram-shoulder-bag",
+    "id": 151,
     "name": "Monogram Shoulder Bag",
     "category": "bags",
     "description": "A stylish monogram shoulder bag with a structured shape and comfortable strap. Adds a classic statement to casual and dressy looks.",
@@ -3136,7 +3136,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "canvas-crossbody-bag",
+    "id": 152,
     "name": "Canvas Crossbody Bag",
     "category": "bags",
     "description": "A lightweight canvas crossbody bag with a compact silhouette and easy zip closure. Practical and stylish for travel and casual days.",
@@ -3155,7 +3155,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "blush-mini-backpack-purse",
+    "id": 153,
     "name": "Blush Mini Backpack Purse",
     "category": "bags",
     "description": "A cute blush mini backpack purse with handy compartments and a feminine finish. Perfect for carrying essentials hands-free.",
@@ -3174,7 +3174,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "textured-cream-handbag",
+    "id": 154,
     "name": "Textured Cream Handbag",
     "category": "bags",
     "description": "An elegant textured cream handbag with a refined top-handle design. A soft neutral piece that elevates any outfit.",
@@ -3193,7 +3193,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "brown-leather-shoulder-tote",
+    "id": 155,
     "name": "Brown Leather Shoulder Tote",
     "category": "bags",
     "description": "A spacious brown leather-look shoulder tote with a clean, polished finish. Ideal for work, errands, and everyday carry.",
@@ -3212,7 +3212,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "brown-quilted-flap-bag",
+    "id": 156,
     "name": "Brown Quilted Flap Bag",
     "category": "bags",
     "description": "A classic brown quilted flap bag with gold-tone hardware and a timeless silhouette. Dress it up or down with ease.",
@@ -3231,7 +3231,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "black-work-tote-bag",
+    "id": 157,
     "name": "Black Work Tote Bag",
     "category": "bags",
     "description": "A roomy black work tote with a structured shape and comfortable shoulder straps. Made to keep your daily essentials organized in style.",
@@ -3250,7 +3250,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "brown-bow-tote-bag",
+    "id": 158,
     "name": "Brown Bow Tote Bag",
     "category": "bags",
     "description": "A soft brown tote bag accented with a charming bow detail. Spacious, feminine, and easy to pair with everyday outfits.",
@@ -3269,7 +3269,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "black-chain-shoulder-bag",
+    "id": 159,
     "name": "Black Chain Shoulder Bag",
     "category": "bags",
     "description": "A polished black shoulder bag with a chic chain strap and compact shape. Perfect for evenings, events, and elevated everyday wear.",
@@ -3288,7 +3288,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "tan-structured-handbag",
+    "id": 160,
     "name": "Tan Structured Handbag",
     "category": "bags",
     "description": "A tan structured handbag with a clean silhouette and elegant finish. A versatile everyday bag that looks sharp and put-together.",
@@ -3307,7 +3307,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "brown-retro-tote-backpack",
+    "id": 161,
     "name": "Brown Retro Tote Backpack",
     "category": "bags",
     "description": "A vintage-inspired brown tote backpack with a roomy interior and practical design. A stylish carryall for work, school, or travel.",
@@ -3326,7 +3326,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "cherry-red-pointed-heels",
+    "id": 162,
     "name": "Cherry Red Pointed Heels",
     "category": "heels",
     "description": "Bold cherry-red pointed heels with a sleek stiletto silhouette. A striking pair that instantly lifts any dressy look.",
@@ -3350,7 +3350,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "hot-pink-platform-pumps",
+    "id": 163,
     "name": "Hot Pink Platform Pumps",
     "category": "heels",
     "description": "Statement hot pink platform pumps with chunky heels and ankle straps. A fun, confident choice for parties and nights out.",
@@ -3374,7 +3374,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "rhinestone-strappy-heels",
+    "id": 164,
     "name": "Rhinestone Strappy Heels",
     "category": "heels",
     "description": "Glamorous rhinestone strappy heels with a sparkling finish. Perfect for weddings, dinners, and special occasions.",
@@ -3397,7 +3397,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "black-lace-peep-toe-heels",
+    "id": 165,
     "name": "Black Lace Peep-Toe Heels",
     "category": "heels",
     "description": "Elegant black lace peep-toe heels with a delicate, feminine design. A romantic pick for events and evening wear.",
@@ -3421,7 +3421,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "pink-block-heel-mules",
+    "id": 166,
     "name": "Pink Block Heel Mules",
     "category": "heels",
     "description": "Chic pink block-heel mules with a modern square-toe shape. Comfortable height with an easy slip-on style.",
@@ -3445,7 +3445,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "crystal-bow-slingback-heels",
+    "id": 167,
     "name": "Crystal Bow Slingback Heels",
     "category": "heels",
     "description": "Elegant slingback heels finished with a sparkling crystal bow. A graceful, dressy pair for standout moments.",
@@ -3469,7 +3469,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "black-gold-ankle-strap-heels",
+    "id": 168,
     "name": "Black & Gold Ankle-Strap Heels",
     "category": "heels",
     "description": "Sophisticated black pointed heels with gold ankle-strap detail. A polished pair that brings edge and elegance together.",
@@ -3494,7 +3494,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "black-patent-pointed-pumps",
+    "id": 169,
     "name": "Black Patent Pointed Pumps",
     "category": "heels",
     "description": "Classic black patent pointed pumps with a glossy finish and slim heel. A timeless essential for work and evenings.",
@@ -3518,7 +3518,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "blue-clear-strap-heels",
+    "id": 170,
     "name": "Blue Clear-Strap Heels",
     "category": "heels",
     "description": "Light blue heels with modern clear straps and a sleek high heel. Fresh, feminine, and perfect for dressy occasions.",
@@ -3543,7 +3543,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "black-velvet-rhinestone-heels",
+    "id": 171,
     "name": "Black Velvet Rhinestone Heels",
     "category": "heels",
     "description": "Luxurious black velvet heels accented with rhinestone detail. A rich evening style with classic glamour.",
@@ -3566,7 +3566,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "red-bow-pointed-pumps",
+    "id": 172,
     "name": "Red Bow Pointed Pumps",
     "category": "heels",
     "description": "Vibrant red pointed pumps topped with a bold bow detail. A playful yet elegant statement heel.",
@@ -3590,7 +3590,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "nude-wedge-sandals",
+    "id": 173,
     "name": "Nude Wedge Sandals",
     "category": "sandals",
     "description": "Comfortable nude wedge sandals with a crisscross strap design. Easy height and everyday elegance for warm-weather looks.",
@@ -3614,7 +3614,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "silver-strappy-heels",
+    "id": 174,
     "name": "Silver Strappy Heels",
     "category": "heels",
     "description": "Shimmery silver strappy heels with a sleek, minimal profile. The perfect finishing touch for party and evening outfits.",
@@ -3638,7 +3638,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "nude-bow-mesh-pumps",
+    "id": 175,
     "name": "Nude Bow Mesh Pumps",
     "category": "heels",
     "description": "Soft nude mesh pumps finished with a delicate bow. Light, elegant, and beautiful for special occasions.",
@@ -3661,7 +3661,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "black-red-sole-stilettos",
+    "id": 176,
     "name": "Black Red-Sole Stilettos",
     "category": "heels",
     "description": "Sleek black stilettos with a bold red sole for a classic high-fashion look. Sharp, confident, and unforgettable.",
@@ -3686,7 +3686,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "black-lace-overlay-maxi-dress",
+    "id": 177,
     "name": "Black Lace Overlay Maxi Dress",
     "category": "dresses",
     "description": "A romantic black maxi dress with delicate floral lace overlay and elegant long sleeves. Perfect for cocktail events and evening dates.",
@@ -3708,7 +3708,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "blue-floral-maxi-dress",
+    "id": 178,
     "name": "Blue Floral Maxi Dress",
     "category": "dresses",
     "description": "A flowing blue floral maxi dress with a soft feminine silhouette. A beautiful choice for weddings, brunches, and summer occasions.",
@@ -3732,7 +3732,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "white-floral-embroidered-gown",
+    "id": 179,
     "name": "White Floral Embroidered Gown",
     "category": "dresses",
     "description": "A dreamy white gown with red floral embroidery and a graceful full-length drape. Elegant, romantic, and made for special moments.",
@@ -3754,7 +3754,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "floral-v-neck-midi-dress",
+    "id": 180,
     "name": "Floral V-Neck Midi Dress",
     "category": "dresses",
     "description": "A chic floral V-neck midi dress with a flattering A-line shape. Easy elegance for parties, dinners, and daytime events.",
@@ -3777,7 +3777,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "burgundy-satin-gown",
+    "id": 181,
     "name": "Burgundy Satin Gown",
     "category": "dresses",
     "description": "A rich burgundy satin gown with a smooth, luxe finish and flattering drape. A standout look for formal nights and celebrations.",
@@ -3799,7 +3799,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "emerald-satin-maxi-gown",
+    "id": 182,
     "name": "Emerald Satin Maxi Gown",
     "category": "dresses",
     "description": "A stunning emerald satin maxi gown with a sleek, elegant silhouette. Made to turn heads at weddings and evening events.",
@@ -3821,7 +3821,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "yellow-sequin-evening-gown",
+    "id": 183,
     "name": "Yellow Sequin Evening Gown",
     "category": "dresses",
     "description": "A glamorous yellow sequin evening gown with a bold, radiant finish. Perfect for galas, receptions, and statement entrances.",
@@ -3842,7 +3842,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "navy-satin-maxi-dress",
+    "id": 184,
     "name": "Navy Satin Maxi Dress",
     "category": "dresses",
     "description": "An elegant navy satin maxi dress with a refined neckline and graceful flow. A polished option for bridesmaids and formal occasions.",
@@ -3865,7 +3865,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "black-satin-maxi-dress",
+    "id": 185,
     "name": "Black Satin Maxi Dress",
     "category": "dresses",
     "description": "A sleek black satin maxi dress with a timeless, minimalist silhouette. Effortlessly elegant for dinners, parties, and formal events.",
@@ -3887,7 +3887,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "navy-strapless-midi-dress",
+    "id": 186,
     "name": "Navy Strapless Midi Dress",
     "category": "dresses",
     "description": "A sophisticated navy strapless midi dress with a clean, sculpted fit. A chic choice for cocktail parties and special outings.",
@@ -3909,7 +3909,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "white-bow-mini-dress",
+    "id": 187,
     "name": "White Bow Mini Dress",
     "category": "dresses",
     "description": "A playful white mini dress with a statement bow detail and flirty silhouette. Perfect for celebrations, showers, and nights out.",
@@ -3931,7 +3931,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "black-halter-open-back-gown",
+    "id": 188,
     "name": "Black Halter Open-Back Gown",
     "category": "dresses",
     "description": "A stunning black halter gown with an elegant open back and flowing maxi length. Sophisticated drama for unforgettable evenings.",
@@ -3953,7 +3953,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "black-one-shoulder-evening-dress",
+    "id": 189,
     "name": "Black One-Shoulder Evening Dress",
     "category": "dresses",
     "description": "A sleek black one-shoulder evening dress with a modern asymmetrical neckline. Refined, flattering, and effortlessly classy.",
@@ -3975,7 +3975,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "black-satin-high-neck-midi-dress",
+    "id": 190,
     "name": "Black Satin High-Neck Midi Dress",
     "category": "dresses",
     "description": "A polished black satin midi dress with a high neckline and long sleeves. Understated elegance for formal dinners and events.",
@@ -3998,7 +3998,7 @@
     "dateAdded": "2026-12-17"
   },
   {
-    "id": "black-bow-back-evening-gown",
+    "id": 191,
     "name": "Black Bow-Back Evening Gown",
     "category": "dresses",
     "description": "An elegant black evening gown with a graceful bow-back detail and flowing silhouette. A timeless statement for formal occasions.",

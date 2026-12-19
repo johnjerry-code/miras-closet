@@ -3,7 +3,7 @@ import { categories } from './categories'
 
 export const productSchema = z
   .object({
-    id: z.string().min(1),
+    id: z.number().int().positive(),
     name: z.string().min(1),
     category: z.enum(categories),
     description: z.string().min(1),

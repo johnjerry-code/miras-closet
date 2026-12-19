@@ -11,7 +11,7 @@ const details = {
 const items: CartItem[] = [
   {
     key: 'p1__M__Red',
-    productId: 'p1',
+    productId: 1,
     name: 'Rita Dress',
     price: 120,
     image: '/img.jpg',
@@ -21,7 +21,7 @@ const items: CartItem[] = [
   },
   {
     key: 'p2__S__Gold',
-    productId: 'p2',
+    productId: 2,
     name: 'Mina Bag',
     price: 80.5,
     image: '/img2.jpg',

@@ -3,7 +3,7 @@ import { cartReducer, initialCartState, reconcileCartState } from './cart'
 import type { Product } from '../../data/product'
 
 const baseItem = {
-  productId: 'p1',
+  productId: 1,
   name: 'Test Dress',
   price: 100,
   image: '/img.jpg',
@@ -13,7 +13,7 @@ const baseItem = {
 
 const products: Product[] = [
   {
-    id: 'p1',
+    id: 1,
     name: 'Test Dress',
     category: 'dresses',
     description: 'desc',
@@ -31,7 +31,7 @@ describe('cartReducer', () => {
   it('adds a new item', () => {
     const state = cartReducer(initialCartState, { type: 'add', item: baseItem, quantity: 2 })
     expect(state.items).toHaveLength(1)
-    expect(state.items[0]).toMatchObject({ ...baseItem, quantity: 2, key: 'p1__M__Red' })
+    expect(state.items[0]).toMatchObject({ ...baseItem, quantity: 2, key: '1__M__Red' })
   })
 
   it('merges quantity for same variant', () => {
@@ -53,16 +53,16 @@ describe('cartReducer', () => {
 
   it('increments and decrements quantity', () => {
     const state1 = cartReducer(initialCartState, { type: 'add', item: baseItem, quantity: 2 })
-    const state2 = cartReducer(state1, { type: 'increment', key: 'p1__M__Red' })
-    const state3 = cartReducer(state2, { type: 'decrement', key: 'p1__M__Red' })
+    const state2 = cartReducer(state1, { type: 'increment', key: '1__M__Red' })
+    const state3 = cartReducer(state2, { type: 'decrement', key: '1__M__Red' })
     expect(state2.items[0].quantity).toBe(3)
     expect(state3.items[0].quantity).toBe(2)
   })
 
   it('does not decrement below 1 and removes item', () => {
     const state1 = cartReducer(initialCartState, { type: 'add', item: baseItem, quantity: 1 })
-    const state2 = cartReducer(state1, { type: 'decrement', key: 'p1__M__Red' })
-    const state3 = cartReducer(state1, { type: 'remove', key: 'p1__M__Red' })
+    const state2 = cartReducer(state1, { type: 'decrement', key: '1__M__Red' })
+    const state3 = cartReducer(state1, { type: 'remove', key: '1__M__Red' })
     expect(state2.items[0].quantity).toBe(1)
     expect(state3.items).toHaveLength(0)
   })
@@ -78,11 +78,11 @@ describe('cart totals', () => {
   it('calculates subtotal from line items', () => {
     const state = {
       items: [
-        { ...baseItem, key: 'p1__M__Red', quantity: 2 },
+        { ...baseItem, key: '1__M__Red', quantity: 2 },
         {
           ...baseItem,
-          key: 'p2__S__Black',
-          productId: 'p2',
+          key: '2__S__Black',
+          productId: 2,
           price: 50,
           quantity: 1,
           size: 'S',
@@ -100,8 +100,8 @@ describe('reconcileCartState', () => {
     const state = reconcileCartState(
       {
         items: [
-          { ...baseItem, key: 'p1__M__Red', quantity: 2, price: 999, image: '/old.jpg' },
-          { ...baseItem, key: 'p-missing__M__Red', productId: 'missing', quantity: 1 },
+          { ...baseItem, key: '1__M__Red', quantity: 2, price: 999, image: '/old.jpg' },
+          { ...baseItem, key: '999999__M__Red', productId: 999999, quantity: 1 },
         ],
       },
       products,
@@ -116,7 +116,7 @@ describe('reconcileCartState', () => {
       {
         items: [
           { ...baseItem, key: 'bad', quantity: 200, size: 'XL' },
-          { ...baseItem, key: 'p1__M__Red', quantity: 0 },
+          { ...baseItem, key: '1__M__Red', quantity: 0 },
         ],
       },
       products,

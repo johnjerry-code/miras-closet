@@ -206,8 +206,8 @@ const PurchaseOptions = ({ sizes, colors, onAddToCart }: PurchaseOptionsProps) =
 const ProductQuickViewModal = ({ product, isOpen, onClose }: ProductQuickViewModalProps) => {
   const { dispatch } = useCart()
   const toast = useToast()
-  const [loadedProductId, setLoadedProductId] = useState<string | null>(null)
-  const contentLoaded = loadedProductId === product?.id
+  const [loadedProductId, setLoadedProductId] = useState<number | null>(null)
+  const contentLoaded = loadedProductId === (product?.id ?? null)
 
   if (!product) return null
 

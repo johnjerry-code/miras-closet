@@ -2,7 +2,7 @@ import type { Product } from '../../data/product'
 
 export interface CartItem {
   key: string
-  productId: string
+  productId: number
   name: string
   price: number
   image: string
@@ -22,7 +22,7 @@ export type CartAction =
   | { type: 'decrement'; key: string }
   | { type: 'clear' }
 
-export const cartItemKey = (productId: string, size: string, color: string) =>
+export const cartItemKey = (productId: number, size: string, color: string) =>
   `${productId}__${size}__${color}`
 
 export const initialCartState: CartState = { items: [] }
@@ -32,7 +32,8 @@ const isCartItem = (value: unknown): value is CartItem => {
   const item = value as Record<string, unknown>
   return (
     typeof item.key === 'string' &&
-    typeof item.productId === 'string' &&
+    typeof item.productId === 'number' &&
+    Number.isInteger(item.productId) &&
     typeof item.name === 'string' &&
     typeof item.price === 'number' &&
     typeof item.image === 'string' &&
