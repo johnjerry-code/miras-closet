@@ -1,13 +1,7 @@
-import { useRef, useState } from 'react'
+import { useState } from 'react'
 import {
   Box,
   Button,
-  Drawer,
-  DrawerBody,
-  DrawerCloseButton,
-  DrawerContent,
-  DrawerHeader,
-  DrawerOverlay,
   Flex,
   Heading,
   Menu,
@@ -19,9 +13,8 @@ import {
   useColorModeValue,
   useDisclosure,
 } from '@chakra-ui/react'
-import { FiChevronDown, FiSliders } from 'react-icons/fi'
+import { FiChevronDown } from 'react-icons/fi'
 import { useSearchParams } from 'react-router-dom'
-import { CategoryLinks } from '../components/CategoryNav'
 import ProductCard from '../components/ProductCard'
 import ProductQuickViewModal from '../components/ProductQuickViewModal'
 import { categories, categoryDescriptions, categoryLabels, type Category } from '../data/categories'
@@ -36,10 +29,8 @@ const sortOptions: { value: SortOption; label: string }[] = [
 ]
 
 const CataloguePage = () => {
-  const { isOpen, onOpen, onClose } = useDisclosure()
   const quickView = useDisclosure()
   const [quickViewProduct, setQuickViewProduct] = useState<Product | null>(null)
-  const filterButtonRef = useRef<HTMLButtonElement>(null)
   const [searchParams, setSearchParams] = useSearchParams()
   const selected = searchParams.get('category')
   const category = categories.includes(selected as Category) ? (selected as Category) : null
@@ -183,19 +174,6 @@ const CataloguePage = () => {
               })}
             </MenuList>
           </Menu>
-          <Button
-            ref={filterButtonRef}
-            display={{ base: 'inline-flex', lg: 'none' }}
-            onClick={onOpen}
-            variant="outline"
-            borderColor="divider"
-            leftIcon={<FiSliders aria-hidden />}
-            aria-label="Open filters"
-            w={{ base: 'full', sm: 'auto' }}
-            flexShrink={0}
-          >
-            Filters
-          </Button>
         </Flex>
       </Flex>
 
@@ -231,31 +209,6 @@ const CataloguePage = () => {
         isOpen={quickView.isOpen}
         onClose={closeQuickView}
       />
-
-      <Drawer isOpen={isOpen} placement="left" onClose={onClose} finalFocusRef={filterButtonRef}>
-        <DrawerOverlay />
-        <DrawerContent bg="surface" color="appText" aria-label="Filters">
-          <DrawerCloseButton aria-label="Close filters" />
-          <DrawerHeader borderBottomWidth="1px" borderColor="divider">
-            Filters
-          </DrawerHeader>
-          <DrawerBody px="gutter" py={4}>
-            <Box as="nav" aria-labelledby="catalogue-categories-heading">
-              <Heading
-                id="catalogue-categories-heading"
-                as="h2"
-                fontSize="sm"
-                textTransform="uppercase"
-                letterSpacing="wide"
-                mb={3}
-              >
-                Categories
-              </Heading>
-              <CategoryLinks onNavigate={onClose} />
-            </Box>
-          </DrawerBody>
-        </DrawerContent>
-      </Drawer>
     </Box>
   )
 }
