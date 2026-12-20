@@ -19,7 +19,7 @@ import {
   Stack,
   useDisclosure,
 } from '@chakra-ui/react'
-import { FiMenu, FiSearch, FiShoppingBag } from 'react-icons/fi'
+import { FiMenu, FiSearch, FiShoppingBag, FiX } from 'react-icons/fi'
 import { Link as RouterLink, useMatch, useNavigate } from 'react-router-dom'
 import logo from '../assets/logo.webp'
 import { useCart } from '../features/cart/useCart'
@@ -94,11 +94,24 @@ const NavBar = () => {
   const { itemCount } = useCart()
   const navigate = useNavigate()
   const [search, setSearch] = useState('')
+  const [isSearchOpen, setIsSearchOpen] = useState(false)
+  const searchInputRef = useRef<HTMLInputElement>(null)
 
   const handleSearch = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault()
     const trimmed = search.trim()
     navigate(trimmed ? `/catalogue?q=${encodeURIComponent(trimmed)}` : '/catalogue')
+    setIsSearchOpen(false)
+  }
+
+  const openSearch = () => {
+    setIsSearchOpen(true)
+    window.requestAnimationFrame(() => searchInputRef.current?.focus())
+  }
+
+  const closeSearch = () => {
+    setIsSearchOpen(false)
+    setSearch('')
   }
 
   return (
@@ -130,11 +143,10 @@ const NavBar = () => {
         <Box
           as="form"
           onSubmit={handleSearch}
-          flex={{ base: '1 0 100%', lg: '1' }}
-          order={{ base: 3, lg: 0 }}
+          display={{ base: 'none', lg: 'block' }}
+          flex="1"
           minW={0}
-          mx={{ base: 0, lg: 6 }}
-          mt={{ base: 2, lg: 0 }}
+          mx={6}
         >
           <InputGroup size="sm" w="full">
             <InputLeftElement pointerEvents="none" color="navAccent">
@@ -159,6 +171,17 @@ const NavBar = () => {
         </Box>
 
         <HStack spacing={3} flexShrink={0}>
+          <IconButton
+            aria-label="Open search"
+            icon={<FiSearch />}
+            variant="ghost"
+            color="navAccent"
+            _hover={{ bg: 'whiteAlpha.300' }}
+            display={{ base: 'inline-flex', lg: 'none' }}
+            onClick={openSearch}
+            aria-expanded={isSearchOpen}
+            aria-controls="mobile-search"
+          />
           <Box position="relative">
             <IconButton
               ref={cartButtonRef}
@@ -206,6 +229,50 @@ const NavBar = () => {
           />
           <ThemeToggle />
         </HStack>
+
+        {isSearchOpen ? (
+          <Box
+            as="form"
+            id="mobile-search"
+            onSubmit={handleSearch}
+            display={{ base: 'block', lg: 'none' }}
+            flex="1 0 100%"
+            minW={0}
+            mt={2}
+          >
+            <HStack spacing={2}>
+              <InputGroup size="sm" flex="1">
+                <InputLeftElement pointerEvents="none" color="navAccent">
+                  <FiSearch />
+                </InputLeftElement>
+                <Input
+                  ref={searchInputRef}
+                  value={search}
+                  onChange={(event) => setSearch(event.target.value)}
+                  placeholder="Search products..."
+                  aria-label="Search products"
+                  bg="whiteAlpha.200"
+                  borderColor="whiteAlpha.400"
+                  color="navText"
+                  _placeholder={{ color: 'whiteAlpha.800' }}
+                  _hover={{ borderColor: 'navAccent' }}
+                  _focusVisible={{
+                    borderColor: 'navAccent',
+                    boxShadow: '0 0 0 1px var(--chakra-colors-navAccent)',
+                  }}
+                />
+              </InputGroup>
+              <IconButton
+                aria-label="Close search"
+                icon={<FiX />}
+                variant="ghost"
+                color="navAccent"
+                _hover={{ bg: 'whiteAlpha.300' }}
+                onClick={closeSearch}
+              />
+            </HStack>
+          </Box>
+        ) : null}
       </HStack>
 
       <CartDrawer isOpen={cart.isOpen} onClose={cart.onClose} finalFocusRef={cartButtonRef} />
